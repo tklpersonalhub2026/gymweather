@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T01:57:27.222930+00:00",
+ "updated": "2026-11-29T10:11:22.207908+00:00",
  "sections": [
   {
    "key": "local",
@@ -92,10 +92,10 @@
     },
     {
      "source": "KSL",
-     "title": "A 5 magnitude earthquake hits California, USGS says; no immediate reports of injuries",
-     "summary": "An earthquake of preliminary magnitude 5 hit the area of Manhattan Beach, California, on Saturday morning, according to the United States Geological Survey. There were no immediate reports of injuries or damage.",
-     "link": "https://www.ksl.com/article/51648592/a-5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-of-injuries",
-     "published": "2026-11-28T17:46:07+00:00"
+     "title": "Draper man pleads guilty to child abuse after four children report being beaten with belts",
+     "summary": "A Draper man accused of \"whooping\" children with a leather belt and making them go for days without eating pleaded guilty to child abuse.",
+     "link": "https://www.ksl.com/article/51647983/draper-man-pleads-guilty-to-child-abuse-after-four-children-report-being-beaten-with-belts",
+     "published": "2026-11-28T22:31:35+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -113,10 +113,10 @@
     },
     {
      "source": "KSL",
-     "title": "Utah State University proposes to bring NASA-led Space Academy to Utah",
-     "summary": "Utah State University submitted a proposal to become the future home of the NASA-led United States Space Academy.",
-     "link": "https://www.ksl.com/article/51647679/utah-state-university-proposes-to-bring-nasa-led-space-academy-to-utah",
-     "published": "2026-11-28T17:32:10+00:00"
+     "title": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa",
+     "summary": "Initial results indicate the controlled detonation of 5 tons of dangerous lead azide in southeastern Iowa did not cause a rise in the heavy metal in the bodies of water in the area.",
+     "link": "https://www.ksl.com/article/51648546/epa-says-no-rise-in-contamination-after-army-detonates-lead-azide-stockpile-in-iowa",
+     "published": "2026-11-28T21:59:50+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -134,10 +134,10 @@
     },
     {
      "source": "KSL",
-     "title": "Jazz pregame to feature Greek youth dancers for first time",
-     "summary": "Middle school and high school dancers from the Hellenic Cultural Dance Group will perform during the Utah Jazz pregame on Sunday, marking their first time performing there.",
-     "link": "https://www.ksl.com/article/51648604/jazz-pregame-to-feature-greek-youth-dancers-for-first-time",
-     "published": "2026-11-28T16:41:20+00:00"
+     "title": "Ogden's Christmas Village aims for top national ranking",
+     "summary": "After a second-place finish last year, Ogden's Christmas Village organizers hope community votes will bring home the national title in 2026.",
+     "link": "https://www.ksl.com/article/51648640/ogdens-christmas-village-aims-for-top-national-ranking",
+     "published": "2026-11-28T21:34:47+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -161,11 +161,18 @@
    "scope": "United States",
    "items": [
     {
+     "source": "NPR",
+     "title": "5 ways states could expand voting access after Democrats' election gains",
+     "summary": "Democratic wins in states like Arizona, Pennsylvania and Wisconsin could usher in efforts to expand voting rights and ballot access across the country.",
+     "link": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
+     "published": "2026-11-29T10:00:00+00:00"
+    },
+    {
      "source": "CBS News",
-     "title": "Macy's Thanksgiving Day Parade brings out crowds after being postponed",
-     "summary": "The Macy's Thanksgiving Day Parade took place in New York City Saturday morning after it was postponed for the first time in its 100-year history.",
-     "link": "https://www.cbsnews.com/news/macys-thanksgiving-day-parade-2026-nyc/",
-     "published": "2026-11-29T01:38:31+00:00"
+     "title": "Spain's election could bring the far-right to power for 1st time in decades",
+     "summary": "For decades, Spain was relatively resistant to the rise of far-right populism seen elsewhere in Europe.",
+     "link": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/",
+     "published": "2026-11-29T08:52:19+00:00"
     },
     {
      "source": "PBS NewsHour",
@@ -176,17 +183,17 @@
     },
     {
      "source": "NPR",
-     "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
-     "summary": "After a stormy weather forecast forced city officials to delay the Thanksgiving Day parade, donors big and small stepped in to help student musicians afford to stay on and perform.",
-     "link": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
-     "published": "2026-11-28T22:30:32+00:00"
+     "title": "Spaniards vote in contentious election that could see far-right gains",
+     "summary": "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival.",
+     "link": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+     "published": "2026-11-29T09:38:16+00:00"
     },
     {
      "source": "CBS News",
-     "title": "Los Angeles hit by 5.0 magnitude earthquake, multiple aftershocks",
-     "summary": "Southern California was rocked by several powerful earthquakes, starting with a 5.0-magnitude tremor off the coast of Manhattan Beach at around 9:30 a.m.",
-     "link": "https://www.cbsnews.com/news/4-7-earthquake-manhattan-beach/",
-     "published": "2026-11-29T01:07:33+00:00"
+     "title": "Saudi and Houthi forces continue to trade strikes",
+     "summary": "The Saudi-led coalition that is fighting the Iran-backed Houthi militia said it intercepted more ballistic missile attacks on Saturday.",
+     "link": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
+     "published": "2026-11-29T07:50:14+00:00"
     },
     {
      "source": "PBS NewsHour",
@@ -196,18 +203,18 @@
      "published": "2026-11-28T22:29:03+00:00"
     },
     {
-     "source": "NPR",
-     "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
-     "summary": "U.S. Army officials called the controlled detonation of roughly five tons of explosive lead azide on Wednesday a success. But some have criticized the Army for a lack of transparency.",
-     "link": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
-     "published": "2026-11-28T17:32:26+00:00"
+     "source": "CBS News",
+     "title": "\"48 Hours\" show schedule",
+     "summary": "\"48 Hours\" uncovers the narrative behind true crime cases with unmatched reporting and suspense.",
+     "link": "https://www.cbsnews.com/48-hours/episode-schedule/",
+     "published": "2026-11-29T07:05:05+00:00"
     },
     {
-     "source": "CBS News",
-     "title": "Saudi and Houthi forces continue to trade strikes",
-     "summary": "The Saudi-led coalition that is fighting the Iran-backed Houthi militia said it intercepted more ballistic missile attacks on Saturday.",
-     "link": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
-     "published": "2026-11-28T22:39:16+00:00"
+     "source": "NPR",
+     "title": "Beach Boys co-founder Mike Love dies aged 85",
+     "summary": "Love sang lead vocals on songs like \"Surfin' U.S.A.\" and \"California Girls\" for the Beach Boys.",
+     "link": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit",
+     "published": "2026-11-29T06:29:30+00:00"
     },
     {
      "source": "PBS NewsHour",
@@ -217,18 +224,11 @@
      "published": "2026-11-28T21:41:52+00:00"
     },
     {
-     "source": "NPR",
-     "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
-     "summary": "U.N. climate talks collapsed over whether to mention fossil fuels that cause global warning. Several countries and the E.U. would not accept a final proposal without this.",
-     "link": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
-     "published": "2026-11-28T14:28:45+00:00"
-    },
-    {
      "source": "CBS News",
-     "title": "\"48 Hours\" show schedule",
-     "summary": "\"48 Hours\" uncovers the narrative behind true crime cases with unmatched reporting and suspense.",
-     "link": "https://www.cbsnews.com/48-hours/episode-schedule/",
-     "published": "2026-11-28T21:42:40+00:00"
+     "title": "Father and son detectives team up to solve haunting cold case murder",
+     "summary": "The investigation into the murder of Sarah Hunter, a Vermont golf pro whose body was discovered on Thanksgiving Day 1986, spans 38 years, two generations of detectives, multiple states and a trail of crimes connected to…",
+     "link": "https://www.cbsnews.com/news/sarah-hunter-vermont-murder-david-morrison-48-hours/",
+     "published": "2026-11-29T07:05:05+00:00"
     }
    ]
   }
