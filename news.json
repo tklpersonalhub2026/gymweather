@@ -1,11 +1,39 @@
 {
- "updated": "2026-11-30T22:56:32.520860+00:00",
+ "updated": "2026-12-01T11:41:19.164484+00:00",
  "sections": [
   {
    "key": "local",
    "title": "LOCAL",
    "scope": "Park City · Summit · Wasatch",
    "items": [
+    {
+     "source": "TownLift",
+     "title": "On the Market, Week of Dec. 1",
+     "summary": "Check out this week’s featured real estate listings from Summit Sotheby’s",
+     "link": "https://townlift.com/2026/12/on-the-market-dec-1/",
+     "published": "2026-12-01T11:00:08+00:00"
+    },
+    {
+     "source": "KPCW",
+     "title": "New Soldier Hollow nature trail honors old black willows",
+     "summary": "Local artists and educators helped transform trees removed from Wasatch Mountain State Park into spaces for outdoor learning and reflection.",
+     "link": "https://www.kpcw.org/local-news/2026-11-30/new-soldier-hollow-nature-trail-honors-old-black-willows",
+     "published": "2026-12-01T00:28:56+00:00"
+    },
+    {
+     "source": "Park Record",
+     "title": "Park City police blotter: Trees fall as a result of weather",
+     "summary": "The Park City Police Department received several reports of trees falling as a result of the weather. The post Park City police blotter: Trees fall as a result of weather appeared first on Park Record .",
+     "link": "https://www.parkrecord.com/2026/11/30/park-city-police-blotter-trees-fall-as-a-result-of-weather/",
+     "published": "2026-11-30T23:36:58+00:00"
+    },
+    {
+     "source": "KPCW",
+     "title": "Death row inmate’s innocence petition rejected, other claims still pending",
+     "summary": "The ballistics evidence Von Taylor says shows he didn't fire the fatal shots in a Summit County double murder still figures in a separate appeal.",
+     "link": "https://www.kpcw.org/summit-county/2026-11-30/death-row-inmates-innocence-petition-rejected-other-claims-still-pending",
+     "published": "2026-11-30T23:43:05+00:00"
+    },
     {
      "source": "Park Record",
      "title": "State awards $9.3M to 41 Utah businesses to increase rural access to local food supply",
@@ -16,16 +44,9 @@
     {
      "source": "TownLift",
      "title": "Proposed public ski area in Northern Utah receives $400K for feasibility study",
-     "summary": "NORTHERN UTAH — A proposal to develop a more affordable ski area in Utah has received a $400,000 grant for a feasibility study, moving the project one step closer to determining",
+     "summary": "The project’s website says several easy-access sites are being evaluated but that specific locations cannot yet be disclosed because of the sensitive nature of site selection.",
      "link": "https://townlift.com/2026/11/proposed-public-ski-area-in-northern-utah-receives-400k-for-feasibility-study/",
      "published": "2026-11-30T21:59:54+00:00"
-    },
-    {
-     "source": "KPCW",
-     "title": "Backcountry avalanche danger low, winds could increase risk",
-     "summary": "Avalanche danger is low in the Wasatch Back, but Utah Avalanche Center forecaster Dave Kelly says the risk could quickly rise.",
-     "link": "https://www.kpcw.org/summit-county/2026-11-30/backcountry-avalanche-danger-low-winds-could-increase-risk",
-     "published": "2026-11-30T21:45:41+00:00"
     },
     {
      "source": "Park Record",
@@ -36,10 +57,10 @@
     },
     {
      "source": "KPCW",
-     "title": "High Valley Transit opens portions of new BRT lanes, adds new north Summit County routes",
-     "summary": "After years of planning and months of construction, portions of the first dedicated bus lanes on state Route 224 open this week.",
-     "link": "https://www.kpcw.org/summit-county/2026-11-30/high-valley-transit-opens-portions-of-new-brt-lanes-adds-new-north-summit-county-routes",
-     "published": "2026-11-30T21:17:17+00:00"
+     "title": "Backcountry avalanche danger low, winds could increase risk",
+     "summary": "Avalanche danger is low in the Wasatch Back, but Utah Avalanche Center forecaster Dave Kelly says the risk could quickly rise.",
+     "link": "https://www.kpcw.org/summit-county/2026-11-30/backcountry-avalanche-danger-low-winds-could-increase-risk",
+     "published": "2026-11-30T21:45:41+00:00"
     },
     {
      "source": "TownLift",
@@ -54,27 +75,6 @@
      "summary": "The market will feature a variety of art, products, gift sets and gift cards from local businesses for holiday shoppers. The post Maker Union to host Local Business Holiday Market this weekend appeared first on Park…",
      "link": "https://www.parkrecord.com/2026/11/30/maker-union-to-host-local-business-holiday-market-this-weekend/",
      "published": "2026-11-30T22:07:40+00:00"
-    },
-    {
-     "source": "KPCW",
-     "title": "Utah proposes increasing bear hunt permits for 2027",
-     "summary": "The Utah Division of Wildlife Resources is considering increasing the total number of bear hunting permits for 2027.",
-     "link": "https://www.kpcw.org/state-regional/2026-11-30/utah-proposes-increasing-bear-hunt-permits-for-2027",
-     "published": "2026-11-30T20:52:50+00:00"
-    },
-    {
-     "source": "TownLift",
-     "title": "Inside the Girl Winter film tour",
-     "summary": "PARK CITY, Utah — Cheers, laughter and inspirational stories filled the Jim Santy Auditorium on Thursday, Nov. 19, as the Girl Winter Film Tour brought the community together for an",
-     "link": "https://townlift.com/2026/11/inside-the-girl-winter-film-tour/",
-     "published": "2026-11-30T18:32:23+00:00"
-    },
-    {
-     "source": "Park Record",
-     "title": "Sheriff’s Report: Driver flees after threatening deputies with a weapon during traffic stop",
-     "summary": "A traffic stop on the interstate led to a pursuit through Parleys Canyon after a driver threatened to use a weapon against Summit County deputies. The post Sheriff’s Report: Driver flees after threatening deputies with…",
-     "link": "https://www.parkrecord.com/2026/11/30/sheriffs-report-driver-flees-after-threatening-deputies-with-a-weapon-during-traffic-stop/",
-     "published": "2026-11-30T20:49:50+00:00"
     }
    ]
   },
@@ -85,10 +85,38 @@
    "items": [
     {
      "source": "Deseret News",
-     "title": "U.S. Supreme Court weighs Title IX discrimination suits by university employees",
+     "title": "Inside Utah’s bid for the new U.S. Space Academy",
      "summary": "",
-     "link": "https://www.deseret.com/education/2026/11/30/supreme-court-hears-arguments-on-title-ix-discrimination-suits/",
-     "published": "2026-11-30T22:46:30+00:00"
+     "link": "https://www.deseret.com/business/2026/12/01/us-space-academy-proposals-utah-state-university-donald-trump-nasa-space-dynamics-lab-aerospace-industry/",
+     "published": "2026-12-01T11:00:00+00:00"
+    },
+    {
+     "source": "Salt Lake Tribune",
+     "title": "Mystery solved? Smoke billowing from St. George storm drains was human-caused.",
+     "summary": "A preliminary investigation by the St. George Fire Department and the city’s streets and wastewater divisions determined the fire was human-caused, although arson is not suspected.",
+     "link": "https://www.sltrib.com/news/2026/11/30/smoke-billowing-st-george-storm/",
+     "published": "2026-12-01T00:20:29+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Bingham High students assemble life-saving vests for people experiencing homelessness",
+     "summary": "Bingham High School students in South Jordan assembled life-saving insulated vests for people experiencing homelessness, supporting the Turtle Shelter Project and its founder's mission to prevent cold-weather deaths.",
+     "link": "https://www.ksl.com/article/51649017/bingham-high-students-assemble-life-saving-vests-for-people-experiencing-homelessness",
+     "published": "2026-11-30T22:44:00+00:00"
+    },
+    {
+     "source": "Deseret News",
+     "title": "The winners and losers of the Thanksgiving box office",
+     "summary": "",
+     "link": "https://www.deseret.com/entertainment/2026/12/01/winners-and-losers-thanksgiving-2026-box-office/",
+     "published": "2026-12-01T11:00:00+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Great Salt Lake restoration pilot reports promising early soil results",
+     "summary": "A Utah-based environmental services company says early results from a pilot program on Antelope Island show promising signs of improved soil conditions as researchers explore ways to reduce dust emissions from the Great…",
+     "link": "https://www.ksl.com/article/51648954/great-salt-lake-restoration-pilot-reports-promising-early-soil-results",
+     "published": "2026-11-30T22:21:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -98,18 +126,18 @@
      "published": "2026-11-30T21:50:07+00:00"
     },
     {
-     "source": "KSL",
-     "title": "Judge declines to dismiss murder charges for man who claims self defense in funeral shooting",
-     "summary": "A judge ruled against dismissing the charges for John Vea Uasike Jr. on Monday, saying jurors should be the ones to decide between conflicting testimonies. He is charged with two counts of murder related to a shooting…",
-     "link": "https://www.ksl.com/article/51648903/judge-declines-to-dismiss-murder-charges-for-man-who-claims-self-defense-in-funeral-shooting",
-     "published": "2026-11-30T15:05:00+00:00"
+     "source": "Deseret News",
+     "title": "Why more Latter-day Saints are defending their faith with a punchline",
+     "summary": "",
+     "link": "https://www.deseret.com/faith/2026/12/01/latter-day-saints-laughing/",
+     "published": "2026-12-01T11:00:00+00:00"
     },
     {
-     "source": "Deseret News",
-     "title": "Opinion: Utah has built strong policies on critical minerals — now let’s put them to work",
-     "summary": "",
-     "link": "https://www.deseret.com/opinion/2026/11/30/utah-has-built-strong-critical-mineral-policies/",
-     "published": "2026-11-30T21:41:41+00:00"
+     "source": "KSL",
+     "title": "UK's biggest-spending government department confirms it was hit by a cyberattack",
+     "summary": "Britain's biggest-spending government department confirmed on Saturday that the incident that prompted it to take its systems offline over the past couple of days was a deliberate cyberattack.",
+     "link": "https://www.ksl.com/article/51648583/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack",
+     "published": "2026-11-30T21:51:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -119,39 +147,11 @@
      "published": "2026-11-30T18:07:10+00:00"
     },
     {
-     "source": "KSL",
-     "title": "There's pessimism nationwide about ever being able to afford a home",
-     "summary": "A new American Family Survey finds that while homeownership remains common in the U.S., more than half of non-homeowners believe buying a home is financially out of reach, highlighting widespread housing affordability…",
-     "link": "https://www.ksl.com/article//theres-pessimism-nationwide-about-ever-being-able-to-afford-a-home/51648902",
-     "published": "2026-11-30T14:46:17+00:00"
-    },
-    {
      "source": "Deseret News",
-     "title": "These are the top 8 singers on ‘The Voice’",
+     "title": "Lee’s permitting bill awaits House vote — What would it really do?",
      "summary": "",
-     "link": "https://www.deseret.com/entertainment/2026/11/30/the-voice-top-8-singers-season-30/",
-     "published": "2026-11-30T21:32:16+00:00"
-    },
-    {
-     "source": "Salt Lake Tribune",
-     "title": "Bagley Cartoon: Words of Wisdom",
-     "summary": "Check out Pat Bagley's latest cartoon: Words of Wisdom",
-     "link": "https://www.sltrib.com/opinion/bagley/2026/11/30/bagley-cartoon-words-wisdom/",
-     "published": "2026-11-30T17:17:07+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "Mother of three killed in shooting at Kearns nightclub",
-     "summary": "Police say a man arrested over the weekend for allegedly killing a woman and injuring a man opened fire because the victims were laughing at him.",
-     "link": "https://www.ksl.com/article/51648837/nightclub-gunman-allegedly-opened-fire-because-victims-were-laughing-at-him",
-     "published": "2026-11-30T14:38:07+00:00"
-    },
-    {
-     "source": "Deseret News",
-     "title": "Utah seeks increase in bear hunting permits following large jump in incidents",
-     "summary": "Utah experienced a major uptick in black bear incidents this year, and now state wildlife officials want to increase bear hunting permits to address the situation.",
-     "link": "https://www.deseret.com/utah/2026/11/30/utah-seeks-increase-in-bear-hunting-permits-following-large-jump-in-incidents/",
-     "published": "2026-11-30T21:23:33+00:00"
+     "link": "https://www.deseret.com/politics/2026/12/01/lees-bill-passed-the-senate-what-does-it-really-say/",
+     "published": "2026-12-01T11:00:00+00:00"
     }
    ]
   },
@@ -161,74 +161,74 @@
    "scope": "United States",
    "items": [
     {
+     "source": "NPR",
+     "title": "AI is coming for Santa's job. How much is a human ho-ho-ho really worth?",
+     "summary": "\"Elf Annie\" built a business selling live phone calls with Santa. Now she's facing a question familiar to workers far beyond the North Pole. What happens when AI can do your job for less?",
+     "link": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth",
+     "published": "2026-12-01T11:30:00+00:00"
+    },
+    {
      "source": "CBS News",
-     "title": "Maps and charts show record number of measles cases in U.S. this year",
-     "summary": "CBS News has been tracking a record number of measles cases and outbreaks around the country in 2026. The majority of cases are among those who haven't been vaccinated.",
-     "link": "https://www.cbsnews.com/news/measles-outbreak-us-map-2026/",
-     "published": "2026-11-30T22:51:20+00:00"
+     "title": "U.S. military blows up alleged drug-smuggling boat, killing 6 people",
+     "summary": "At least 246 people have been killed in boat strikes since the Trump administration began targeting those it calls \"narcoterrorists\" in September 2025.",
+     "link": "https://www.cbsnews.com/news/us-military-blows-up-alleged-drug-boat-caribbean-6-killed/",
+     "published": "2026-12-01T11:29:00+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "Carney blasts 'shameful' World Aquatics move to strip Canada of events over Russian athlete ban",
-     "summary": "Carney defends his government's refusal to allow Russian athletes to compete in Canada under their national flag while Russia's war in Ukraine continues.",
-     "link": "https://www.pbs.org/newshour/world/carney-blasts-shameful-world-aquatics-move-to-strip-canada-of-events-over-russian-athlete-ban",
-     "published": "2026-11-30T22:30:24+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "School buses, hazmats wouldn't have to stop at many rail crossings under DOT plan",
-     "summary": "The U.S. Department of Transportation is considering removing a requirement that school buses and trucks hauling hazardous materials stop at more than 70,000 railroad crossings nationwide.",
-     "link": "https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan",
-     "published": "2026-11-30T22:12:15+00:00"
+     "title": "RFK Jr. names ally and MAHA supporter Dr. Sara Brenner as temporary head of FDA",
+     "summary": "Brenner becomes acting commissioner of the powerful health regulatory agency, two weeks after President Donald Trump pulled the nomination of Dr. Heidi Overton for the FDA amid signs of wavering support among Senate…",
+     "link": "https://www.pbs.org/newshour/politics/rfk-jr-names-ally-and-maha-supporter-dr-sara-brenner-as-temporary-head-of-fda",
+     "published": "2026-12-01T00:31:49+00:00"
     },
     {
      "source": "CBS News",
-     "title": "Why Do American Schools Keep Ignoring The Best Way To Teach?",
-     "summary": "A few years ago, reporter Emily Hanford's podcast \"Sold a Story\" exposed how badly American schools were teaching kids to read. It led to sweeping reform, including state laws requiring schools to use the best-tested…",
-     "link": "https://www.cbsnews.com/video/why-do-american-schools-keep-ignoring-the-best-way-to-teach/",
-     "published": "2026-11-30T22:46:00+00:00"
+     "title": "United Nations accuses Israel of committing war crimes in Lebanon",
+     "summary": "The United Nations Human Rights agency says both Israel and the Iran-backed Hezbollah group have committed war crimes during their conflict in Lebanon.",
+     "link": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+     "published": "2026-12-01T11:24:23+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+     "summary": "The U.N. human rights office says it has turned up \"reasonable grounds to believe\" that Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon since March.",
+     "link": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+     "published": "2026-12-01T10:38:36+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "How the Nvidia scandal heightens scrutiny of Chinese access to American chip technology",
-     "summary": "The scandal surrounding Nvidia CEO Jensen Huang is stirring debate over whether the U.S. is doing enough to keep advanced American-made microchips from going to China, its rival in the race to dominate artificial…",
-     "link": "https://www.pbs.org/newshour/world/how-the-nvidia-scandal-heightens-scrutiny-of-chinese-access-to-american-chip-technology",
-     "published": "2026-11-30T22:15:28+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
-     "summary": "Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon.",
-     "link": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
-     "published": "2026-11-30T20:46:16+00:00"
+     "title": "Spain's election results reflect Europe's growing shift to the right",
+     "summary": "Spain has become the latest European country to swing to the right, as voters ousted one of the continent's most prominent left-wing leaders. The defeat of Prime Minister Pedro Sánchez has set the stage for far-right…",
+     "link": "https://www.pbs.org/newshour/show/spains-election-results-reflect-europes-growing-shift-to-the-right",
+     "published": "2026-11-30T23:55:43+00:00"
     },
     {
      "source": "CBS News",
-     "title": "Judge temporarily halts Fort Hood gunman's firing squad execution",
-     "summary": "The man who killed 13 people and wounded 31 others in a shooting at the Army post in Fort Hood, Texas, in 2009 was set to die by firing squad Thursday, Dec. 3.",
-     "link": "https://www.cbsnews.com/news/nidal-hasan-fort-hood-firing-squad-execution-halted/",
-     "published": "2026-11-30T22:33:00+00:00"
+     "title": "Senate Democrats to elect leaders as Van Hollen takes on Schumer",
+     "summary": "Senate Democrats are set to elect their new leadership on Tuesday, determining who will helm their sizable majority in the new Congress following massive midterm gains.",
+     "link": "https://www.cbsnews.com/news/senate-democrats-schumer-van-hollen-leadership-election/",
+     "published": "2026-12-01T11:12:26+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing",
+     "summary": "The newly reinstated Nvidia CEO is set to testify to House and Senate committees this week, setting up a likely lengthy series of investigations into how the company's top AI chips ended up in China.",
+     "link": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+     "published": "2026-12-01T10:00:00+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "Quebec court ruling allows lawmakers to skip swearing allegiance to King Charles III",
-     "summary": "King Charles III is Canada's head of state, although the country is independent and the monarch's role is largely ceremonial.",
-     "link": "https://www.pbs.org/newshour/world/quebec-court-ruling-allows-lawmakers-to-skip-swearing-allegiance-to-king-charles-iii",
-     "published": "2026-11-30T21:41:10+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "These identical twins are making history, with one replacing the other in Congress",
-     "summary": "In January, Texas GOP Rep.-elect Trever Nehls will be sworn into the seat now held by his identical twin brother, Republican Rep. Troy Nehls.",
-     "link": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins",
-     "published": "2026-11-30T20:45:23+00:00"
+     "title": "Anthropic delays the training of its latest AI model over safety concerns",
+     "summary": "Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards, company CEO Dario Amodei said Monday.",
+     "link": "https://www.pbs.org/newshour/nation/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns",
+     "published": "2026-11-30T23:52:43+00:00"
     },
     {
      "source": "CBS News",
-     "title": "Democratic governor on why he signed his children up for Trump Accounts",
-     "summary": "Roughly 70 million children are eligible for Trump Accounts and, according to the White House, the Trump administration auto-enrolled roughly 60 million children into the tax-advantaged savings program in October. Jared…",
-     "link": "https://www.cbsnews.com/video/democratic-governor-why-he-signed-children-up-trump-accounts/",
-     "published": "2026-11-30T22:19:38+00:00"
+     "title": "Supreme Court to weigh whether states can ban AR-15s",
+     "summary": "This week, the Supreme Court is poised to consider whether AR-15-style rifles are protected by the Second Amendment.",
+     "link": "https://www.cbsnews.com/news/supreme-court-to-weigh-ban-ar-15-rifles-guns/",
+     "published": "2026-12-01T11:00:09+00:00"
     }
    ]
   }
