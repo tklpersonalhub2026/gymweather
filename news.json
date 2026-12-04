@@ -1,11 +1,18 @@
 {
- "updated": "2026-12-04T07:47:16.518587+00:00",
+ "updated": "2026-12-04T16:26:49.729701+00:00",
  "sections": [
   {
    "key": "local",
    "title": "LOCAL",
    "scope": "Park City · Summit · Wasatch",
    "items": [
+    {
+     "source": "TownLift",
+     "title": "SNAPPED: Backyard bobcat spotted in Pinebrook",
+     "summary": "PARK CITY, Utah — A Pinebrook resident caught a lucky glimpse of a bobcat taking a stroll through his backyard, capturing a few photos before the animal disappeared. “I just",
+     "link": "https://townlift.com/2026/12/snapped-backyard-bobcat-spotted-in-pinebrook/",
+     "published": "2026-12-04T16:02:20+00:00"
+    },
     {
      "source": "Park Record",
      "title": "Sundance Mountain Resort to open Friday",
@@ -22,10 +29,10 @@
     },
     {
      "source": "TownLift",
-     "title": "Storm arrives tonight with up to 14 inches for Park City resorts, two feet in the Cottonwoods",
-     "summary": "Park City is under Winter Weather Advisory with 3 - 7” of snow forecast late Thursday night through early Sunday morning and 16 – 24\" in the Cottonwood Canyons",
-     "link": "https://townlift.com/2026/12/winter-storm-to-bring-valley-snow-and-up-to-two-feet-in-the-mountains-starting-tonight/",
-     "published": "2026-12-03T21:48:41+00:00"
+     "title": "Sundance Resort opens with new high-speed lift and 165 acres of expanded terrain",
+     "summary": "SUNDANCE, Utah — Sundance Mountain Resort is kicking off its 2026-27 ski season Friday, Dec. 4, with a major mountain expansion, a new high-speed chairlift, and a redesigned trail map.",
+     "link": "https://townlift.com/2026/12/sundance-resort-opens-with-new-high-speed-lift-and-165-acres-of-expanded-terrain/",
+     "published": "2026-12-04T14:57:31+00:00"
     },
     {
      "source": "Park Record",
@@ -42,13 +49,6 @@
      "published": "2026-12-03T23:20:52+00:00"
     },
     {
-     "source": "TownLift",
-     "title": "Who can afford to serve? Summit County trims proposed raises for elected officials",
-     "summary": "Council members scale back proposed raises for elected officials amid a broader discussion about fiscal responsibility and who can afford to serve.",
-     "link": "https://townlift.com/2026/12/who-can-afford-to-serve-summit-county-weighs-elected-officials-pay/",
-     "published": "2026-12-03T21:29:38+00:00"
-    },
-    {
      "source": "KPCW",
      "title": "Park City, Summit County Shop With a Cop happens Saturday",
      "summary": "Local law enforcement will parade down state Route 224 in the morning for the annual holiday event.",
@@ -56,18 +56,18 @@
      "published": "2026-12-03T23:17:41+00:00"
     },
     {
+     "source": "TownLift",
+     "title": "Storm arrives tonight with up to 14 inches for Park City resorts, two feet in the Cottonwoods",
+     "summary": "Park City is under Winter Weather Advisory with 3 - 7” of snow forecast late Thursday night through early Sunday morning and 16 – 24\" in the Cottonwood Canyons",
+     "link": "https://townlift.com/2026/12/winter-storm-to-bring-valley-snow-and-up-to-two-feet-in-the-mountains-starting-tonight/",
+     "published": "2026-12-03T21:48:41+00:00"
+    },
+    {
      "source": "Park Record",
      "title": "West Hills sponsor says Summit County hasn’t resolved zoning issues that led to incorporation request, property rights lawsuit",
      "summary": "A property rights lawsuit seeking to stop the West Hills incorporation was dismissed after both sides agreed that recent election results rejecting the proposed town rendered the litigation moot. The post West Hills…",
      "link": "https://www.parkrecord.com/2026/12/03/west-hills-sponsor-says-summit-county-hasnt-resolved-zoning-issues-that-led-to-incorporation-request-property-rights-lawsuit/",
      "published": "2026-12-03T21:44:59+00:00"
-    },
-    {
-     "source": "TownLift",
-     "title": "New Canyons Village district can borrow and levy taxes. County officials say their oversight is limited",
-     "summary": "County Manager Shayne Scott said his opposition to PIDs dates to his work with the Utah League of Cities and Towns, when \"we felt it unfairly put the burden of infrastructure costs on the taxpayer and not on the…",
-     "link": "https://townlift.com/2026/12/summit-countys-role-in-public-infrastructure-districts-is-limited-after-approval-officials-say/",
-     "published": "2026-12-03T20:58:07+00:00"
     },
     {
      "source": "KPCW",
@@ -84,74 +84,74 @@
    "scope": "Utah",
    "items": [
     {
-     "source": "Deseret News",
-     "title": "Utah plans to revive American-based uranium processing",
-     "summary": "",
-     "link": "https://www.deseret.com/environment/2026/12/03/critical-minerals-recycling-plant-coming-to-utah/",
-     "published": "2026-12-04T03:30:00+00:00"
+     "source": "Salt Lake Tribune",
+     "title": "As SLC eyes huge land discount for The Other Side Village to expand, why are some tiny homes still empty?",
+     "summary": "As it seeks to expand, some residents are questioning how well a tiny-home village for on SLC's west side is actually serving homeless Utahns.",
+     "link": "https://www.sltrib.com/news/2026/12/04/slc-eyes-major-expansion-other/",
+     "published": "2026-12-04T16:24:46+00:00"
     },
     {
-     "source": "Salt Lake Tribune",
-     "title": "Why Utahns don’t need to worry if they see police cars and fire trucks at LDS Temple Square next Monday",
-     "summary": "With the Salt Lake Temple open house looming next year, the LDS Church will team up with Salt Lake City first responders next week for a training exercise on Temple Square.",
-     "link": "https://www.sltrib.com/religion/2026/12/03/lds-church-emergency-response/",
-     "published": "2026-12-03T23:54:13+00:00"
+     "source": "Deseret News",
+     "title": "Gov. Spencer Cox has been a farmer, a lawyer, a business leader — and now a drone builder",
+     "summary": "",
+     "link": "https://www.deseret.com/business/2026/12/04/cox-drones-vector-military-utah/",
+     "published": "2026-12-04T11:00:00+00:00"
     },
     {
      "source": "KSL",
-     "title": "USU's new live mascot Thistle joins Reindeer Express holiday events in northern Utah",
-     "summary": "The Reindeer Express is coming to northern Utah this month, bringing Santa, his reindeer and a variety of other animals to two Utah State University locations.",
-     "link": "https://www.ksl.com/article/51649653/usus-new-live-mascot-thistle-joins-reindeer-express-holiday-events-in-northern-utah",
-     "published": "2026-12-03T22:33:00+00:00"
-    },
-    {
-     "source": "Deseret News",
-     "title": "Opinion: Utah is leading the country in the wrong direction for measles",
-     "summary": "",
-     "link": "https://www.deseret.com/opinion/2026/12/03/utah-immunization-rate-keeps-falling/",
-     "published": "2026-12-04T01:26:13+00:00"
+     "title": "Hiring stalls as employers cut 6,000 jobs in November and wage growth was weak",
+     "summary": "Hiring unexpectedly stalled last month as employers cut 6,000 jobs, after economists had expected to see a solid 90,000 new jobs in November.",
+     "link": "https://www.ksl.com/article/51649781/hiring-stalls-as-employers-cut-6000-jobs-in-november-and-wage-growth-was-weak",
+     "published": "2026-12-04T08:45:36+00:00"
     },
     {
      "source": "Salt Lake Tribune",
-     "title": "University of Utah evacuates a building after finding bottles of ‘aging’ chemicals that could explode",
-     "summary": "Peroxide formers are extremely reactive and considered some of the most dangerous items in a lab. One University of Utah building was evacuated when \"aging\" bottles of those chemicals were found.",
-     "link": "https://www.sltrib.com/news/education/2026/12/03/university-utah-finds-aging/",
-     "published": "2026-12-03T23:17:29+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "About 1 in 3 Americans skipped medical care in recent months because of costs, new Gallup poll finds",
-     "summary": "Healthcare costs have risen sharply in the past few years, and a large new survey shows that struggles are widespread.",
-     "link": "https://www.ksl.com/article/51649546/about-1-in-3-americans-skipped-medical-care-in-recent-months-because-of-costs-new-gallup-poll-finds",
-     "published": "2026-12-03T22:17:00+00:00"
+     "title": "Tribune editorial: Utahns should be helping our immigrant neighbors avoid vile scams",
+     "summary": "“A nation of immigrants should be making every effort to help the next generation of newcomers proceed legally, and without fear,” The Salt Lake Tribune editorial board writes.",
+     "link": "https://www.sltrib.com/opinion/editorial/2026/12/04/tribune-editorial-how-utahns-can/",
+     "published": "2026-12-04T13:05:00+00:00"
     },
     {
      "source": "Deseret News",
-     "title": "5 things we learned about Taylor Swift from the Hollywood Reporter cover story",
+     "title": "Opinion: AI is writing laws in small cities. We need to pay close attention",
      "summary": "",
-     "link": "https://www.deseret.com/entertainment/2026/12/03/5-things-we-learned-about-taylor-swift-from-the-hollywood-reporter-cover-story/",
-     "published": "2026-12-03T23:09:00+00:00"
+     "link": "https://www.deseret.com/opinion/2026/12/04/ai-ordinance-kingsland-georgia-handing-over-humanity/",
+     "published": "2026-12-04T11:00:00+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "'New lease on life': How robotic-assisted knee surgery helped a St. George retiree get moving again",
+     "summary": "A 70-year-old St. George man is getting back to the outdoor activities he loves after undergoing robotic-assisted knee replacement surgery at Intermountain Health St. George Regional Hospital.",
+     "link": "https://www.ksl.com/article/51649731/new-lease-on-life-how-robotic-assisted-knee-surgery-helped-a-st-george-retiree-get-moving-again",
+     "published": "2026-12-04T08:28:30+00:00"
     },
     {
      "source": "Salt Lake Tribune",
-     "title": "Justice will not be disqualified from case over signing petition to repeal Proposition 4",
-     "summary": "Utah Supreme Court Justice Michael Menssen, who signed a petition to repeal Proposition 4's ban on partisan gerrymandering, will not be disqualified from hearing a related case involving the Proposition 4 plaintiffs.",
-     "link": "https://www.sltrib.com/news/politics/2026/12/03/justice-menssen-signed-petition/",
-     "published": "2026-12-03T23:07:13+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "New COVID-19 variant found in Utah; officials urge vaccination",
-     "summary": "Health officials say that evidence of a new strain of COVID-19 was detected by wastewater sampling. Utah is among multiple states where the strain is appearing.",
-     "link": "https://www.ksl.com/article/51649714/new-covid-19-variant-found-in-utah-officials-urge-vaccination",
-     "published": "2026-12-03T22:06:00+00:00"
+     "title": "Letter: Are these the people we want to be our judges?",
+     "summary": "",
+     "link": "https://www.sltrib.com/opinion/letters/2026/12/04/letter-are-these-people-we-want-be/",
+     "published": "2026-12-04T13:01:00+00:00"
     },
     {
      "source": "Deseret News",
-     "title": "How this Utah senator wants to get the world involved in saving the Great Salt Lake",
+     "title": "Have the Democrats won the culture war or is it just in remission?",
      "summary": "",
-     "link": "https://www.deseret.com/politics/2026/12/03/curtis-wants-global-help-to-save-great-salt-lake/",
-     "published": "2026-12-03T22:50:39+00:00"
+     "link": "https://www.deseret.com/politics/2026/12/04/culture-war-midterms-democrats-woke-identity-politics/",
+     "published": "2026-12-04T11:00:00+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Provo plans hotel, restaurants near airport",
+     "summary": "During Tuesday's City Council meeting, Provo City selected Philo Ventures to develop a five-acre property near Provo Airport and Epic Sports Park.",
+     "link": "https://www.ksl.com/article/51649732/provo-plans-hotel-restaurants-near-airport",
+     "published": "2026-12-04T08:12:37+00:00"
+    },
+    {
+     "source": "Salt Lake Tribune",
+     "title": "Letter: Utahns deserve to be privy to how an election is administered. Lt. Gov. Henderson’s record deserves more scrutiny.",
+     "summary": "",
+     "link": "https://www.sltrib.com/opinion/letters/2026/12/04/letter-utahns-deserve-be-privy-how/",
+     "published": "2026-12-04T13:01:00+00:00"
     }
    ]
   },
@@ -162,73 +162,73 @@
    "items": [
     {
      "source": "CBS News",
-     "title": "Judge extends block on arch, siding with veterans and Kennedy family",
-     "summary": "A federal judge extended her block on a 250-foot triumphal arch backed by President Trump, siding with city and state governments, Vietnam War veterans and Kennedy family members.",
-     "link": "https://www.cbsnews.com/news/judge-extends-block-trump-triumphal-arch-veterans-kennedy-family/",
-     "published": "2026-12-04T07:38:32+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
-     "summary": "The move follows claims by President Trump that the peace prize is political and tied to the Norwegian government. Trump has long coveted for himself what is considered one of the world's most prestigious honors.",
-     "link": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
-     "published": "2026-12-04T07:12:34+00:00"
+     "title": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
+     "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
+     "link": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+     "published": "2026-12-04T16:26:18+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "Nvidia CEO grilled over chip smuggling, alleged spy ties and national security",
-     "summary": "In a combative hearing on Capitol Hill, lawmakers doggedly questioned Nvidia CEO Jensen Huang, accusing him of lying about his knowledge of chip smuggling to China and his affair with an alleged spy. The first public…",
-     "link": "https://www.pbs.org/newshour/show/nvidia-ceo-grilled-over-chip-smuggling-alleged-spy-ties-and-national-security",
-     "published": "2026-12-03T23:55:55+00:00"
+     "title": "Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations",
+     "summary": "President Donald Trump on Thursday signed 63 pardons and commutations, including for people convicted on drug charges and Clean Air Act violations, the White House said.",
+     "link": "https://www.pbs.org/newshour/politics/trump-signs-63-pardons-and-commutations-including-for-drug-charges-and-clean-air-act-violations",
+     "published": "2026-12-04T16:19:39+00:00"
     },
     {
      "source": "NPR",
-     "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
-     "summary": "González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.",
-     "link": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
-     "published": "2026-12-04T06:32:22+00:00"
+     "title": "Remembering Oscar-winning actor Michael Caine",
+     "summary": "Caine, who died on Dec. 1, appeared in more than 100 films over the course of his career, including Alfie, The Ipcress File and The Dark Knight Batman films. Originally broadcast in 1992 and 2010.",
+     "link": "https://www.npr.org/2026/12/04/nx-s1-6063485/remembering-oscar-winning-actor-michael-caine",
+     "published": "2026-12-04T15:33:28+00:00"
     },
     {
      "source": "CBS News",
-     "title": "Democrat Jake Johnson flips Minnesota House seat in major upset",
-     "summary": "Democrat Jake Johnson flipped Minnesota's 1st Congressional District after a dayslong recount confirmed his narrow victory over Republican Rep. Brad Finstad, CBS News projected Thursday.",
-     "link": "https://www.cbsnews.com/news/jake-johnson-democrat-first-congressional-district/",
-     "published": "2026-12-04T02:16:00+00:00"
+     "title": "Forensics student jailed for life for murder copying \"Dexter\" TV show",
+     "summary": "British college student Benjamin Day was jailed for life for murdering Maria Saceanu in a scene emulating the TV series \"Dexter.\"",
+     "link": "https://www.cbsnews.com/news/dexter-murder-benjamin-day-maria-saceanu/",
+     "published": "2026-12-04T16:16:37+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks",
-     "summary": "One of the senators pressing Nvidia CEO Jensen Huang on Thursday was Indiana Republican Jim Banks. The senator has long advocated tighter restrictions on the sale of advanced American technology to China, and Banks…",
-     "link": "https://www.pbs.org/newshour/show/huang-knew-chips-went-to-china-and-wants-to-sell-more-says-gop-sen-banks",
-     "published": "2026-12-03T23:50:33+00:00"
-    },
-    {
-     "source": "CBS News",
-     "title": "Democrats have flipped 49 House seats. Here's the breakdown.",
-     "summary": "Democrats won control of the House by flipping dozens of Republican-held seats, picking up perennial swing districts and seats that were once considered deep red.",
-     "link": "https://www.cbsnews.com/news/house-districts-flipped-2026-midterm-elections/",
-     "published": "2026-12-04T02:02:28+00:00"
-    },
-    {
-     "source": "PBS NewsHour",
-     "title": "News Wrap: Execution of Fort Hood shooter rescheduled to Saturday",
-     "summary": "In our news wrap Thursday, the Army said the execution of Fort Hood shooter Nidal Hasan has been rescheduled to Saturday after a federal appeals court allowed it to proceed, President Trump signed 63 pardons and…",
-     "link": "https://www.pbs.org/newshour/show/news-wrap-execution-of-fort-hood-shooter-rescheduled-to-saturday",
-     "published": "2026-12-03T23:45:49+00:00"
+     "title": "Ex-Trump adviser John Bolton will be sentenced for sending classified material to relatives",
+     "summary": "Former Trump administration national security adviser John Bolton is scheduled to be sentenced Friday for illegally sending classified information to relatives, a crime that prosecutors decried as a reckless threat to…",
+     "link": "https://www.pbs.org/newshour/politics/ex-trump-adviser-john-bolton-will-be-sentenced-for-sending-classified-material-to-relatives",
+     "published": "2026-12-04T15:36:45+00:00"
     },
     {
      "source": "NPR",
-     "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
-     "summary": "The court denied a request from a Maine parent for his son to be exempted from state-mandated vaccines.",
-     "link": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
-     "published": "2026-12-03T21:55:01+00:00"
+     "title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+     "summary": "Sen. Chris Van Hollen says Commerce Secretary Howard Lutnick knew about warnings of Nvidia chip smuggling to China and \"did nothing about it.\"",
+     "link": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+     "published": "2026-12-04T11:42:37+00:00"
     },
     {
      "source": "CBS News",
-     "title": "Judge orders immediate release of Princeton student detained by ICE",
-     "summary": "Eva Yi Xie, a third-year Ph.D. student at Princeton University, was detained by U.S. Immigration and Customs Enforcement last month at Reagan National Airport after attending a neuroscience conference.",
-     "link": "https://www.cbsnews.com/news/eva-yi-xie-release-princeton-student-detained-ice/",
-     "published": "2026-12-04T01:47:53+00:00"
+     "title": "Fort Hood shooter's execution to be held Saturday as lawyers ask for pause",
+     "summary": "Former Army Maj. Nidal Hasan is scheduled to be executed by firing squad on Saturday, however, his lawyers have made a final appeal to the Supreme Court to try to halt his death.",
+     "link": "https://www.cbsnews.com/video/fort-hood-shooters-execution-to-be-held-saturday-as-lawyers-ask-for-pause/",
+     "published": "2026-12-04T16:09:49+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "U.S. hiring stalls as employers cut 6,000 jobs in November and wage growth was weak",
+     "summary": "U.S. hiring unexpectedly stalled last month as employers cut 6,000 jobs. Economists had expected to see a solid 90,000 new jobs in November. The Labor Department also reported Friday that revisions had shaved 78,000…",
+     "link": "https://www.pbs.org/newshour/economy/u-s-hiring-stalls-as-employers-cut-6000-jobs-in-november-and-wage-growth-was-weak",
+     "published": "2026-12-04T15:03:03+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "Senators subpoena Nvidia's board. And, the Gulf war could expand after recent strikes",
+     "summary": "Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed.",
+     "link": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+     "published": "2026-12-04T11:40:42+00:00"
+    },
+    {
+     "source": "CBS News",
+     "title": "Russia slams Ukraine with fiery drone attacks",
+     "summary": "Another winter of war looms for Ukraine as Russia's war continues. Ramy Inocencio has the latest.",
+     "link": "https://www.cbsnews.com/video/russia-slams-ukraine-with-fiery-drone-attacks/",
+     "published": "2026-12-04T16:08:55+00:00"
     }
    ]
   }
