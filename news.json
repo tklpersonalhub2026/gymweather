@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:28:59.697260+00:00",
+ "updated": "2026-12-05T04:40:37.459042+00:00",
  "sections": [
   {
    "key": "local",
@@ -8,10 +8,10 @@
    "items": [
     {
      "source": "KPCW",
-     "title": "Summit County approves $16M Kimball Junction pedestrian bridge deal",
-     "summary": "A construction schedule has not been announced, since the design has yet to be finalized.",
-     "link": "https://www.kpcw.org/summit-county/2026-12-04/summit-county-approves-16m-kimball-junction-pedestrian-bridge-deal",
-     "published": "2026-12-04T23:19:45+00:00"
+     "title": "Park City marks Hanukkah with Main Street menorah lighting, parade",
+     "summary": "Chabad of Park City will celebrate Hanukkah with a public menorah lighting Sunday at Miners Park and a car parade Wednesday through Old Town.",
+     "link": "https://www.kpcw.org/local-news/2026-12-04/park-city-marks-hanukkah-with-main-street-menorah-lighting-parade",
+     "published": "2026-12-05T02:42:50+00:00"
     },
     {
      "source": "Park Record",
@@ -29,10 +29,10 @@
     },
     {
      "source": "KPCW",
-     "title": "Longest-serving Summit County councilmember to retire",
-     "summary": "This week the county celebrated Chris Robinson, known for his negotiating skills, quirky habits and humor.",
-     "link": "https://www.kpcw.org/summit-county/2026-12-04/longest-serving-summit-county-councilmember-to-retire",
-     "published": "2026-12-04T23:10:08+00:00"
+     "title": "Wasatch County defends Daniels Canyon mine appeal as taxpayer group questions costs",
+     "summary": "Wasatch County says it would draw from reserves if it has to pay about $400,000 in attorney fees in the Daniels Canyon mine dispute.",
+     "link": "https://www.kpcw.org/local-news/2026-12-04/wasatch-county-defends-daniels-canyon-mine-appeal-as-taxpayer-group-questions-costs",
+     "published": "2026-12-05T00:28:12+00:00"
     },
     {
      "source": "Park Record",
@@ -50,10 +50,10 @@
     },
     {
      "source": "KPCW",
-     "title": "Wasatch County Councilmember-elect Rachel Kahler to lead Heber Valley Chamber",
-     "summary": "Incoming Wasatch County Councilmember Rachel Kahler was also tapped as the new Heber Valley Chamber manager. The Heber City resident plans to keep the roles separate.",
-     "link": "https://www.kpcw.org/wasatch-county/2026-12-04/wasatch-county-councilmember-elect-rachel-kahler-to-lead-heber-valley-chamber",
-     "published": "2026-12-04T23:04:19+00:00"
+     "title": "Wasatch County approves $131.2M budget for 2027",
+     "summary": "Wasatch County’s final 2027 budget adds revenue and staffing for an expanded justice court while removing $300,000 previously set aside for public safety initiatives.",
+     "link": "https://www.kpcw.org/wasatch-county/2026-12-04/wasatch-county-approves-131-2m-budget-for-2027",
+     "published": "2026-12-05T00:13:43+00:00"
     },
     {
      "source": "Park Record",
@@ -71,10 +71,10 @@
     },
     {
      "source": "KPCW",
-     "title": "Park City Mountain extends free parking extra week",
-     "summary": "Mountain Village surface will be free through Dec. 13.",
-     "link": "https://www.kpcw.org/summit-county/2026-12-04/park-city-mountain-extends-free-parking-extra-week",
-     "published": "2026-12-04T22:06:22+00:00"
+     "title": "Summit County approves $16M Kimball Junction pedestrian bridge deal",
+     "summary": "A construction schedule has not been announced, since the design has yet to be finalized.",
+     "link": "https://www.kpcw.org/summit-county/2026-12-04/summit-county-approves-16m-kimball-junction-pedestrian-bridge-deal",
+     "published": "2026-12-04T23:19:45+00:00"
     }
    ]
   },
@@ -85,10 +85,17 @@
    "items": [
     {
      "source": "Deseret News",
-     "title": "Kennedy Center renovations cleared, arch construction curbed",
+     "title": "Billboards say Utah wants Bears Ears to be bigger. A Blanding lawmaker objects",
      "summary": "",
-     "link": "https://www.deseret.com/politics/2026/12/04/judges-rule-on-two-trump-construction-projects/",
-     "published": "2026-12-04T23:16:02+00:00"
+     "link": "https://www.deseret.com/environment/2026/12/04/local-mayor-responds-to-bears-ears-campaign/",
+     "published": "2026-12-05T03:59:00+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions",
+     "summary": "Iran was hosting a summit of its Eurasian neighbors on Friday in hopes of showing the limits of sweeping U.S. sanctions.",
+     "link": "https://www.ksl.com/article/51649777/iran-courts-its-neighbors-as-it-seeks-relief-from-the-us-blockade-and-sanctions",
+     "published": "2026-12-04T21:37:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -98,18 +105,18 @@
      "published": "2026-12-04T16:38:30+00:00"
     },
     {
-     "source": "KSL",
-     "title": "After Stratos controversy, Box Elder County leaders ban big data centers, OK guidelines for smaller ones",
-     "summary": "After the tumultuous experience with the Stratos project, Box Elder County leaders have banned large data centers and created guidelines for smaller ones.",
-     "link": "https://www.ksl.com/article/51649868/after-stratos-controversy-box-elder-county-leaders-ban-big-data-centers-ok-guidelines-for-smaller-ones",
-     "published": "2026-12-04T16:03:08+00:00"
+     "source": "Deseret News",
+     "title": "F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot",
+     "summary": "",
+     "link": "https://www.deseret.com/u-s-world/2026/12/04/f-16-goes-down-over-strait-of-hormuz/",
+     "published": "2026-12-05T01:22:58+00:00"
     },
     {
-     "source": "Deseret News",
-     "title": "His county said he couldn’t bring a firearm to synagogue",
-     "summary": "",
-     "link": "https://www.deseret.com/politics/2026/12/04/appeals-court-lifts-maryland-firearm-ban-near-synagouge/",
-     "published": "2026-12-04T23:13:52+00:00"
+     "source": "KSL",
+     "title": "St. George couple selected to help decorate White House for Christmas",
+     "summary": "A St. George couple got the opportunity of a lifetime, helping decorate the White House for Christmas after being selected from a pool of more than 15,000 hopefuls.",
+     "link": "https://www.ksl.com/article/51649885/st-george-couple-selected-to-help-decorate-white-house-for-christmas",
+     "published": "2026-12-04T21:04:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -119,25 +126,18 @@
      "published": "2026-12-04T16:24:46+00:00"
     },
     {
-     "source": "KSL",
-     "title": "Have You Seen This? Paralympian stuns audience in 'Dancing with the Stars' finale",
-     "summary": "Yes, it has been over a week since the \"Dancing with the Stars\" finale, but that doesn't mean I've recovered from the masterpiece that was champion Ezra Frech's freestyle.",
-     "link": "https://www.ksl.com/article/51649917/have-you-seen-this-paralympian-stuns-audience-in-dancing-with-the-stars-finale",
-     "published": "2026-12-04T15:58:35+00:00"
-    },
-    {
      "source": "Deseret News",
-     "title": "Park Service tweaks fee structure at 11 national parks, to charge more international visitors",
-     "summary": "It will soon cost more for many international visitors who use tours to reach two of Utah's most visited parks.",
-     "link": "https://www.deseret.com/utah/2026/12/04/park-service-tweaks-fee-structure-at-11-national-parks-including-2-in-utah/",
-     "published": "2026-12-04T22:52:47+00:00"
+     "title": "Kennedy Center renovations cleared, arch construction curbed",
+     "summary": "",
+     "link": "https://www.deseret.com/politics/2026/12/04/judges-rule-on-two-trump-construction-projects/",
+     "published": "2026-12-04T23:16:02+00:00"
     },
     {
      "source": "KSL",
-     "title": "Flu is surging across the US, fueled by shopping and holiday gatherings",
-     "summary": "Flu season is intensifying, with over half the states reporting high levels of viral activity. The CDC says 30 states reported high or very high levels of flu-like illness last week.",
-     "link": "https://www.ksl.com/article/51649893/flu-is-surging-across-the-us-fueled-by-shopping-and-holiday-gatherings",
-     "published": "2026-12-04T15:00:50+00:00"
+     "title": "'Not relics of the past': Indigenous baskets focus of new Natural History Museum of Utah exhibit",
+     "summary": "Baskets made by members of the varied Native American tribes in the state are the focus of a new exhibit at the Natural History Museum of Utah.",
+     "link": "https://www.ksl.com/article/51649945/not-relics-of-the-past-indigenous-baskets-focus-of-new-natural-history-museum-of-utah-exhibit",
+     "published": "2026-12-04T20:29:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -148,10 +148,10 @@
     },
     {
      "source": "Deseret News",
-     "title": "Utah’s renters rank among the youngest in the country",
+     "title": "His county said he couldn’t bring a firearm to synagogue",
      "summary": "",
-     "link": "https://www.deseret.com/u-s-world/2026/12/04/provo-has-nations-youngest-renters-analysis-finds-salt-lake-and-ogden-renters-are-also-younger-than-many-in-the-us/",
-     "published": "2026-12-04T22:40:47+00:00"
+     "link": "https://www.deseret.com/politics/2026/12/04/appeals-court-lifts-maryland-firearm-ban-near-synagouge/",
+     "published": "2026-12-04T23:13:52+00:00"
     }
    ]
   },
@@ -162,17 +162,38 @@
    "items": [
     {
      "source": "CBS News",
-     "title": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
-     "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
-     "link": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
-     "published": "2026-12-04T23:25:02+00:00"
+     "title": "Trump names Mike Waltz as White House press secretary",
+     "summary": "President Trump announced late Friday that U.S. Ambassador to the United Nations Mike Waltz will serve as his next White House press secretary starting in January.",
+     "link": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/",
+     "published": "2026-12-05T04:25:37+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+     "summary": "U.S. House lawmakers released a 253-page transcript from Jensen Huang's nearly 12 hours of closed-door testimony earlier this week before his blistering Senate hearing.",
+     "link": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+     "published": "2026-12-05T03:49:54+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "San Antonio police say a person shot by ICE officer is hospitalized in critical condition",
-     "summary": "A person was shot by an ICE officer and taken to a hospital, authorities said Friday after the latest in a string of shootings since President Donald Trump launched a nationwide immigration crackdown after he returned…",
-     "link": "https://www.pbs.org/newshour/nation/san-antonio-police-say-a-person-shot-by-ice-officer-is-hospitalized-in-critical-condition",
-     "published": "2026-12-04T23:09:16+00:00"
+     "title": "110 House members and 19 senators will not return to their seats in Congress next term",
+     "summary": "Nearly one in four members of Congress will not return to their current seats when the new Congress convenes in January.",
+     "link": "https://www.pbs.org/newshour/politics/110-house-members-and-19-senators-will-not-return-to-their-seats-in-congress-next-term",
+     "published": "2026-12-05T00:19:56+00:00"
+    },
+    {
+     "source": "CBS News",
+     "title": "Man in surgery after being shot by ICE agent in San Antonio",
+     "summary": "A man is undergoing surgery after being shot by a U.S. Immigration and Customs Enforcement officer in San Antonio on Friday, local officials said.",
+     "link": "https://www.cbsnews.com/news/man-shot-ice-san-antonio/",
+     "published": "2026-12-05T04:08:50+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "F-16 goes down over Strait of Hormuz and drone boat helps rescue pilot, U.S. says",
+     "summary": "President Donald Trump said Friday that an F-16 fighter jet crashed in the Middle East but the pilot is \"fine\" and in \"great shape.\" The president, however, said it's unclear exactly what happened to the plane.",
+     "link": "https://www.pbs.org/newshour/world/f-16-goes-down-over-strait-of-hormuz-and-drone-boat-helps-rescue-pilot-u-s-says",
+     "published": "2026-12-05T00:01:12+00:00"
     },
     {
      "source": "NPR",
@@ -183,17 +204,17 @@
     },
     {
      "source": "CBS News",
-     "title": "F-16 downed near Strait of Hormuz, pilot rescued",
-     "summary": "An American F-16 fighter jet went down near the Strait of Hormuz on Friday, two U.S. officials told CBS News.",
-     "link": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
-     "published": "2026-12-04T23:19:35+00:00"
+     "title": "Highlights from Nvidia CEO Jensen Huang's 12-hour House interview",
+     "summary": "It was the first time since being ousted and then reinstated as CEO that Nvidia's Jensen Huang appeared before lawmakers. The House members who questioned him were not satisfied.",
+     "link": "https://www.cbsnews.com/news/jensen-huang-transcript-release/",
+     "published": "2026-12-05T04:02:54+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "Fact-checking Jensen Huang's Senate testimony against his past comments",
-     "summary": "During the three-hour-plus hearing before the Senate Banking, Housing and Urban Affairs Committee on Dec. 3, Huang offered several answers that appeared to contradict what he had said previously.",
-     "link": "https://www.pbs.org/newshour/politics/fact-checking-jensen-huangs-senate-testimony-against-his-past-comments",
-     "published": "2026-12-04T22:01:41+00:00"
+     "title": "Economy 'closer to 1920s' than we should be comfortable with, economist warns",
+     "summary": "The U.S. economy unexpectedly lost 6,000 jobs in November, falling well short of expectations. Economists had predicted a gain of 90,000 jobs. The unemployment rate did tick down to 4% due in part to more Americans…",
+     "link": "https://www.pbs.org/newshour/show/economy-closer-to-1920s-than-we-should-be-comfortable-with-economist-warns",
+     "published": "2026-12-04T23:55:38+00:00"
     },
     {
      "source": "NPR",
@@ -204,31 +225,10 @@
     },
     {
      "source": "CBS News",
-     "title": "Huang lost security clearance after leaving Nvidia last month",
-     "summary": "Although Jensen Huang was reinstated as Nvidia CEO on Nov. 23, as of Friday — 11 days later — his security clearance had not been restored, according to three sources.",
-     "link": "https://www.cbsnews.com/news/jensen-huang-nvidia-security-clearance-resignation/",
-     "published": "2026-12-04T23:18:53+00:00"
-    },
-    {
-     "source": "PBS NewsHour",
-     "title": "Small plane drops leaflets over Havana calling for free elections in Cuba",
-     "summary": "A small plane dropped leaflets over Havana on Friday demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
-     "link": "https://www.pbs.org/newshour/world/small-plane-drops-leaflets-over-havana-calling-for-free-elections-in-cuba",
-     "published": "2026-12-04T21:40:52+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
-     "summary": "Bolton was a former national security adviser to President Trump who later became a staunch critic of the president.",
-     "link": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
-     "published": "2026-12-04T19:33:51+00:00"
-    },
-    {
-     "source": "CBS News",
-     "title": "Nvidia's Huang to appear for classified hearing with House Intel",
-     "summary": "Huang has already answered questions from other House committee leaders, as well as the Senate Banking Committee.",
-     "link": "https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-hearing/",
-     "published": "2026-12-04T22:46:03+00:00"
+     "title": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
+     "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
+     "link": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+     "published": "2026-12-05T03:48:14+00:00"
     }
    ]
   }
