@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:11:33.419434+00:00",
+ "updated": "2026-12-07T01:17:05.284427+00:00",
  "sections": [
   {
    "key": "local",
@@ -8,10 +8,10 @@
    "items": [
     {
      "source": "TownLift",
-     "title": "Solo skier survives avalanche burial, snowmobilers rescued as storm drops over 2 feet of snow",
-     "summary": "A 62-year-old backcountry skier was injured in an avalanche near Alta and Brighton on Saturday, and two snowmobilers were rescued from whiteout conditions in the Uinta Mountains the same afternoon,",
-     "link": "https://townlift.com/2026/12/solo-skier-survives-avalanche-burial-snowmobilers-rescued-as-storm-drops-over-2-feet-of-snow/",
-     "published": "2026-12-06T18:06:41+00:00"
+     "title": "A greener Christmas: Recycle Utah shares tips for a less wasteful holiday season",
+     "summary": "From creative gift wrapping to freezing holiday leftovers, small changes can help Summit County residents reduce seasonal waste.",
+     "link": "https://townlift.com/2026/12/a-greener-christmas-recycle-utah-shares-tips-for-a-less-wasteful-holiday-season/",
+     "published": "2026-12-06T19:12:53+00:00"
     },
     {
      "source": "Park Record",
@@ -29,10 +29,10 @@
     },
     {
      "source": "TownLift",
-     "title": "Park City Transit switches to winter schedule Sunday with increased service, seasonal express routes",
-     "summary": "PARK CITY, Utah — Park City Municipal’s winter bus schedule takes effect Sunday, Dec. 6, bringing seasonal express routes, more frequent service, and schedule adjustments intended to improve reliability during",
-     "link": "https://townlift.com/2026/12/park-city-transit-switches-to-winter-schedule-sunday-with-increased-service-seasonal-express-routes/",
-     "published": "2026-12-06T16:56:08+00:00"
+     "title": "Solo skier survives avalanche burial, snowmobilers rescued as storm drops over 2 feet of snow",
+     "summary": "A 62-year-old backcountry skier was injured in an avalanche near Alta and Brighton on Saturday, and two snowmobilers were rescued from whiteout conditions in the Uinta Mountains the same afternoon,",
+     "link": "https://townlift.com/2026/12/solo-skier-survives-avalanche-burial-snowmobilers-rescued-as-storm-drops-over-2-feet-of-snow/",
+     "published": "2026-12-06T18:06:41+00:00"
     },
     {
      "source": "Park Record",
@@ -49,18 +49,18 @@
      "published": "2026-12-05T00:28:12+00:00"
     },
     {
+     "source": "TownLift",
+     "title": "Park City Transit switches to winter schedule Sunday with increased service, seasonal express routes",
+     "summary": "PARK CITY, Utah — Park City Municipal’s winter bus schedule takes effect Sunday, Dec. 6, bringing seasonal express routes, more frequent service, and schedule adjustments intended to improve reliability during",
+     "link": "https://townlift.com/2026/12/park-city-transit-switches-to-winter-schedule-sunday-with-increased-service-seasonal-express-routes/",
+     "published": "2026-12-06T16:56:08+00:00"
+    },
+    {
      "source": "Park Record",
      "title": "Scene Happenings: Dec. 5 and beyond",
      "summary": "Here is short list of events and other activities set in and around Park City. The post Scene Happenings: Dec. 5 and beyond appeared first on Park Record .",
      "link": "https://www.parkrecord.com/2026/12/05/scene-happenings-dec-5-and-beyond/",
      "published": "2026-12-05T21:28:00+00:00"
-    },
-    {
-     "source": "TownLift",
-     "title": "UTA expands ski bus service in Cottonwood Canyons, with added trips starting Sunday",
-     "summary": "COTTONWOOD HEIGHTS, Utah — Utah Transit Authority’s ski bus service returns Sunday, with additional trips planned in Big and Little Cottonwood canyons through a partnership with the Utah Department of",
-     "link": "https://townlift.com/2026/12/uta-expands-ski-bus-service-in-cottonwood-canyons-with-added-trips-starting-sunday/",
-     "published": "2026-12-05T18:28:03+00:00"
     },
     {
      "source": "KPCW",
@@ -85,10 +85,17 @@
    "items": [
     {
      "source": "Deseret News",
-     "title": "Opinion: AI is making knowledge cheap. Education must still make us wise",
+     "title": "A story about soft baseballs, ‘Shark Tank,’ and a dad who didn’t want kids to get hurt",
      "summary": "",
-     "link": "https://www.deseret.com/opinion/2026/12/06/educate-for-wisdom-not-just-wealth/",
-     "published": "2026-12-06T18:00:00+00:00"
+     "link": "https://www.deseret.com/utah/2026/12/06/benson-a-story-about-baseball-shark-tank-and-a-dad/",
+     "published": "2026-12-07T00:30:00+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Jaina Spagis, who cares for stray cats, is the 2026 CNN Hero of the Year",
+     "summary": "Jaina Spagis, whose nonprofit cares for the overwhelming number of stray and feral cats living on the streets in San Bernardino, California, is the 2026 CNN Hero of the Year.",
+     "link": "https://www.ksl.com/article/51650110/jaina-spagis-who-cares-for-stray-cats-is-the-2026-cnn-hero-of-the-year",
+     "published": "2026-12-06T16:43:11+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -98,18 +105,18 @@
      "published": "2026-12-06T15:29:00+00:00"
     },
     {
-     "source": "KSL",
-     "title": "St. John's Lutheran Church serves community since late-1800s",
-     "summary": "St. John's Lutheran Church was built in 1937, but impacted the growing minds of children for years before the building was completed. The legacy of education is expected to continue long into the future.",
-     "link": "https://www.ksl.com/article/51648170/st-johns-lutheran-church-serves-community-since-late-1800s",
-     "published": "2026-12-06T10:47:00+00:00"
+     "source": "Deseret News",
+     "title": "Opinion: AI is making knowledge cheap. Education must still make us wise",
+     "summary": "",
+     "link": "https://www.deseret.com/opinion/2026/12/06/educate-for-wisdom-not-just-wealth/",
+     "published": "2026-12-06T18:00:00+00:00"
     },
     {
-     "source": "Deseret News",
-     "title": "Deseret News archives: What made the Nova Scotia ship disaster in 1917 such a big deal?",
-     "summary": "",
-     "link": "https://www.deseret.com/utah/2024/12/06/deseret-news-archives-what-made-the-nova-scotia-disaster-in-1917-such-a-big-deal/",
-     "published": "2026-12-06T16:31:13+00:00"
+     "source": "KSL",
+     "title": "Reports examine progress made, challenges faced by Hispanic, American Indian women in Utah",
+     "summary": "Two reports released by the Utah Women and Leadership Project shed light on persistent disparities for American Indian and Hispanic women in the Beehive State.",
+     "link": "https://www.ksl.com/article/51649876/reports-examine-progress-made-challenges-faced-by-hispanic-american-indian-women-in-utah",
+     "published": "2026-12-06T16:04:07+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -120,31 +127,10 @@
     },
     {
      "source": "KSL",
-     "title": "Michigan fires Kyle Whittingham after only one season, owes about $25 million for buyout",
-     "summary": "Michigan has fired Kyle Whittingham after only one season, the shortest stint for a football coach at the school in more than a century.",
-     "link": "https://www.ksl.com/article/51650183/michigan-fires-kyle-whittingham-after-only-one-season-owes-about-25-million-for-buyout",
-     "published": "2026-12-06T10:12:15+00:00"
-    },
-    {
-     "source": "Salt Lake Tribune",
-     "title": "Opinion: A novel way to fight unjust healthcare bans: Fly right over them.",
-     "summary": "",
-     "link": "https://www.sltrib.com/opinion/commentary/2026/12/06/opinion-novel-way-fight-unjust/",
-     "published": "2026-12-06T13:00:01+00:00"
-    },
-    {
-     "source": "Deseret News",
-     "title": "Opinion: Warren Buffett was a strong voice against gambling",
-     "summary": "",
-     "link": "https://www.deseret.com/opinion/2026/12/06/why-warren-buffett-disliked-gambling/",
-     "published": "2026-12-06T11:00:01+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "Chuck Schumer won't run in 2028, ending a career that's shaped his party",
-     "summary": "Senate Democratic leader Chuck Schumer says he won't seek reelection in 2028. He said he's ready to yield power to the next generation now after the party's massive wins in the November midterm elections.",
-     "link": "https://www.ksl.com/article/51650136/chuck-schumer-wont-run-in-2028-ending-a-career-thats-shaped-his-party",
-     "published": "2026-12-06T09:45:12+00:00"
+     "title": "Hunger reaches record levels in Utah ahead of the holidays",
+     "summary": "The Utah Food Bank is asking for donations this holiday season as hunger levels in Utah reach a record high.",
+     "link": "https://www.ksl.com/article/51649957/utah-food-bank-says-hunger-in-utah-reaches-record-high",
+     "published": "2026-12-06T15:25:10+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -152,6 +138,20 @@
      "summary": "",
      "link": "https://www.sltrib.com/opinion/letters/2026/12/06/letter-lets-count-ways-climate/",
      "published": "2026-12-06T13:00:01+00:00"
+    },
+    {
+     "source": "Deseret News",
+     "title": "New biography on President Jeffrey R. Holland captures the vivid, relatable life behind the stirring words",
+     "summary": "",
+     "link": "https://www.deseret.com/faith/2026/12/06/jeffrey-holland-biography-published/",
+     "published": "2026-12-06T11:00:01+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "There is a name for the fatigue people of color feel over race relations in the US",
+     "summary": "A Target ad featuring a controversial Halloween costume earlier this year sparked discussions about racial insensitivity and the exhaustion that people feel over it.",
+     "link": "https://www.ksl.com/article/51650133/there-is-a-name-for-the-fatigue-people-of-color-feel-over-race-relations-in-the-us",
+     "published": "2026-12-06T15:10:35+00:00"
     }
    ]
   },
@@ -162,17 +162,38 @@
    "items": [
     {
      "source": "CBS News",
-     "title": "Face the Nation: Delangue, GOP lawmaker panel",
-     "summary": "Missed the second half of the show? Hugging Face CEO Clement Delangue joins, as well as a Republican lawmaker panel consisting of Reps. Brian Fitzpatrick, Michael McCaul, Don Bacon and Mike Turner.",
-     "link": "https://www.cbsnews.com/video/face-the-nation-delangue-gop-lawmaker-panel/",
-     "published": "2026-12-06T19:03:57+00:00"
+     "title": "60 Minutes Transcript: Jontay Porter's gambling addiction",
+     "summary": "Former Raptors forward Jontay Porter stole from family to fuel his sports betting habit. He discusses his addiction, betting on his own games and what happened when he got caught.",
+     "link": "https://www.cbsnews.com/news/jontay-porter-banned-from-the-nba-for-sports-gambling-speaks-out-60-minutes-transcript/",
+     "published": "2026-12-07T00:37:09+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "The quest to understand a tick-borne allergy to red meat",
-     "summary": "When alpha-gal syndrome first emerged, it was a baffling medical mystery. Today, diagnoses are rising, yet much about this potentially life-threatening condition remains unexplained.",
-     "link": "https://www.pbs.org/newshour/health/the-quest-to-understand-a-tick-borne-allergy-to-red-meat",
-     "published": "2026-12-06T18:55:40+00:00"
+     "title": "Gambian President Adama Barrow secures third term",
+     "summary": "Barrow had been criticized for seeking a third presidential term after he had pledged earlier to introduce a two-term limit.",
+     "link": "https://www.pbs.org/newshour/world/gambian-president-adama-barrow-secures-third-term",
+     "published": "2026-12-06T23:14:59+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+     "summary": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
+     "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+     "published": "2026-12-06T20:46:57+00:00"
+    },
+    {
+     "source": "CBS News",
+     "title": "Lawmakers seek clearer answers from Nvidia CEO Jensen Huang",
+     "summary": "Lawmakers grilled Jensen Huang last week. But there are lingering questions about his interactions with former Megaspeed executive Alice Huang and the potential diversion of Nvidia chips to China.",
+     "link": "https://www.cbsnews.com/news/jensen-huang-lingering-questions-affair-china-chips-60-minutes/",
+     "published": "2026-12-07T00:37:07+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "F-16 crashed near Strait of Hormuz after 'incorrect targeting' by another U.S. aircraft, military says",
+     "summary": "U.S. Central Command said on social media that the downing on Friday followed multiple \"aerial drone and missile threats launched toward commercial shipping and American forces in and near the Strait of Hormuz\" by…",
+     "link": "https://www.pbs.org/newshour/world/f-16-crashed-near-strait-of-hormuz-after-incorrect-targeting-by-another-u-s-aircraft-military-says",
+     "published": "2026-12-06T21:49:24+00:00"
     },
     {
      "source": "NPR",
@@ -183,17 +204,17 @@
     },
     {
      "source": "CBS News",
-     "title": "Transcript: Hugging Face CEO Clement Delangue on \"Face the Nation with Margaret Brennan,\" Dec. 6, 2026",
-     "summary": "The following is the transcript of the interview with Hugging Face CEO Clement Delangue that aired on \"Face the Nation with Margaret Brennan\" on Dec. 6, 2026.",
-     "link": "https://www.cbsnews.com/news/clement-delangue-hugging-face-ceo-face-the-nation-transcript-12-06-2026/",
-     "published": "2026-12-06T19:03:37+00:00"
+     "title": "60 Minutes Transcript: Lawmakers pressing Jensen Huang for answers",
+     "summary": "Lawmakers grilled Nvidia CEO Jensen Huang this past week about his relationship with a suspected Chinese intelligence asset. Sen. Chris Van Hollen, Sen. Tom Cotton and Rep. Ro Khanna discuss their concerns.",
+     "link": "https://www.cbsnews.com/news/the-lawmakers-pressing-nvidias-jensen-huang-for-answers-60-minutes-transcript/",
+     "published": "2026-12-07T00:37:05+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-     "summary": "The strike on Faisaliah Tower in Riyadh came a day after the Houthis threatened to hit the building as well as the headquarters of state-owned oil giant Aramco.",
-     "link": "https://www.pbs.org/newshour/world/skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis",
-     "published": "2026-12-06T18:34:55+00:00"
+     "title": "GOP midterm losses mean new openings and risks for potential 2028 presidential candidates",
+     "summary": "Sensing an opening, politicians who had previously demurred or tiptoed around pursuing their ambitions are now reconsidering their options. Others are making moves to boost their visibility.",
+     "link": "https://www.pbs.org/newshour/politics/gop-midterm-losses-mean-new-openings-and-risks-for-potential-2028-presidential-candidates",
+     "published": "2026-12-06T21:24:54+00:00"
     },
     {
      "source": "NPR",
@@ -204,31 +225,10 @@
     },
     {
      "source": "CBS News",
-     "title": "Transcript: Attorney General Todd Blanche on \"Face the Nation with Margaret Brennan,\" Dec. 6, 2026",
-     "summary": "The following is the transcript of the interview with Attorney General Todd Blanche that aired on \"Face the Nation with Margaret Brennan\" on Dec. 6, 2026.",
-     "link": "https://www.cbsnews.com/news/todd-blanche-attorney-general-face-the-nation-transcript-12-06-2026/",
-     "published": "2026-12-06T19:03:16+00:00"
-    },
-    {
-     "source": "PBS NewsHour",
-     "title": "CIA chief says Russia won't end Ukraine war this winter, touts Trump's 'strategic patience' on Iran",
-     "summary": "In a rare, wide-ranging interview, the American spy chief said he personally delivered a warning of military action from Trump to Cuba's leaders, noted that U.S. intelligence knows exactly what Iran is doing with its…",
-     "link": "https://www.pbs.org/newshour/world/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trumps-strategic-patience-on-iran",
-     "published": "2026-12-06T17:52:24+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "California could be the first state to require standards for powerful AI models",
-     "summary": "California lawmakers passed a bill that seeks to prevent AI-induced \"catastrophes.\" Companies that build large AI models would be required to test their products to make sure they don't harm people.",
-     "link": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
-     "published": "2026-12-06T12:38:44+00:00"
-    },
-    {
-     "source": "CBS News",
-     "title": "Transcript: Sen. Mark Warner on \"Face the Nation with Margaret Brennan,\" Dec. 6, 2026",
-     "summary": "The following is the transcript of the interview with Sen. Mark Warner, Democrat of Virginia, that aired on \"Face the Nation with Margaret Brennan\" on Dec. 6, 2026.",
-     "link": "https://www.cbsnews.com/news/mark-warner-virginia-democrat-face-the-nation-transcript-12-06-2026/",
-     "published": "2026-12-06T19:02:51+00:00"
+     "title": "Remembering Warren Buffett and Michael Caine: What the investor and actor each told 60 Minutes",
+     "summary": "Warren Buffett and Michael Caine both appeared on 60 Minutes several times. In 2013, Buffett explained why he was giving away his fortune to charity. And in 2015, Caine shared his favorite role.",
+     "link": "https://www.cbsnews.com/video/remembering-warren-buffett-michael-caine-60-minutes-video-2026-12-06/",
+     "published": "2026-12-07T00:35:12+00:00"
     }
    ]
   }
