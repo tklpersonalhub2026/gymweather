@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:56:24.084116+00:00",
+ "updated": "2026-12-09T05:32:46.542895+00:00",
  "sections": [
   {
    "key": "local",
@@ -7,11 +7,39 @@
    "scope": "Park City · Summit · Wasatch",
    "items": [
     {
+     "source": "KPCW",
+     "title": "Summit County adds sidewalk, crosswalks near Trailside Elementary",
+     "summary": "A resident who previously raised safety concerns praised the additions.",
+     "link": "https://www.kpcw.org/summit-county/2026-12-08/summit-county-adds-sidewalk-crosswalks-near-trailside-elementary",
+     "published": "2026-12-09T00:56:00+00:00"
+    },
+    {
      "source": "Park Record",
-     "title": "Park Silly’s Winter Holiday Bazaar warms up a different space",
-     "summary": "Park Silly Sunday Market's Winter Holiday Bazaar moves to the Sheraton. The post Park Silly’s Winter Holiday Bazaar warms up a different space appeared first on Park Record .",
-     "link": "https://www.parkrecord.com/2026/12/08/park-sillys-winter-holiday-bazaar-warms-up-a-different-space/",
-     "published": "2026-12-08T20:20:00+00:00"
+     "title": "Obituary: Gretchen Walker McClain",
+     "summary": "Gretchen Walker McClain, age 64, a beloved wife, daughter, sister, aunt, accomplished business leader and inspirational mentor, passed away while in hospice care at Huntsman Cancer Institute on November 29, 2026, from…",
+     "link": "https://www.parkrecord.com/2026/12/08/obituary-gretchen-walker-mcclain/",
+     "published": "2026-12-08T23:00:46+00:00"
+    },
+    {
+     "source": "TownLift",
+     "title": "Park City Chapel wins preservation award as new owners work to restore historic sanctuary",
+     "summary": "PARK CITY, Utah — The Park City Chapel at 525 Park Ave., also known as the Old Town Chapel, received the 2026 Cindy Matsumoto Historic Preservation Award for its restoration",
+     "link": "https://townlift.com/2026/12/park-city-chapel-wins-preservation-award-as-new-owners-work-to-restore-historic-sanctuary/",
+     "published": "2026-12-08T21:45:47+00:00"
+    },
+    {
+     "source": "KPCW",
+     "title": "Parkite, Paralympian takes a shot at comedy",
+     "summary": "Parkite, Paralympian and nonprofit director Chris Waddell has added another challenge to his already impressive resume: comedian.",
+     "link": "https://www.kpcw.org/park-city/2026-12-08/parkite-paralympian-takes-a-shot-at-comedy",
+     "published": "2026-12-09T00:20:26+00:00"
+    },
+    {
+     "source": "Park Record",
+     "title": "Shop with a Cop spreads holiday cheer",
+     "summary": "Amid the red and green of Christmas and the blue and white of Hanukkah, the annual Shop with a Cop celebration brought its own red-and-blue glow to the Park City area for the holiday season. About 60 kids participated…",
+     "link": "https://www.parkrecord.com/2026/12/08/shop-with-a-cop-spreads-holiday-cheer/",
+     "published": "2026-12-08T21:30:00+00:00"
     },
     {
      "source": "TownLift",
@@ -22,17 +50,17 @@
     },
     {
      "source": "KPCW",
-     "title": "Salt Lake City will get expedited passport service in 2028",
-     "summary": "The U.S. Department of State plans to open six new passport agencies, including one in Utah.",
-     "link": "https://www.kpcw.org/state-regional/2026-12-07/salt-lake-city-will-get-expedited-passport-service-in-2028",
-     "published": "2026-12-07T23:55:45+00:00"
+     "title": "Wasatch County considers new rules for funding open space conservation",
+     "summary": "Wasatch County is considering new rules that would delay open-space funding until conservation easements are ready to close.",
+     "link": "https://www.kpcw.org/wasatch-county/2026-12-08/wasatch-county-considers-new-rules-for-funding-open-space-conservation",
+     "published": "2026-12-09T00:11:34+00:00"
     },
     {
      "source": "Park Record",
-     "title": "Park City Singers chime in the holiday season",
-     "summary": "Park City Singers livens up the holiday season with two concerts. The post Park City Singers chime in the holiday season appeared first on Park Record .",
-     "link": "https://www.parkrecord.com/2026/12/08/park-city-singers-chime-in-the-holiday-season/",
-     "published": "2026-12-08T20:15:00+00:00"
+     "title": "Park Silly’s Winter Holiday Bazaar warms up a different space",
+     "summary": "Park Silly Sunday Market's Winter Holiday Bazaar moves to the Sheraton. The post Park Silly’s Winter Holiday Bazaar warms up a different space appeared first on Park Record .",
+     "link": "https://www.parkrecord.com/2026/12/08/park-sillys-winter-holiday-bazaar-warms-up-a-different-space/",
+     "published": "2026-12-08T20:20:00+00:00"
     },
     {
      "source": "TownLift",
@@ -43,38 +71,10 @@
     },
     {
      "source": "KPCW",
-     "title": "Developers revoke annexation petition for Wasatch County land",
-     "summary": "The property north of Heber will remain unincorporated, for now.",
-     "link": "https://www.kpcw.org/heber-city/2026-12-07/developers-revoke-annexation-petition-for-wasatch-county-land",
-     "published": "2026-12-07T23:54:04+00:00"
-    },
-    {
-     "source": "Park Record",
-     "title": "‘The Nutcracker Suite’ flavors up the season",
-     "summary": "'The Nutcracker Suite' is a Park City tradition. The post ‘The Nutcracker Suite’ flavors up the season appeared first on Park Record .",
-     "link": "https://www.parkrecord.com/2026/12/08/the-nutcracker-suite-flavors-up-the-season/",
-     "published": "2026-12-08T20:10:00+00:00"
-    },
-    {
-     "source": "TownLift",
-     "title": "Park City graduation rate climbs to 98.6%, as all three Summit County districts see gains",
-     "summary": "North Summit and South Summit also outpace the statewide graduation rate, which reached 90.2% in 2026.",
-     "link": "https://townlift.com/2026/12/park-city-graduation-rate-climbs-to-98-6-as-all-three-summit-county-districts-see-gains/",
-     "published": "2026-12-08T18:11:16+00:00"
-    },
-    {
-     "source": "KPCW",
-     "title": "Summit County Sheriff urges residents to plan ahead and avoid DUIs",
-     "summary": "Summit County Sheriff Kacey Bates reminds Wasatch Back residents to stay safe when celebrating with alcohol this holiday season. That means finding a safe ride home instead of driving under the influence.",
-     "link": "https://www.kpcw.org/summit-county/2026-12-07/summit-county-sheriff-urges-residents-to-plan-ahead-and-avoid-duis",
-     "published": "2026-12-07T23:35:58+00:00"
-    },
-    {
-     "source": "Park Record",
-     "title": "Scene Happenings: Dec. 9 and beyond",
-     "summary": "Here's a list of highlighted events coming up in the next few days. The post Scene Happenings: Dec. 9 and beyond appeared first on Park Record .",
-     "link": "https://www.parkrecord.com/2026/12/08/scene-happenings-dec-9-and-beyond/",
-     "published": "2026-12-08T20:05:00+00:00"
+     "title": "Wasatch Back reservoirs prepare for winter, ice",
+     "summary": "Wasatch Back reservoirs are preparing for the winter by lifting some of their docks out of the water.",
+     "link": "https://www.kpcw.org/wasatch-county/2026-12-08/wasatch-back-reservoirs-prepare-for-winter-ice",
+     "published": "2026-12-09T00:07:55+00:00"
     }
    ]
   },
@@ -85,10 +85,59 @@
    "items": [
     {
      "source": "Deseret News",
-     "title": "Kennedy Center under renovation? The show must go on",
+     "title": "Utah wants to be the nation’s AI leader. It has to jump some hurdles first",
      "summary": "",
-     "link": "https://www.deseret.com/entertainment/2026/12/08/kennedy-center-honors-moves-across-town-as-center-is-under-renovation/",
-     "published": "2026-12-08T20:42:17+00:00"
+     "link": "https://www.deseret.com/utah/2026/12/08/utah-wants-to-be-the-nations-ai-leader-it-has-to-jump-some-hurdles-first/",
+     "published": "2026-12-09T04:10:30+00:00"
+    },
+    {
+     "source": "Salt Lake Tribune",
+     "title": "Utah’s facing a gaping $623 million hole in its Medicaid budget. Here’s how auditors say it happened.",
+     "summary": "Utah policymakers are grappling to fill an unexpected $600 million deficit over several years in Utah's Medicaid program. Here's how legislative auditors say the hole got so big and went unnoticed.",
+     "link": "https://www.sltrib.com/news/politics/2026/12/08/utah-medicaid-how-auditors-say-623/",
+     "published": "2026-12-08T23:16:29+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Get Gephardt: Author says he spent thousands on publishing services that didn't pan out as promised",
+     "summary": "Author Ray Deptula says he spent at least $7,000 on services that failed to deliver what they promised. Artificial intelligence can make pitches to authors sound personal, even when the sender has never read the book.",
+     "link": "https://www.ksl.com/article/51650655/get-gephardt-author-says-he-spent-thousands-on-publishing-services-that-didnt-pan-out-as-promised",
+     "published": "2026-12-08T21:35:00+00:00"
+    },
+    {
+     "source": "Deseret News",
+     "title": "Apostle calls for covenantal belonging as an antidote to loneliness this Christmas — and always",
+     "summary": "",
+     "link": "https://www.deseret.com/faith/2026/12/08/elder-gerrit-w-gong-speaks-at-byu/",
+     "published": "2026-12-09T03:27:51+00:00"
+    },
+    {
+     "source": "Salt Lake Tribune",
+     "title": "‘Not fair’: Salt Lake City School District doesn’t equitably discipline employees, new state audit finds",
+     "summary": "Meanwhile, employee morale has nosedived, auditors found — and a tense relationship between the district’s superintendent and school board has left some board members hard-pressed to “stay in their lane.”",
+     "link": "https://www.sltrib.com/news/education/2026/12/08/salt-lake-city-school-district/",
+     "published": "2026-12-08T22:46:52+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "7 in 10 residents want Colorado River states to negotiate over litigation, new poll finds",
+     "summary": "A new Trout Unlimited poll offers insight into the feelings residents have about the Colorado River as the states that use it continue to battle over allocations.",
+     "link": "https://www.ksl.com/article/51650738/7-in-10-residents-want-colorado-river-states-to-negotiate-over-litigation-new-poll-finds",
+     "published": "2026-12-08T21:02:00+00:00"
+    },
+    {
+     "source": "Deseret News",
+     "title": "Utah innovation and values needed in AI development, Latter-day Saint apostle says",
+     "summary": "",
+     "link": "https://www.deseret.com/faith/2026/12/08/gerrit-gong-utah-values-infuse-ai-moral-compass-summit-2026/",
+     "published": "2026-12-09T03:20:48+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "ChatGPT helped Canada school shooter avoid detection as she plotted mass killing, lawsuit says",
+     "summary": "Chat logs quoted in a new court filing show that ChatGPT helped a teenager evade detection as she plotted one of the worst school shootings in Canada's history.",
+     "link": "https://www.ksl.com/article/51650666/chatgpt-helped-canada-school-shooter-avoid-detection-as-she-plotted-mass-killing-lawsuit-says",
+     "published": "2026-12-08T20:02:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -98,60 +147,11 @@
      "published": "2026-12-08T19:02:59+00:00"
     },
     {
-     "source": "KSL",
-     "title": "Free Christmas gift shop gives Utah veterans a chance to shop for their families",
-     "summary": "The American Legion Auxiliary of Utah and the VA teamed up to provide free holiday gifts to veterans and their families.",
-     "link": "https://www.ksl.com/article/51650631/free-christmas-gift-shop-gives-utah-veterans-a-chance-to-shop-for-their-families",
-     "published": "2026-12-08T13:01:29+00:00"
-    },
-    {
      "source": "Deseret News",
-     "title": "House and Senate at odds as shutdown deadline looms",
+     "title": "Episode 326: Lessons from a statewide service movement in Idaho",
      "summary": "",
-     "link": "https://www.deseret.com/politics/2026/12/08/house-moves-forward-with-own-funding-plan/",
-     "published": "2026-12-08T18:51:46+00:00"
-    },
-    {
-     "source": "Salt Lake Tribune",
-     "title": "‘Shame on you’: Protester interrupts Gov. Spencer Cox’s keynote speech at Utah’s ‘pro-human’ A.I. summit",
-     "summary": "“Utah tech for the people not tech billionaires,” read a banner that other protesters held outside the Grand America Hotel.",
-     "link": "https://www.sltrib.com/news/2026/12/08/protester-interrupts-utah-gov/",
-     "published": "2026-12-08T18:34:57+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic",
-     "summary": "Treasury Secretary Scott Bessent announced that a global network of so-called illicit shipping facilitators is the latest target of a monthslong economic campaign against Iran.",
-     "link": "https://www.ksl.com/article/51650581/us-sanctions-global-network-it-says-helped-transport-iranian-oil-in-latest-economic-pressure-tactic",
-     "published": "2026-12-08T12:43:36+00:00"
-    },
-    {
-     "source": "Salt Lake Tribune",
-     "title": "Bagley Cartoon: A.I. I Am",
-     "summary": "Check out Pat Bagley's latest cartoon: A.I. I Am",
-     "link": "https://www.sltrib.com/opinion/bagley/2026/12/08/bagley-cartoon-ai-i-am/",
-     "published": "2026-12-08T17:51:47+00:00"
-    },
-    {
-     "source": "Deseret News",
-     "title": "Sen. Curtis pushes to include wildfire prevention bill in year-end funding package",
-     "summary": "",
-     "link": "https://www.deseret.com/politics/2026/12/08/curtis-western-senators-push-wildfire-prevention-bill-in-funding/",
-     "published": "2026-12-08T17:45:35+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "SUU doctoral students offer free, low-cost therapy to Cedar City residents",
-     "summary": "Southern Utah University doctoral students are now providing free and low-cost therapy to local residents of all ages, with most clients paying just $5 a session.",
-     "link": "https://www.ksl.com/article/51650600/suu-doctoral-students-offer-free-low-cost-therapy-to-cedar-city-residents",
-     "published": "2026-12-08T12:25:36+00:00"
-    },
-    {
-     "source": "Deseret News",
-     "title": "AOC announces bid for Senate to replace Schumer, passing on presidential run",
-     "summary": "",
-     "link": "https://www.deseret.com/politics/2026/12/08/aoc-running-for-schumer-senate-seat/",
-     "published": "2026-12-08T16:51:29+00:00"
+     "link": "https://www.deseret.com/faith/2026/12/08/church-news-podcast-episode-326-idaho-service-challenge-lessons-learned-america-250-justserve/",
+     "published": "2026-12-09T00:17:47+00:00"
     }
    ]
   },
@@ -162,73 +162,73 @@
    "items": [
     {
      "source": "CBS News",
-     "title": "Steven Cheung, Trump communications director, to depart White House",
-     "summary": "Steven Cheung was hired during President Trump's 2016 campaign and has worked for him since then.",
-     "link": "https://www.cbsnews.com/news/steven-cheung-leaving-trump-white-house/",
-     "published": "2026-12-08T20:50:52+00:00"
-    },
-    {
-     "source": "PBS NewsHour",
-     "title": "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
-     "summary": "The Federal Reserve is nearly certain to lift its key interest rate this week and will likely signal at least one additional rate hike to come next year to combat worsening inflation.",
-     "link": "https://www.pbs.org/newshour/economy/watch-live-fed-chair-warsh-holds-news-conference-after-latest-interest-rate-decision-2",
-     "published": "2026-12-08T20:47:32+00:00"
+     "title": "How ChatGPT helped fuel the Tumbler Ridge shooter's violent fantasies",
+     "summary": "Leading up to the killings, the shooter's interactions with ChatGPT ranged from assisting with the 3D-printing of a high-capacity magazine, to the generation of elaborate mass shooting scenarios, according to an amended…",
+     "link": "https://www.cbsnews.com/news/chatgpt-fueled-tumbler-ridge-shooter/",
+     "published": "2026-12-09T04:55:34+00:00"
     },
     {
      "source": "NPR",
-     "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
-     "summary": "\"NAZA\" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped \"normalize\" the killing of civilians in Gaza.",
-     "link": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
-     "published": "2026-12-08T20:34:56+00:00"
-    },
-    {
-     "source": "CBS News",
-     "title": "Principal Financial 401(k) plan users locked out of their accounts",
-     "summary": "Principal Financial, which manages retirement plans for millions of workers, said it has no firm timeline for restoring access to its systems.",
-     "link": "https://www.cbsnews.com/news/principal-financial-outage-401k-access-systems-offline/",
-     "published": "2026-12-08T20:40:45+00:00"
+     "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+     "summary": "Despite internal warnings, the company failed to alert the authorities to the shooter's plans, according to new court filings that quote chats between the chatbot and the alleged shooter.",
+     "link": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
+     "published": "2026-12-09T01:05:27+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "LISTEN LIVE: Supreme Court considers 3rd-country deportations under Trump",
-     "summary": "About 30,000 people have been deported to countries other than their own since President Donald Trump returned to the White House last year. The Supreme Court is set to hear arguments Wednesday on the practice, which is…",
-     "link": "https://www.pbs.org/newshour/politics/listen-live-supreme-court-considers-3rd-country-deportations-under-trump",
-     "published": "2026-12-08T20:38:29+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
-     "summary": "This year's Arctic Report Card finds climate change continues to warm the region faster than the rest of the planet. The scientific community rallied to finish the report after it lost federal funding.",
-     "link": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
-     "published": "2026-12-08T19:00:00+00:00"
+     "title": "Senate turns down resolution to reject Trump's nuclear deal with Saudi Arabia",
+     "summary": "The Republican-led Senate voted to effectively affirm the deal with Saudi Arabia, even as some critics argued that the nuclear agreement lacked adequate safeguards and could set the stage for a nuclear arms race in the…",
+     "link": "https://www.pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia",
+     "published": "2026-12-09T00:29:17+00:00"
     },
     {
      "source": "CBS News",
-     "title": "What happens when you miss a debt payment — and how to recover fast",
-     "summary": "A missed debt payment can have lasting consequences, but how quickly you respond could make a big difference.",
-     "link": "https://www.cbsnews.com/news/what-happens-when-you-miss-debt-payment-how-to-recover-fast/",
-     "published": "2026-12-08T20:25:34+00:00"
+     "title": "Houthi attack on Riyadh's Kingdom Tower wounds 13",
+     "summary": "Saudi civil defense said the Houthi strike wounded 13 people, including six foreign nationals, in an X post.",
+     "link": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/",
+     "published": "2026-12-09T02:59:00+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "LISTEN: Supreme Court hears RNC appeal over Arizona citizenship proof and voter-roll purges",
-     "summary": "The Supreme Court wrestled Tuesday with a strict Arizona law that requires proof of citizenship for voter registration and voter-roll purges aimed at noncitizens, including close to an election.",
-     "link": "https://www.pbs.org/newshour/politics/listen-supreme-court-hears-rnc-appeal-over-arizona-citizenship-proof-and-voter-roll-purges",
-     "published": "2026-12-08T20:04:59+00:00"
+     "title": "Shamed for slow election results, California sped up vote counting this year. Here's how",
+     "summary": "California election officials point to one thing that allowed nearly all counties to significantly speed up how fast they counted ballots after the November election: state funding.",
+     "link": "https://www.pbs.org/newshour/politics/shamed-for-slow-election-results-california-sped-up-vote-counting-this-year-heres-how",
+     "published": "2026-12-09T00:18:36+00:00"
     },
     {
      "source": "NPR",
-     "title": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
-     "summary": "For six decades, the Equal Employment Opportunity Commission used employers' demographic data to look for signs of job discrimination. Now the commission has voted 2-1 to end the data collection.",
-     "link": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment",
-     "published": "2026-12-08T18:31:00+00:00"
+     "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
+     "summary": "After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found.",
+     "link": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
+     "published": "2026-12-09T00:00:54+00:00"
     },
     {
      "source": "CBS News",
-     "title": "House unveils bill to avoid shutdown as Senate eyes broader deal",
-     "summary": "House leaders unveiled a short-term measure to keep the government funded beyond Friday's shutdown deadline, taking a narrower approach than the Senate.",
-     "link": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/",
-     "published": "2026-12-08T20:17:41+00:00"
+     "title": "Executive charged with diverting Nvidia tech to China",
+     "summary": "A federal indictment alleged that Shuwei Shao, the head of an unnamed Chinese electronics company who works with Megaspeed, conspired to divert high-tech computer servers with Nvidia chips to China.",
+     "link": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/",
+     "published": "2026-12-09T02:07:56+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "House and Senate Republicans at odds over how to avoid government shutdown",
+     "summary": "Congress is racing to avoid a government shutdown with just days left before federal funding runs out. House Republicans unveiled a short-term spending bill that would keep most of the government funded through…",
+     "link": "https://www.pbs.org/newshour/show/house-and-senate-republicans-at-odds-over-how-to-avoid-government-shutdown",
+     "published": "2026-12-08T23:55:39+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "Supreme Court heads toward possibly dismantling another federal voting law",
+     "summary": "The Supreme Court heard a case that could allow states to make it harder for people to register to vote — and easier to purge their voter rolls close to Election Day.",
+     "link": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
+     "published": "2026-12-08T22:56:49+00:00"
+    },
+    {
+     "source": "CBS News",
+     "title": "Pelosi calls for \"transformational\" action in farewell speech",
+     "summary": "In her final speech on the House floor, House Speaker emerita Nancy Pelosi urged her Democratic colleagues to take \"transformational\" action after they clinched a historic majority.",
+     "link": "https://www.cbsnews.com/news/nancy-pelosi-farewell-address-house-of-representatives/",
+     "published": "2026-12-09T01:55:35+00:00"
     }
    ]
   }
