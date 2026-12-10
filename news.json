@@ -1,11 +1,46 @@
 {
- "updated": "2026-12-09T19:20:53.428429+00:00",
+ "updated": "2026-12-10T08:23:23.068544+00:00",
  "sections": [
   {
    "key": "local",
    "title": "LOCAL",
    "scope": "Park City · Summit · Wasatch",
    "items": [
+    {
+     "source": "TownLift",
+     "title": "SNAPPED: Giant Menorah lit at Miners Park to celebrate Hanukkah",
+     "summary": "PARK CITY, Utah — A giant menorah now glows in Miner’s Park after Sunday night’s community lighting, sponsored by Historic Main Street and Chabad Lubavitch of Park City, led by",
+     "link": "https://townlift.com/2026/12/snapped-giant-menorah-lit-at-miners-park-to-celebrate-hanukkah/",
+     "published": "2026-12-10T00:45:28+00:00"
+    },
+    {
+     "source": "KPCW",
+     "title": "MIDA pauses multimillion-dollar bond for luxury ski resort after getting pressure from Utah lawmakers",
+     "summary": "The loan, repaid with taxpayer funds, would finance ski lifts, snowmaking equipment and more at Deer Valley’s expansion.",
+     "link": "https://www.kpcw.org/wasatch-county/2026-12-09/mida-pauses-multimillion-dollar-bond-for-luxury-ski-resort-after-getting-pressure-from-utah-lawmakers",
+     "published": "2026-12-10T00:20:27+00:00"
+    },
+    {
+     "source": "Park Record",
+     "title": "‘All aboard:’ Families find holiday magic aboard the North Pole Express",
+     "summary": "The North Pole Express has been an annual tradition for community members for years. The experience welcomes families for a night of hot cocoa, singing and the chance to meet Santa Claus. But for one night, the ride is…",
+     "link": "https://www.parkrecord.com/2026/12/09/all-aboard-families-find-holiday-magic-aboard-the-north-pole-express/",
+     "published": "2026-12-10T00:03:00+00:00"
+    },
+    {
+     "source": "KPCW",
+     "title": "Rocky Mountain Power warns against scams",
+     "summary": "This holiday season, Rocky Mountain Power is warning customers about scam callers posing as utility workers.",
+     "link": "https://www.kpcw.org/state-regional/2026-12-09/rocky-mountain-power-warns-against-scams",
+     "published": "2026-12-10T00:17:43+00:00"
+    },
+    {
+     "source": "TownLift",
+     "title": "Epic pass sales hold at 12% decline as early snow fuels Vail Resorts season rebound hopes",
+     "summary": "Planned work at Park City Mountain includes replacing the Silverlode lift with an eight-passenger detachable chairlift, replacing Eagle and Eaglet with a six-passenger detachable chairlift, and a full retrofit of the…",
+     "link": "https://townlift.com/2026/12/epic-pass-sales-hold-at-12-decline-as-early-snow-fuels-vail-resorts-season-rebound-hopes/",
+     "published": "2026-12-09T21:58:25+00:00"
+    },
     {
      "source": "Park Record",
      "title": "Weilenmann School of Discovery invites families to Discovery Preschool open house",
@@ -14,18 +49,18 @@
      "published": "2026-12-09T19:18:00+00:00"
     },
     {
-     "source": "TownLift",
-     "title": "Park City invites public to new community center ribbon cutting",
-     "summary": "PARK CITY, Utah — Park City is preparing to welcome a new community gathering space as The Mine at City Park celebrates its opening with a public ribbon-cutting ceremony and",
-     "link": "https://townlift.com/2026/12/park-city-invites-public-to-new-community-center-ribbon-cutting/",
-     "published": "2026-12-09T18:52:42+00:00"
+     "source": "KPCW",
+     "title": "Guests, staff to celebrate Stein Eriksen Day at Deer Valley",
+     "summary": "Stein Eriksen Lodge is inviting the community to celebrate its late namesake’s birthday Dec. 11.",
+     "link": "https://www.kpcw.org/park-city/2026-12-09/guests-staff-to-celebrate-stein-eriksen-day-at-deer-valley",
+     "published": "2026-12-10T00:14:20+00:00"
     },
     {
-     "source": "KPCW",
-     "title": "KPCW names Connor Thomas next host of ‘Local News Hour’",
-     "summary": "A familiar voice will take over KPCW’s morning airwaves when longtime “Local News Hour” host Leslie Thatcher retires after more than three decades at the station.",
-     "link": "https://www.kpcw.org/park-city/2026-12-09/kpcw-names-connor-thomas-next-host-of-local-news-hour",
-     "published": "2026-12-09T14:55:00+00:00"
+     "source": "TownLift",
+     "title": "Heber Valley Animal Shelter to host holiday pet photos with Santa",
+     "summary": "HEBER CITY, Utah — Pet owners can bring their dogs and other furry companions to take holiday photos with Santa on Saturday, Dec. 12, at the Heber City Police Department.",
+     "link": "https://townlift.com/2026/12/heber-valley-animal-shelter-to-host-holiday-pet-photos-with-santa/",
+     "published": "2026-12-09T19:32:00+00:00"
     },
     {
      "source": "Park Record",
@@ -35,46 +70,11 @@
      "published": "2026-12-09T19:05:22+00:00"
     },
     {
-     "source": "TownLift",
-     "title": "Utah seeks input from families on youth bike, e-bike and scooter safety",
-     "summary": "A statewide survey open through Dec. 31 will help inform safety guidelines, community design and education for young riders.",
-     "link": "https://townlift.com/2026/12/utah-seeks-input-from-families-on-youth-bike-e-bike-and-scooter-safety/",
-     "published": "2026-12-09T17:10:07+00:00"
-    },
-    {
      "source": "KPCW",
-     "title": "Summit County adds sidewalk, crosswalks near Trailside Elementary",
-     "summary": "A resident who previously raised safety concerns praised the additions.",
-     "link": "https://www.kpcw.org/summit-county/2026-12-08/summit-county-adds-sidewalk-crosswalks-near-trailside-elementary",
-     "published": "2026-12-09T00:56:00+00:00"
-    },
-    {
-     "source": "TownLift",
-     "title": "Rocky Mountain Power warns customers about holiday-season phone scams",
-     "summary": "UTAH — Rocky Mountain Power is warning customers about an increase in phone scams during the holiday season, including callers posing as utility representatives and threatening to disconnect service unless",
-     "link": "https://townlift.com/2026/12/rocky-mountain-power-warns-customers-about-holiday-season-phone-scams/",
-     "published": "2026-12-09T16:02:14+00:00"
-    },
-    {
-     "source": "Park Record",
-     "title": "Constant sorrow",
-     "summary": "I have had enough of the constant demand that workforce housing be priority No. 1 and so aggressively pursued. This moving target drives more development, which then requires still more affordable housing in an endless…",
-     "link": "https://www.parkrecord.com/2026/12/09/constant-sorrow/",
-     "published": "2026-12-09T14:25:00+00:00"
-    },
-    {
-     "source": "KPCW",
-     "title": "Parkite, Paralympian takes a shot at comedy",
-     "summary": "Parkite, Paralympian and nonprofit director Chris Waddell has added another challenge to his already impressive resume: comedian.",
-     "link": "https://www.kpcw.org/park-city/2026-12-08/parkite-paralympian-takes-a-shot-at-comedy",
-     "published": "2026-12-09T00:20:26+00:00"
-    },
-    {
-     "source": "Park Record",
-     "title": "Easy to slip walking Main",
-     "summary": "Too many residents and tourists have taken nasty falls. I'm one of them. I often walk with the traffic because the asphalt provides better traction. The post Easy to slip walking Main appeared first on Park Record .",
-     "link": "https://www.parkrecord.com/2026/12/09/easy-to-slip-walking-main/",
-     "published": "2026-12-09T14:15:00+00:00"
+     "title": "Vail CEO addresses activist investor ahead of shareholder meeting",
+     "summary": "Park City Mountain's parent company says shareholders support its overall business strategy.",
+     "link": "https://www.kpcw.org/ski-resorts/2026-12-09/vail-ceo-addresses-activist-investor-ahead-of-shareholder-meeting",
+     "published": "2026-12-10T00:06:53+00:00"
     }
    ]
   },
@@ -85,73 +85,73 @@
    "items": [
     {
      "source": "Deseret News",
-     "title": "Poll: Most Utahns oppose duplexes, triplexes in their neighborhoods",
-     "summary": "",
-     "link": "https://www.deseret.com/utah/2026/12/08/utahns-opposes-duplexes-triplexes-in-their-neighborhoods-new-poll-finds/",
-     "published": "2026-12-09T18:12:37+00:00"
+     "title": "Rio Tinto invests $2.9B in Kennecott Copper Mine, extending operations to 2041",
+     "summary": "Rio Tinto is pledging nearly $3 billion to extend the life of its Kennecott Copper Mine, the company announced Wednesday.",
+     "link": "https://www.deseret.com/utah/2026/12/09/rio-tinto-invests-28-billion-in-kennecott-copper-mine/",
+     "published": "2026-12-10T05:11:31+00:00"
     },
     {
      "source": "Salt Lake Tribune",
-     "title": "Voices: I’m a microbiologist. Utah’s next superbug warning could come from an unlikely place.",
-     "summary": "“Utah’s scientists have already shown they can find a superbug in sewage,” microbiologist Sunil Pandey writes in an op-ed. “The state should turn that one-time success into a standing capability.”",
-     "link": "https://www.sltrib.com/opinion/commentary/2026/12/09/voices-utahs-next-superbug-warning/",
-     "published": "2026-12-09T13:05:00+00:00"
+     "title": "‘We’re here to save people’s lives’: Gabby Petito’s family presses Utah Supreme Court to allow wrongful death lawsuit",
+     "summary": "“The future depends on what they choose to do with these cases. Lives are being lost, and there’s no accountability for that,” Petito's mom said Wednesday. “We’re here to save people’s lives.”",
+     "link": "https://www.sltrib.com/news/politics/2026/12/09/utah-supreme-court-hears-arguments/",
+     "published": "2026-12-09T23:53:54+00:00"
     },
     {
      "source": "KSL",
-     "title": "After difficult summer, Marysvale residents gather for Christmas get-together",
-     "summary": "Residents of Marysvale in Piute County gathered Tuesday for Christmas celebrations after a difficult year, including impacts from the Cottonwood Fire and its later flooding.",
-     "link": "https://www.ksl.com/article/51650787/after-difficult-summer-marysvale-residents-gather-for-christmas-get-together",
-     "published": "2026-12-09T12:02:55+00:00"
+     "title": "Commission backs Smith Entertainment Group development pact — but has concerns",
+     "summary": "A proposed development agreement between Salt Lake City and Smith Entertainment Group over an overhaul of downtown received a key endorsement, but with extra notes.",
+     "link": "https://www.ksl.com/article/51650952/commission-backs-smith-entertainment-group-development-pact--but-has-concerns",
+     "published": "2026-12-09T23:01:12+00:00"
     },
     {
      "source": "Deseret News",
-     "title": "Utah Republican announces fifth baby on the way",
+     "title": "Permitting bill amendment passes in House",
      "summary": "",
-     "link": "https://www.deseret.com/politics/2026/12/09/rep-blake-moore-expecting-fifth-kid/",
-     "published": "2026-12-09T18:10:35+00:00"
+     "link": "https://www.deseret.com/politics/2026/12/09/baaja-amendment-passes-congress/",
+     "published": "2026-12-10T03:18:59+00:00"
     },
     {
      "source": "Salt Lake Tribune",
-     "title": "Opinion: The Great Capitulation of America’s powerful leaders to Trump is over. The Great Forgetting has begun.",
-     "summary": "Opinion: The Great Capitulation is over. The Great Forgetting has begun.",
-     "link": "https://www.sltrib.com/opinion/commentary/2026/12/09/opinion-great-capitulation-is-over/",
-     "published": "2026-12-09T13:01:00+00:00"
+     "title": "White House cheers on $2.9 billion Rio Tinto Kennecott Mine expansion in Utah",
+     "summary": "The Bingham Canyon Mine is the deepest open-pit mine in the world. Rio Tinto said it will invest $2.9 billion over nine years to extend the life of its operations to at least 2041.",
+     "link": "https://www.sltrib.com/news/2026/12/09/white-house-cheers-29-billion-rio/",
+     "published": "2026-12-09T23:13:01+00:00"
     },
     {
      "source": "KSL",
-     "title": "Supreme Court seems unlikely to stop deportations of migrants to third countries",
-     "summary": "The Supreme Court seems unlikely to block the Trump administration from deporting immigrants to third countries, though some justices questioned how the policy is carried out.",
-     "link": "https://www.ksl.com/article/51650777/supreme-court-to-weigh-trump-administration-deportations-where-immigrants-have-no-ties",
-     "published": "2026-12-09T11:48:38+00:00"
+     "title": "Planning commission approves AI data center proposed near West Valley residential area",
+     "summary": "The West Valley City Planning Commission on Wednesday night approved the land use for a data center near Highway 11.",
+     "link": "https://www.ksl.com/article/51650993/planning-commission-approves-ai-data-center-proposed-near-west-valley-residential-area",
+     "published": "2026-12-09T22:33:23+00:00"
+    },
+    {
+     "source": "Deseret News",
+     "title": "Elder Andersen emphasizes sacrifices that led to millions of pounds of food donated for America250",
+     "summary": "",
+     "link": "https://www.deseret.com/faith/2026/12/09/church-news-elder-neil-l-andersen-unloads-america-250-food-truck-donation-new-york/",
+     "published": "2026-12-10T02:57:22+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Cache Valley nonprofit seeks community help to bring Christmas to more children",
+     "summary": "A Cache Valley nonprofit is working to make sure more children have something special waiting for them this Christmas.",
+     "link": "https://www.ksl.com/article/51650928/cache-valley-nonprofit-seeks-community-help-to-bring-christmas-to-more-children",
+     "published": "2026-12-09T22:31:00+00:00"
+    },
+    {
+     "source": "Salt Lake Tribune",
+     "title": "Taxpayers to kick in $1M for SLC tourism campaign tied to LDS temple reopening",
+     "summary": "Lawmakers approved $1 million in taxpayer money for a downtown Salt Lake City beautification campaign tied to the Salt Lake LDS Temple open house. The state funds are part of an $8 million visitor campaign.",
+     "link": "https://www.sltrib.com/religion/2026/12/09/taxpayers-kick-1m-tourism-campaign/",
+     "published": "2026-12-09T20:23:33+00:00"
     },
     {
      "source": "Deseret News",
      "title": "House and Senate on potential collision course over competing funding plans",
      "summary": "",
      "link": "https://www.deseret.com/politics/2026/12/09/house-senate-move-forward-different-funding-plans/",
-     "published": "2026-12-09T18:05:17+00:00"
-    },
-    {
-     "source": "Salt Lake Tribune",
-     "title": "Letter: Sen. Curtis: Will you confront corruption or merely post about it?",
-     "summary": "",
-     "link": "https://www.sltrib.com/opinion/letters/2026/12/09/letter-sen-curtis-will-you/",
-     "published": "2026-12-09T13:01:00+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "Russian military claims troops closing in on major Ukrainian city, Putin vows more advances",
-     "summary": "Russia's top military commander said Wednesday that forces are closing in on Zaporizhzhia, and President Vladimir Putin vowed to capture more Ukrainian land in the east.",
-     "link": "https://www.ksl.com/article/51650804/russian-military-claims-troops-closing-in-on-major-ukrainian-city-putin-vows-more-advances",
-     "published": "2026-12-09T11:42:49+00:00"
-    },
-    {
-     "source": "Deseret News",
-     "title": "Opinion: Utah’s emissionless energy could help the U.S. win",
-     "summary": "",
-     "link": "https://www.deseret.com/opinion/2026/12/09/utah-emissionless-energy-can-help-the-u-s/",
-     "published": "2026-12-09T17:32:03+00:00"
+     "published": "2026-12-10T02:09:54+00:00"
     }
    ]
   },
@@ -161,74 +161,74 @@
    "scope": "United States",
    "items": [
     {
-     "source": "CBS News",
-     "title": "Fed raises rates despite Trump's push for cuts",
-     "summary": "Fed officials hiked interest rates for a second time this year despite White House pressure to lower borrowing costs.",
-     "link": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
-     "published": "2026-12-09T19:18:55+00:00"
+     "source": "NPR",
+     "title": "Napoleon's sword outlived his empire. Now it could fetch millions",
+     "summary": "The gold-decorated saber accompanied the feared French general into the Battle of Marengo. The buyer will get a piece of the legend, with one condition: it cannot permanently leave the country.",
+     "link": "https://www.npr.org/2026/12/10/nx-s1-6071489/napoleon-sword-auction-paris",
+     "published": "2026-12-10T07:13:14+00:00"
     },
     {
-     "source": "NPR",
-     "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
-     "summary": "The Federal Reserve raised its benchmark interest rate by a quarter percentage point in an effort to bring rising prices under control — despite President Trump's call for lower rates.",
-     "link": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
-     "published": "2026-12-09T19:05:41+00:00"
+     "source": "CBS News",
+     "title": "Outages impacting multiple state unemployment websites",
+     "summary": "Maryland Gov. Wes Moore appeared to acknowledge that the issue was widespread, writing that \"multiple states across the country, including Maryland, are currently managing outages in their unemployment insurance…",
+     "link": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/",
+     "published": "2026-12-10T05:53:00+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "Iconic 'revenge dress' worn by Princess Diana auctioned $7.2 million",
-     "summary": "Diana wore the dress on June 29, 1994, the broadcast date of an interview in which the then-Prince Charles acknowledged he had cheated on her.",
-     "link": "https://www.pbs.org/newshour/world/iconic-revenge-dress-worn-by-princess-diana-auctioned-7-2-million",
-     "published": "2026-12-09T19:02:46+00:00"
+     "title": "Why the Fed raised interest rates despite White House pressure",
+     "summary": "The Federal Reserve voted unanimously to raise its benchmark rate by a quarter of a point, the second interest rate hike this year. That puts the Fed's rate above 4% and comes despite intense pressure from the White…",
+     "link": "https://www.pbs.org/newshour/show/why-the-fed-raised-interest-rates-despite-white-house-pressure",
+     "published": "2026-12-09T23:55:22+00:00"
     },
     {
      "source": "CBS News",
-     "title": "AI agents could soon work, earn money and operate without a boss",
-     "summary": "Computer scientist Dawn Song thinks autonomous, self-replicating AI agents could soon be earning money without human oversight. \"We are in uncharted territory,\" she said.",
-     "link": "https://www.cbsnews.com/news/dawn-song-self-sovereign-agents-earn-money/",
-     "published": "2026-12-09T19:15:10+00:00"
-    },
-    {
-     "source": "PBS NewsHour",
-     "title": "UK prosecutors charge influencer Andrew Tate with 4 new counts of sexual activity",
-     "summary": "Andrew Tate and his brother Tristan are in jail in Miami, fighting extradition to Britain to face charges of sex and violence.",
-     "link": "https://www.pbs.org/newshour/world/uk-prosecutors-charge-influencer-andrew-tate-with-4-new-counts-of-sexual-activity",
-     "published": "2026-12-09T18:23:00+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "Republicans are on divergent paths as they try to avoid another government shutdown",
-     "summary": "Congress is once again staring down a shutdown deadline, with Republican leaders in both chambers forging ahead with different plans to fund the government.",
-     "link": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown",
-     "published": "2026-12-09T18:20:36+00:00"
-    },
-    {
-     "source": "CBS News",
-     "title": "House passes narrow short-term funding bill to avoid shutdown",
+     "title": "House passes bill to avoid shutdown as broader Senate deal stalls",
      "summary": "The Senate is pursuing a broader package ahead of the Friday shutdown deadline.",
      "link": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/",
-     "published": "2026-12-09T18:59:32+00:00"
-    },
-    {
-     "source": "PBS NewsHour",
-     "title": "Congress could delay making states pay for SNAP benefits based on errors in the food aid program",
-     "summary": "But prospects for the measure are uncertain with so little time left on the legislative calendar this year.",
-     "link": "https://www.pbs.org/newshour/politics/congress-could-delay-making-states-pay-for-snap-benefits-based-on-errors-in-the-food-aid-program",
-     "published": "2026-12-09T18:16:50+00:00"
+     "published": "2026-12-10T05:45:35+00:00"
     },
     {
      "source": "NPR",
-     "title": "Jensen Huang didn't start the leather jacket trend, and he won't end it either",
-     "summary": "Before the Nvidia CEO traded his signature outerwear for blue cotton, he helped turn the black leather jacket into a Silicon Valley staple. Shoppers and menswear experts say its counterculture cool transcends the news…",
-     "link": "https://www.npr.org/2026/12/09/nx-s1-6068124/leather-jacket-jensen-huang-nvidia",
-     "published": "2026-12-09T16:20:13+00:00"
+     "title": "House passes bill that would ban lawmakers from buying stocks",
+     "summary": "The bill would bar lawmakers from stock purchases, but also apply to the president, vice president and members of the Supreme Court.",
+     "link": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban",
+     "published": "2026-12-10T02:07:07+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "Houthis strike central Riyadh with direct hit on Saudi landmark",
+     "summary": "Iran-backed Houthi rebels struck a prominent skyscraper in Riyadh, injuring more than a dozen people in the Saudi capital. The attack comes as the Houthis expand their control in neighboring Yemen and the kingdom…",
+     "link": "https://www.pbs.org/newshour/show/houthi-strikeshouthis-strike-central-riyadh-with-direct-hit-on-saudi-landmark",
+     "published": "2026-12-09T23:50:08+00:00"
     },
     {
      "source": "CBS News",
-     "title": "Woman fatally shoots 2 girls outside Ohio elementary school, police say",
-     "summary": "A woman shot and killed two girls outside an elementary school in Columbus, Ohio, on Tuesday, according to police and local media reports.",
-     "link": "https://www.cbsnews.com/news/woman-fatally-shoots-girls-columbus-ohio-elementary-school-police/",
-     "published": "2026-12-09T18:54:31+00:00"
+     "title": "New 401(k) rule opens door to investing in riskier assets",
+     "summary": "A new federal rule gives 401(k) plans more room to offer riskier investment options. Here are the pros and cons for employees.",
+     "link": "https://www.cbsnews.com/news/401k-rule-change-retirement-savings-alternative-investment/",
+     "published": "2026-12-10T04:23:52+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+     "summary": "In a regulatory filing, the company said Huang also forfeited $189 million in shares and that multiple federal and state investigations are underway as a national security scandal grows.",
+     "link": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
+     "published": "2026-12-09T23:47:39+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "News Wrap: Russian strikes target Ukrainian facilities producing drones and missile fuel",
+     "summary": "In our news wrap Wednesday, Ukrainian officials say Russian strikes targeted facilities that produce drones and missile fuel, outgoing Sen. Mitch McConnell spoke on the Senate floor for the first time since he was…",
+     "link": "https://www.pbs.org/newshour/show/news-wrap-russian-strikes-target-ukrainian-facilities-producing-drones-and-missile-fuel",
+     "published": "2026-12-09T23:45:04+00:00"
+    },
+    {
+     "source": "CBS News",
+     "title": "Colombian president says his chopper was targeted by drone strike",
+     "summary": "Colombian President Abelardo de la Espriella dispatched troops to a southwestern city after one person was killed and another seriously injured in what he said was a failed drone attack on his helicopter.",
+     "link": "https://www.cbsnews.com/news/colombian-president-chopper-targeted-drone-strike-abelardo-de-la-espriella/",
+     "published": "2026-12-10T03:49:01+00:00"
     }
    ]
   }
