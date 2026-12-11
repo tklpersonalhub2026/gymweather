@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:56:08.487213+00:00",
+ "updated": "2026-12-11T17:58:36.795458+00:00",
  "sections": [
   {
    "key": "local",
@@ -7,11 +7,18 @@
    "scope": "Park City · Summit · Wasatch",
    "items": [
     {
+     "source": "TownLift",
+     "title": "Flipped delivery truck in 4 car collision closes SR 224 Thursday evening",
+     "summary": "PARK CITY, Utah — S.R. 224 closed last night around 8 p.m. after a four-vehicle crash that spanned multiple lanes of traffic. The crash occurred after a FedEx truck ran",
+     "link": "https://townlift.com/2026/12/flipped-vehicle-in-4-car-collision-closes-sr-224-thursday-evening/",
+     "published": "2026-12-11T17:17:58+00:00"
+    },
+    {
      "source": "KPCW",
-     "title": "Summit County Clubhouse keeps doors open for holidays",
-     "summary": "The Summit County Clubhouse will stay open during the holidays. The nonprofit provides community and support for those facing mental health and substance use challenges.",
-     "link": "https://www.kpcw.org/summit-county/2026-12-10/summit-county-clubhouse-keeps-doors-open-for-holidays",
-     "published": "2026-12-10T23:51:10+00:00"
+     "title": "Teen testifies Wasatch County GOP chair held her face underwater",
+     "summary": "Jurors in David Nephi Johnson’s aggravated child abuse trial heard testimony about a separate allegation, and the defense questioned when the January incident could have happened and what the teen first told…",
+     "link": "https://www.kpcw.org/wasatch-county/2026-12-10/teen-testifies-wasatch-county-gop-chair-held-her-face-underwater",
+     "published": "2026-12-11T03:10:38+00:00"
     },
     {
      "source": "Park Record",
@@ -22,10 +29,17 @@
     },
     {
      "source": "TownLift",
-     "title": "Summit County reverses course, approves full 6.5% raises for elected officials",
-     "summary": "The decision underscores a broader question facing local governments: how to determine compensation for elected officials while balancing the cost of living and fiscal stewardship.",
-     "link": "https://townlift.com/2026/12/summit-county-reverses-course-approves-full-6-5-raises-for-elected-officials/",
-     "published": "2026-12-10T21:34:07+00:00"
+     "title": "LOCOCO opens Cocoa Bar & Speakeasy, offers free cocoa Dec. 13",
+     "summary": "PARK CITY, Utah — A new gathering space is bringing a little extra warmth to Park City’s Main Street this winter. LOCOCO, a locally founded cocoa brand, celebrated the opening",
+     "link": "https://townlift.com/2026/12/lococo-opens-cocoa-bar-speakeasy-offers-free-cocoa-dec-13/",
+     "published": "2026-12-11T17:10:35+00:00"
+    },
+    {
+     "source": "KPCW",
+     "title": "Summit County Clubhouse keeps doors open for holidays",
+     "summary": "The Summit County Clubhouse will stay open during the holidays. The nonprofit provides community and support for those facing mental health and substance use challenges.",
+     "link": "https://www.kpcw.org/summit-county/2026-12-10/summit-county-clubhouse-keeps-doors-open-for-holidays",
+     "published": "2026-12-10T23:51:10+00:00"
     },
     {
      "source": "Park Record",
@@ -35,25 +49,18 @@
      "published": "2026-12-10T23:28:00+00:00"
     },
     {
+     "source": "TownLift",
+     "title": "Park City interior designer takes her talent to the national stage",
+     "summary": "Jen Dean of Jede Interiors draws on the warmth and texture of mountain interiors to reimagine how everyday spaces can shape the way we live.",
+     "link": "https://townlift.com/2026/12/park-city-designer-transforms-former-office-into-a-retreat-at-national-design-showcase/",
+     "published": "2026-12-11T16:09:47+00:00"
+    },
+    {
      "source": "KPCW",
      "title": "Outbound Park City on Park Ave to open March 2027",
      "summary": "An adventure-focused hotel chain will open its new Park City location March 1.",
      "link": "https://www.kpcw.org/park-city/2026-12-10/outbound-park-city-on-park-ave-to-open-march-2027",
      "published": "2026-12-10T22:36:59+00:00"
-    },
-    {
-     "source": "TownLift",
-     "title": "Summit County approves 27.62% property tax revenue increase for North Summit Fire",
-     "summary": "The increase will generate an additional $635,265 annually to support staffing, operations and year-round coverage at the district’s three fire stations.",
-     "link": "https://townlift.com/2026/12/summit-county-approves-27-62-property-tax-revenue-increase-for-north-summit-fire/",
-     "published": "2026-12-10T21:04:33+00:00"
-    },
-    {
-     "source": "KPCW",
-     "title": "Council OKs 28% North Summit fire tax increase",
-     "summary": "Northern Summit County taxpayers spoke out against the increase and cost of living Wednesday.",
-     "link": "https://www.kpcw.org/summit-county/2026-12-10/council-oks-28-north-summit-fire-tax-increase",
-     "published": "2026-12-10T22:30:19+00:00"
     },
     {
      "source": "Park Record",
@@ -64,17 +71,10 @@
     },
     {
      "source": "TownLift",
-     "title": "Rare 12,000-year-old Clovis point discovered in Arches National Park",
-     "summary": "MOAB, Utah — A small stone tool discovered by a visitor in Arches National Park is offering a rare glimpse into human activity in southeastern Utah during the late Ice",
-     "link": "https://townlift.com/2026/12/rare-12000-year-old-clovis-point-discovered-in-arches-national-park/",
-     "published": "2026-12-10T20:26:15+00:00"
-    },
-    {
-     "source": "KPCW",
-     "title": "Summit County adopts budget with full raises for elected officials",
-     "summary": "One councilmember asked to reexamine electeds' pay next year, since some worry the raises are unsustainable.",
-     "link": "https://www.kpcw.org/summit-county/2026-12-10/summit-county-adopts-budget-with-full-raises-for-elected-officials",
-     "published": "2026-12-10T21:57:59+00:00"
+     "title": "Utah health assessment finds mental health access remains top concern",
+     "summary": "SALT LAKE CITY — Mental health access and services for children and adults remain Utah’s top community health priority, according to a new assessment by Intermountain Health, which also reports",
+     "link": "https://townlift.com/2026/12/utah-health-assessment-finds-mental-health-access-remains-top-concern/",
+     "published": "2026-12-11T15:07:19+00:00"
     }
    ]
   },
@@ -85,73 +85,73 @@
    "items": [
     {
      "source": "Deseret News",
-     "title": "‘American Pie’ singer-songwriter Don McLean has died",
+     "title": "Everything you need to watch before ‘Avengers: Doomsday’",
      "summary": "",
-     "link": "https://www.deseret.com/entertainment/2026/12/10/don-mclean-death-american-pie-legacy/",
-     "published": "2026-12-11T00:37:14+00:00"
+     "link": "https://www.deseret.com/entertainment/2026/12/11/marvel-movies-to-watch-before-avengers-doomsday/",
+     "published": "2026-12-11T17:33:26+00:00"
     },
     {
      "source": "Salt Lake Tribune",
-     "title": "Top LDS leaders tour renovated Salt Lake Temple. Take a look inside.",
-     "summary": "President Dallin H. Oaks and counselor Henry B. Eyring participated in the tour via wheelchairs.",
-     "link": "https://www.sltrib.com/religion/2026/12/10/lds-leaders-tour-renovated-salt/",
-     "published": "2026-12-10T21:19:22+00:00"
+     "title": "Bagley Cartoon: What’s Good?",
+     "summary": "Check out Pat Bagley's latest cartoon: What's Good?",
+     "link": "https://www.sltrib.com/opinion/bagley/2026/12/11/bagley-cartoon-whats-good/",
+     "published": "2026-12-11T17:02:33+00:00"
     },
     {
      "source": "KSL",
-     "title": "Have You Seen This? A minor eruption",
-     "summary": "Frying a turkey apparently isn't the only thing that can go wrong over Thanksgiving, as this in-ground oven, or \"imu,\" experienced a slight blowup in Haiku, Maui.",
-     "link": "https://www.ksl.com/article/51651139/have-you-seen-this-a-minor-eruption",
-     "published": "2026-12-10T15:26:00+00:00"
+     "title": "Dozens of pilots bring gifts, Santa to school in Moab",
+     "summary": "Thirty pilots with Angel Flight West donated their time and small planes to bring gifts, clothes, school supplies, and Santa Claus to Helen M. Knight Elementary School, in Moab Thursday.",
+     "link": "https://www.ksl.com/article/51651208/dozens-of-pilots-bring-gifts-santa-to-school-in-moab",
+     "published": "2026-12-11T10:36:00+00:00"
     },
     {
      "source": "Deseret News",
-     "title": "Trump administration nixes American Bar Association’s power to accredit law schools",
+     "title": "Deseret News archives: For love, King Edward VIII gave up the throne. Was it worth it?",
      "summary": "",
-     "link": "https://www.deseret.com/education/2026/12/10/trump-education-department-bar-association-law-schools-byu/",
-     "published": "2026-12-10T23:59:15+00:00"
+     "link": "https://www.deseret.com/utah/2024/12/11/deseret-news-archives-for-love-king-edward-viii-abdicated/",
+     "published": "2026-12-11T17:20:07+00:00"
     },
     {
      "source": "Salt Lake Tribune",
-     "title": "These Utah restaurants are offering festive meals for Christmas",
-     "summary": "Here is a list of Utah restaurants that are offering sit-down meals on Christmas Eve and Christmas Day, plus some options for take-home feasts.",
-     "link": "https://www.sltrib.com/artsliving/food/2026/12/06/christmas-utah-restaurants/",
-     "published": "2026-12-10T19:17:18+00:00"
+     "title": "‘Don’t take away the mountain’: Public access plan for Reed Hastings’ Powder Mountain is on hold amid pushback from skiers.",
+     "summary": "Skiers and Ogden Valley locals packed a Weber County Planning and Zoning Commission meeting Thursday to give their thoughts on the revamped development agreement proposed by Powder Mountain. The planning commission was…",
+     "link": "https://www.sltrib.com/news/environment/2026/12/11/weber-county-planners-delay/",
+     "published": "2026-12-11T15:32:38+00:00"
     },
     {
      "source": "KSL",
-     "title": "Utah County couple charged after police find emaciated Great Danes",
-     "summary": "A Payson couple has been charged in an animal abuse investigation.",
-     "link": "https://www.ksl.com/article/51651091/utah-county-couple-charged-after-police-find-emaciated-great-danes",
-     "published": "2026-12-10T15:03:00+00:00"
+     "title": "Police officer involved in car crash in downtown Salt Lake City",
+     "summary": "A police vehicle was struck by another car in downtown Salt Lake City on Friday. Police said the other driver was texting and driving when the police vehicle was struck.",
+     "link": "https://www.ksl.com/article/51651358/police-officer-involved-in-car-crash-in-downtown-salt-lake-city",
+     "published": "2026-12-11T10:35:34+00:00"
     },
     {
      "source": "Deseret News",
-     "title": "For $1, Utah families can cut down their own Christmas tree",
+     "title": "More than a recipe",
      "summary": "",
-     "link": "https://www.deseret.com/family/2026/12/10/how-and-where-to-cut-down-your-own-christmas-tree-in-utah/",
-     "published": "2026-12-10T23:09:27+00:00"
+     "link": "https://www.deseret.com/magazine/2026/12/11/finding-family-in-recipes/",
+     "published": "2026-12-11T17:06:05+00:00"
     },
     {
      "source": "Salt Lake Tribune",
-     "title": "Utah County sheriff’s deputy who ‘slammed’ data center protester into ground was previously reprimanded for similar use of force",
-     "summary": "The ACLU said the woman was diagnosed with a concussion after the altercation.",
-     "link": "https://www.sltrib.com/news/2026/12/10/aclu-sues-utah-county-sheriffs/",
-     "published": "2026-12-10T18:11:46+00:00"
+     "title": "This Utah city said no to a new bar, but is no Grinch when it comes to Christmas wine",
+     "summary": "Wine will be served in downtown Provo, for three days during Utah County's first Christkindlmarkt this weekend.",
+     "link": "https://www.sltrib.com/news/2026/12/11/provos-first-christkindlmarkt-will/",
+     "published": "2026-12-11T13:00:01+00:00"
     },
     {
      "source": "KSL",
-     "title": "Nvidia CEO Jensen Huang apologizes for poor judgment about security",
-     "summary": "Nvidia's embattled CEO Jensen Huang apologized for having \"poor judgment about security\" during a classified interview on Capitol Hill on Thursday.",
-     "link": "https://www.ksl.com/article/51651042/nvidia-ceo-jensen-huang-is-returning-to-capitol-hill-as-probes-into-ai-chip-sales-deepen",
-     "published": "2026-12-10T14:45:40+00:00"
+     "title": "Kaysville man given 2 years in prison for stealing $2.5M from charter schools",
+     "summary": "A former Kaysville accountant will serve more than two years in federal prison for stealing more than $2.5 million from two charter schools and using the money to pay for personal expenses.",
+     "link": "https://www.ksl.com/article/51651162/kaysville-man-given-2-years-in-prison-for-stealing-25m-from-charter-schools",
+     "published": "2026-12-11T10:01:17+00:00"
     },
     {
      "source": "Deseret News",
-     "title": "Sister Cheryl Cox Stucki, widow of Elder H. Bruce Stucki, dies at age 88",
-     "summary": "",
-     "link": "https://www.deseret.com/faith/2026/12/10/cheryl-cox-stucki-obituary-death-notice-widow-elder-h-bruce-stucki/",
-     "published": "2026-12-10T19:12:27+00:00"
+     "title": "USU student killed, 1 hospitalized in crash in Weber County",
+     "summary": "A student at Utah State University was killed after two vehicles collided on I-15 in Weber County early Thursday. Another person was taken to the hospital in critical condition.",
+     "link": "https://www.deseret.com/utah/2026/12/11/utah-state-university-student-killed-in-car-crash/",
+     "published": "2026-12-11T15:08:48+00:00"
     }
    ]
   },
@@ -162,73 +162,73 @@
    "items": [
     {
      "source": "CBS News",
-     "title": "Lawmakers express disgust, frustration after Jensen Huang's latest congressional testimony",
-     "summary": "Lawmakers expressed disgust and frustration after Nvidia CEO Jensen Huang appeared before the House Intelligence Committee for a closed-door hearing on Thursday, which they say left many questions unanswered. Patrick…",
-     "link": "https://www.cbsnews.com/video/takeaways-from-jensen-huangs-third-congressional-hearing/",
-     "published": "2026-12-11T01:22:19+00:00"
-    },
-    {
-     "source": "PBS NewsHour",
-     "title": "FBI portal hack compromised personal data of at least 100,000 people, lawmaker says",
-     "summary": "Rep. Jamie Raskin of Maryland, who is poised to lead the House Judiciary Committee in the next Congress, said the breach in September by a hacking group that calls itself ShinyHunters has \"potentially catastrophic\"…",
-     "link": "https://www.pbs.org/newshour/politics/fbi-portal-hack-compromised-personal-data-of-at-least-100000-people-lawmaker-says",
-     "published": "2026-12-11T00:47:37+00:00"
+     "title": "Appeals court sides with Mark Kelly in legal battle with Pentagon",
+     "summary": "A federal appeals court said the Pentagon's attempt to punish Sen. Mark Kelly is \"incompatible\" with the First Amendment.",
+     "link": "https://www.cbsnews.com/news/appeals-court-sen-mark-kelly-pentagon-downgrade-rank-pay/",
+     "published": "2026-12-11T17:56:59+00:00"
     },
     {
      "source": "NPR",
-     "title": "A Birmingham exhibit highlights the 'sacred' U.S. history that exists beyond museums",
-     "summary": "The creator of an outdoor art exhibit in Birmingham, Ala., wants the public to think about what historical sites — even those that seem ordinary — are worth preserving.",
-     "link": "https://www.npr.org/2026/12/10/nx-s1-6028767/grassroots-movement-historic-preservation-civil-rights-birmingham",
-     "published": "2026-12-10T22:40:57+00:00"
-    },
-    {
-     "source": "CBS News",
-     "title": "Nicky Hilton apologizes after blasting her nanny for ordering a lobster salad",
-     "summary": "After facing online backlash, Heiress Nicky Hilton has apologized for comments she made on a podcast criticizing her nanny for ordering a $54 lobster salad. Jason Frank, a writer at Vulture, joins \"The Daily Report\" to…",
-     "link": "https://www.cbsnews.com/video/nicky-hilton-apologizes-for-blasting-her-nanny-for-ordering-a-lobster-salad/",
-     "published": "2026-12-11T01:14:47+00:00"
+     "title": "Public Square: How a story about an election became a series about community",
+     "summary": "As a presidential election drew national attention to Wisconsin, photojournalist Joe Timmerman saw a different story emerge, one about belonging and the quiet work of building community.",
+     "link": "https://www.npr.org/sections/the-picture-show/2026/12/11/g-s1-156834/how-a-story-about-election-became-series-about-community",
+     "published": "2026-12-11T17:55:20+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "Trump's plan to fund DC projects with TikTok settlement leaves national parks behind, advocates say",
-     "summary": "President Donald Trump's plan to tap $300 million from a TikTok legal settlement with the Justice Department to pay for his construction projects in Washington has outraged critics who say the secret transfer of money…",
-     "link": "https://www.pbs.org/newshour/politics/trumps-plan-to-fund-dc-projects-with-tiktok-settlement-leaves-national-parks-behind-advocates-say",
-     "published": "2026-12-11T00:38:48+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "'I think I will know exactly how much I'm ready': Diane Rehm on choosing physician-assisted death",
-     "summary": "Legendary journalist Diane Rehm has been an advocate for physician-assisted death for years. Now, she is choosing it for herself.",
-     "link": "https://www.npr.org/2026/12/10/nx-s1-6065742/diane-rehm-cancer-diagnosis-npr-interview-assisted-death-conversation-advocacy",
-     "published": "2026-12-10T22:00:00+00:00"
+     "title": "Pope tells superiors they must never take advantage of vows of obedience to abuse or manipulate",
+     "summary": "Pope Leo XIV on Friday told religious superiors that they must never take advantage of the vows of obedience of their members to manipulate them spiritually or abuse them sexually, as he gave a hard-hitting set of…",
+     "link": "https://www.pbs.org/newshour/world/pope-tells-superiors-they-must-never-take-advantage-of-vows-of-obedience-to-abuse-or-manipulate",
+     "published": "2026-12-11T17:43:56+00:00"
     },
     {
      "source": "CBS News",
-     "title": "Former U.S. ambassador to Israel on Netanyahu's ousting, Eisenkot's new government",
-     "summary": "Former U.S. Ambassador to Israel Daniel Kurtzer joins \"The Daily Report\" to share more on Benjamin Netanyahu's ousting as Israeli prime minister and Gadi Eisenkot's new government.",
-     "link": "https://www.cbsnews.com/video/former-us-ambassador-to-israel-on-netanyahus-ousting-eisenkots-new-government/",
-     "published": "2026-12-11T01:11:00+00:00"
+     "title": "Musk building wall taller than the Great Wall to hush data center",
+     "summary": "SpaceX plans to erect a 64-foot barrier around parts of a Mississippi data center after nearby residents complained about noise and vibrations.",
+     "link": "https://www.cbsnews.com/news/elon-musk-wall-spacex-data-center-mississippi-noise/",
+     "published": "2026-12-11T17:52:12+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "Zelenskyy says Russia is boosting its forces near Poland and Lithuania",
-     "summary": "Russia is preparing more destabilization operations in Europe and is building up its military presence in the Kaliningrad exclave between Poland and Lithuania, Ukrainian President Volodymyr Zelenskyy said Thursday…",
-     "link": "https://www.pbs.org/newshour/world/zelenskyy-says-russia-is-boosting-its-forces-near-poland-and-lithuania",
-     "published": "2026-12-11T00:23:08+00:00"
+     "title": "WATCH LIVE: Senate expected to vote on continuing resolution to avoid shutdown",
+     "summary": "Senators are considering the narrower House legislation to keep the government open after trying to assemble a much broader package that included multiple year-end priorities before Democrats take over both chambers in…",
+     "link": "https://www.pbs.org/newshour/politics/watch-live-senate-expected-to-vote-on-continuing-resolution-to-avoid-shutdown",
+     "published": "2026-12-11T17:33:47+00:00"
     },
     {
      "source": "NPR",
-     "title": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing",
-     "summary": "House Intelligence Committee members said CEO Jensen Huang's latest testimony left them with more questions than answers about his company's security and compliance practices.",
-     "link": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
-     "published": "2026-12-10T20:19:00+00:00"
+     "title": "Indonesia elects new vice president as authorities probe alleged plot",
+     "summary": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls.",
+     "link": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
+     "published": "2026-12-11T13:55:39+00:00"
     },
     {
      "source": "CBS News",
-     "title": "Dario Amodei: AI \"unpredictable\" compared to other kinds of tech",
-     "summary": "This Sunday on 60 Minutes, Anthropic's Dario Amodei talks about AI breakthroughs and the responsibility of tech giants to slow or stop AI before a model becomes too dangerous.",
-     "link": "https://www.cbsnews.com/news/sunday-60-minutes-dario-amodei/",
-     "published": "2026-12-11T01:10:53+00:00"
+     "title": "Ukraine under top alert after surprising car explosion in Kyiv",
+     "summary": "A deadly car explosion rocked Ukrainians on Friday. Dan Johnson with BBC News, a CBS News partner, joins with more details.",
+     "link": "https://www.cbsnews.com/video/ukraine-under-top-alert-after-surprising-car-explosion-in-kyiv/",
+     "published": "2026-12-11T17:51:34+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "Kyiv car bomb kills 4, including a senior military commander, and Russian bus attack kills 20",
+     "summary": "A car bombing in central Kyiv on Friday killed four people, including a senior Ukrainian military commander, a law enforcement official said, while a Russian strike on a bus in a southeastern Ukrainian city killed 20…",
+     "link": "https://www.pbs.org/newshour/world/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20",
+     "published": "2026-12-11T17:12:33+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+     "summary": "Israel approved a new government, but Netanyahu has vowed to take it down. And, Diane Rehm explains her decision after a terminal cancer diagnosis and shares how she wants to cherish her remaining time.",
+     "link": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
+     "published": "2026-12-11T12:14:30+00:00"
+    },
+    {
+     "source": "CBS News",
+     "title": "U.S. military destroys alleged \"narco sub,\" killing 2 people",
+     "summary": "The strike was the second one this week on an alleged trafficking vessel after SOCOM sank a ship in the Caribbean​ on Sunday.",
+     "link": "https://www.cbsnews.com/news/us-military-strikes-narco-sub-eastern-pacific-killing-2/",
+     "published": "2026-12-11T17:48:20+00:00"
     }
    ]
   }
