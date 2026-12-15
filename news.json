@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:18:35.007152+00:00",
+ "updated": "2026-12-15T16:52:14.742728+00:00",
  "sections": [
   {
    "key": "local",
@@ -7,11 +7,18 @@
    "scope": "Park City · Summit · Wasatch",
    "items": [
     {
+     "source": "TownLift",
+     "title": "Wasatch Back nonprofit to distribute 70 Christmas meals to local families",
+     "summary": "Wasatch Back Devastation Relief is also exploring a regional food bank following the closure of local food pantries.",
+     "link": "https://townlift.com/2026/12/wasatch-back-nonprofit-to-distribute-70-christmas-meals-to-local-families/",
+     "published": "2026-12-15T16:38:27+00:00"
+    },
+    {
      "source": "KPCW",
-     "title": "Park City gallery stroll moves up a week, holiday festivities abound",
-     "summary": "The monthly Park City Gallery Stroll is moving up a week this month to accommodate the December holidays with plenty of other the festive and artistic activities planned for the rest of the month.",
-     "link": "https://www.kpcw.org/summit-county/2026-12-14/park-city-gallery-stroll-moves-up-a-week-holiday-festivities-abound",
-     "published": "2026-12-14T22:56:31+00:00"
+     "title": "Park City to hold open house for new community center",
+     "summary": "The Mine at City Park will make room for more summer campers and take on archery and other youth programs from the MARC recreation center.",
+     "link": "https://www.kpcw.org/local-news/2026-12-14/park-city-to-hold-open-house-for-new-community-center",
+     "published": "2026-12-15T00:26:57+00:00"
     },
     {
      "source": "Park Record",
@@ -22,24 +29,17 @@
     },
     {
      "source": "TownLift",
-     "title": "Avalanche danger persists in Wasatch, Uintas following weekend snowstorm",
-     "summary": "Forecasters warn of wind-loaded slopes, buried weak layers and dangerously cold backcountry conditions.",
-     "link": "https://townlift.com/2026/12/avalanche-danger-persists-in-wasatch-uintas-following-weekend-snowstorm/",
-     "published": "2026-12-14T22:06:30+00:00"
+     "title": "State grant will fund Phase 2 of adaptive trail improvements across Park City",
+     "summary": "PARK CITY, Utah — Mountain Trails Foundation has secured a $235,347.50 state grant to begin upgrading local trails for adaptive mountain bikers, moving its Adaptive Trail Assessment Program from identifying",
+     "link": "https://townlift.com/2026/12/state-grant-will-fund-phase-2-of-adaptive-trail-improvements-across-park-city/",
+     "published": "2026-12-15T16:13:37+00:00"
     },
     {
      "source": "KPCW",
-     "title": "Park City pursues wider path on Kearns Blvd., not pedestrian tunnel",
-     "summary": "Park City leaders are looking for a new way to improve pedestrian and cyclist safety on Kearns Boulevard near Snow Creek Drive. This comes after a tunnel was determined to be too expensive.",
-     "link": "https://www.kpcw.org/park-city/2026-12-14/park-city-pursues-wider-path-on-kearns-blvd-not-pedestrian-tunnel",
-     "published": "2026-12-14T22:41:00+00:00"
-    },
-    {
-     "source": "TownLift",
-     "title": "Small plushies, big purpose: Ecker Hill students bring classroom learning to life",
-     "summary": "A holiday service project nearly a decade in the making connects sixth-grade research and writing with giving to children and families across the Salt Lake Valley.",
-     "link": "https://townlift.com/2026/12/small-plushies-big-purpose-ecker-hill-students-bring-classroom-learning-to-life/",
-     "published": "2026-12-14T21:32:25+00:00"
+     "title": "Wasatch County posts Utah’s fastest population growth rate",
+     "summary": "More people moved into Wasatch County than moved away. In Summit County, births outnumbered deaths, helping the county gain residents for the first time in three years.",
+     "link": "https://www.kpcw.org/wasatch-county/2026-12-14/wasatch-county-posts-utahs-fastest-population-growth-rate",
+     "published": "2026-12-15T00:17:49+00:00"
     },
     {
      "source": "Park Record",
@@ -49,18 +49,18 @@
      "published": "2026-12-14T21:29:43+00:00"
     },
     {
-     "source": "KPCW",
-     "title": "Seismic study recommends $6.7M in upgrades to North Summit High School",
-     "summary": "The North Summit Board of Education will dig into the study in 2027. The findings come after taxpayers pushed back against bonds to build a new school.",
-     "link": "https://www.kpcw.org/summit-county/2026-12-14/seismic-study-recommends-6-7m-in-upgrades-to-north-summit-high-school",
-     "published": "2026-12-14T22:21:01+00:00"
+     "source": "TownLift",
+     "title": "Park City Mountain opens uphill access for the season starting Tuesday at 6 p.m.",
+     "summary": "PARK CITY, Utah — Park City Mountain will open uphill access for the season at 6 p.m. Tuesday, the resort said in a text alert. Uphill travel is free and",
+     "link": "https://townlift.com/2026/12/park-city-mountain-opens-uphill-access-for-the-season-starting-tuesday-at-6-p-m/",
+     "published": "2026-12-15T15:27:47+00:00"
     },
     {
-     "source": "TownLift",
-     "title": "Park City Council welcomes winter, passes resolution drafted with Youth Council",
-     "summary": "PARK CITY, Utah — Park City’s Youth Council helped write this year’s Welcome Winter resolution, which City Council approved unanimously at their regular Thursday meeting. The resolution recognizes Park City’s",
-     "link": "https://townlift.com/2026/12/park-city-council-welcomes-winter-with-resolution-drafted-with-youth-council/",
-     "published": "2026-12-14T21:10:40+00:00"
+     "source": "KPCW",
+     "title": "Park City gallery stroll moves up a week, holiday festivities abound",
+     "summary": "The monthly Park City Gallery Stroll is moving up a week this month to accommodate the December holidays with plenty of other the festive and artistic activities planned for the rest of the month.",
+     "link": "https://www.kpcw.org/summit-county/2026-12-14/park-city-gallery-stroll-moves-up-a-week-holiday-festivities-abound",
+     "published": "2026-12-14T22:56:31+00:00"
     },
     {
      "source": "Park Record",
@@ -70,11 +70,11 @@
      "published": "2026-12-14T20:48:28+00:00"
     },
     {
-     "source": "Park Record",
-     "title": "Vail Resorts annual meeting ends with no results to proxy vote",
-     "summary": "Vail Resorts has concluded its long-awaited annual meeting and the proxy fight votes are in — with no final result. The meeting, which began at 9 a.m. Mountain Standard Time on Monday, was private to shareholders. The…",
-     "link": "https://www.parkrecord.com/2026/12/14/vail-resorts-annual-meeting-ends-with-no-results-to-proxy-vote/",
-     "published": "2026-12-14T20:38:01+00:00"
+     "source": "TownLift",
+     "title": "Park City Council supports moving Little Kate Road project into final design",
+     "summary": "PARK CITY, Utah — Park City is preparing to move forward with a redesigned set of walking and biking improvements along Little Kate Road, with construction anticipated in 2027. Designs",
+     "link": "https://townlift.com/2026/12/park-city-council-supports-moving-little-kate-road-project-into-final-design/",
+     "published": "2026-12-15T15:02:44+00:00"
     }
    ]
   },
@@ -84,74 +84,74 @@
    "scope": "Utah",
    "items": [
     {
-     "source": "Deseret News",
-     "title": "Merriam-Webster’s 2026 Word of the Year, explained",
-     "summary": "",
-     "link": "https://www.deseret.com/u-s-world/2026/12/14/merriam-webster-word-of-the-year-2026/",
-     "published": "2026-12-14T22:28:00+00:00"
+     "source": "Salt Lake Tribune",
+     "title": "Bagley Cartoon: Easily Distracted",
+     "summary": "Check out Pat Bagley's latest cartoon: Easily Distracted",
+     "link": "https://www.sltrib.com/opinion/bagley/2026/12/15/bagley-cartoon-easily-distracted/",
+     "published": "2026-12-15T16:07:02+00:00"
     },
     {
-     "source": "Salt Lake Tribune",
-     "title": "LDS creator of ‘Outdoor Boys’ makes a leap from YouTube to Netflix",
-     "summary": "The Latter-day Saint leader who created the popular \"Outdoor Boys\" YouTube channel is back — this time on Netflix",
-     "link": "https://www.sltrib.com/religion/2026/12/14/lds-creator-outdoor-boys-is-back/",
-     "published": "2026-12-14T19:10:19+00:00"
+     "source": "Deseret News",
+     "title": "Poll: Do you trust that your ballot makes it into the right hands?",
+     "summary": "",
+     "link": "https://www.deseret.com/utah/2026/12/15/utah-election-trust-poll-results/",
+     "published": "2026-12-15T11:00:00+00:00"
     },
     {
      "source": "KSL",
-     "title": "Judge denies bail for man accused of killing woman changing a tire in DUI collision",
-     "summary": "A judge ordered a man to be held without bail last week after the parents of a woman who was killed while changing a tire fought against his potential release.",
-     "link": "https://www.ksl.com/article/51650716/judge-denies-bail-for-man-accused-of-killing-woman-changing-a-tire-in-dui-collision",
-     "published": "2026-12-14T16:06:00+00:00"
-    },
-    {
-     "source": "Deseret News",
-     "title": "Latter-day Saint leader dedicates the faith’s 232nd temple in American Samoa",
-     "summary": "",
-     "link": "https://www.deseret.com/faith/2026/12/14/quentin-cook-dedicates-newest-temple-pacific-pago-pago-american-samoa/",
-     "published": "2026-12-14T21:42:51+00:00"
+     "title": "Lindsey Vonn just had another surgery",
+     "summary": "Lindsey Vonn smiles and even jokes a bit about her latest surgery in a new social media post, but also says she's ready for what's been a tough year healthwise to end.",
+     "link": "https://www.ksl.com/article/lindsey-vonn-just-had-another-surgery/51651916",
+     "published": "2026-12-15T09:43:46+00:00"
     },
     {
      "source": "Salt Lake Tribune",
-     "title": "Bagley Cartoon: Gift of MAGA",
-     "summary": "Check out Pat Bagley's latest cartoon: Gift of MAGA",
-     "link": "https://www.sltrib.com/opinion/bagley/2026/12/14/bagley-cartoon-gift-maga/",
-     "published": "2026-12-14T18:03:14+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "Have You Seen This? 'Pardon My Take' podcast is newest recipient of missionary weekly emails",
-     "summary": "A Latter-day Saint missionary serving in Chile has found an unexpected audience for his weekly updates: the hosts of one of the country's most popular sports podcasts.",
-     "link": "https://www.ksl.com/article//hyst/51651931",
-     "published": "2026-12-14T15:28:00+00:00"
+     "title": "Letter: The world needs American leadership, not a spectacle designed to glorify Trump",
+     "summary": "",
+     "link": "https://www.sltrib.com/opinion/letters/2026/12/15/letter-world-needs-american/",
+     "published": "2026-12-15T13:01:00+00:00"
     },
     {
      "source": "Deseret News",
-     "title": "Feeling old? Study finds these types of foods linked to faster aging",
+     "title": "Opinion: Make Republicans Republican again",
      "summary": "",
-     "link": "https://www.deseret.com/lifestyle/2026/12/14/ultra-processed-foods-age-you-faster-sugar-savory-snacks-animal-products-virginia-tech-study/",
-     "published": "2026-12-14T21:17:51+00:00"
+     "link": "https://www.deseret.com/opinion/2026/12/15/making-republicans-republican-again/",
+     "published": "2026-12-15T11:00:00+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Spanish Fork police, firefighters battle for blood donations amid holiday need",
+     "summary": "Spanish Fork police officers and firefighters competed Monday to see which department could recruit the most blood donors during the sixth annual American Red Cross Battle of the Badges.",
+     "link": "https://www.ksl.com/article/51652037/spanish-fork-police-firefighters-battle-for-blood-donations-amid-holiday-need",
+     "published": "2026-12-15T09:22:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
-     "title": "5 ways Utah residents can prepare their finances for the unexpected.",
-     "summary": "You can’t predict every financial surprise, but you can take steps to be better prepared. Building financial resilience can give you more flexibility to manage unexpected expenses and greater peace of mind when life…",
-     "link": "https://www.sltrib.com/sponsored/2026/12/14/5-ways-utah-residents-can-prepare/",
-     "published": "2026-12-14T17:48:57+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "Should it be easier for candidates to get on the ballot in Utah? Lawmakers may look at changes",
-     "summary": "Several state lawmakers suggested lowering the signature gathering thresholds for certain races in order to make ballot accessible more accessible.",
-     "link": "https://www.ksl.com/article/51651415/should-it-be-easier-for-candidates-to-get-on-the-ballot-in-utah-lawmakers-may-look-at-changes",
-     "published": "2026-12-14T15:03:16+00:00"
+     "title": "‘It’s dour’: Colorado River talks have stalled. Utah and other states are hashing out short-term plans.",
+     "summary": "The seven states that share the Colorado River usually sit down together at their annual conference in Las Vegas. This year, they skipped that meeting, as negotiations remain stalled and a court fight looms.",
+     "link": "https://www.sltrib.com/news/environment/2026/12/15/colorado-river-talks-remain/",
+     "published": "2026-12-15T13:00:01+00:00"
     },
     {
      "source": "Deseret News",
-     "title": "Democrats choose location for 2028 convention and likely 2032 spot",
+     "title": "Opinion: Studying family structure is not a right-wing plot",
      "summary": "",
-     "link": "https://www.deseret.com/politics/2026/12/14/democratic-national-committee-chooses-philadelphia-for-2028-convention-denver-for-2032/",
-     "published": "2026-12-14T20:49:41+00:00"
+     "link": "https://www.deseret.com/opinion/2026/12/15/family-structure-questions-utah-schools-success-sequence/",
+     "published": "2026-12-15T11:00:00+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Woman charged with obstruction in felony case in Vernal",
+     "summary": "A woman has been charged with obstruction of justice for allegedly trying to hinder an investigation into a man facing numerous felony charges in Uintah County.",
+     "link": "https://www.ksl.com/article/51651940/woman-charged-with-obstruction-in-felony-case-in-vernal",
+     "published": "2026-12-15T09:07:25+00:00"
+    },
+    {
+     "source": "Salt Lake Tribune",
+     "title": "Opinion: A.O.C. is out of the presidential race. To whom can progressives turn?",
+     "summary": "",
+     "link": "https://www.sltrib.com/opinion/commentary/2026/12/15/opinion-aoc-is-out-presidential/",
+     "published": "2026-12-15T13:00:01+00:00"
     }
    ]
   },
@@ -162,73 +162,73 @@
    "items": [
     {
      "source": "CBS News",
-     "title": "17-year-old accused of killing Jacky Liang pleads not guilty",
-     "summary": "The 17-year-old suspect accused of murdering Brooklyn chef Jacky Liang pleaded not guilty as a judge ruled that he will be tried as an adult.",
-     "link": "https://www.cbsnews.com/news/jacky-liang-nyc-subway-attack-teen-suspects-court/",
-     "published": "2026-12-14T23:10:06+00:00"
+     "title": "DOJ channels Trump to warn court of \"harm and death\" without arch",
+     "summary": "\"[I]f the Courts do not allow this Arch (a Military necessity long planned in different forms), ongoing and developing threats will subject the public to dramatic risks of harm and death,\" the filing said.",
+     "link": "https://www.cbsnews.com/news/trump-justice-department-arch-construction-appeals-court/",
+     "published": "2026-12-15T16:45:55+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "WATCH: U.S. and India sign trade deal at G20 summit, but details are scarce",
-     "summary": "U.S. and Indian officials signed a trade deal on the sidelines of the G20 summit Monday afternoon after weeks of signaling that a breakthrough was close.",
-     "link": "https://www.pbs.org/newshour/politics/watch-u-s-and-india-sign-trade-deal-at-g20-summit-but-details-are-scarce",
-     "published": "2026-12-14T23:03:41+00:00"
+     "title": "WATCH: Trump signs declaration with leaders from Armenia, Azerbaijan and others at G20",
+     "summary": "President Donald Trump got a laugh from the leaders of the South Caucusus countries as he introduced them on Tuesday with less-than-flattering language.",
+     "link": "https://www.pbs.org/newshour/world/watch-trump-signs-declaration-with-leaders-from-armenia-azerbaijan-and-others-at-g20",
+     "published": "2026-12-15T16:39:33+00:00"
     },
     {
      "source": "NPR",
-     "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
-     "summary": "The court defied expectations by leaving these laws in Texas and Louisiana alone. In Texas, the law mandates the Commandments in classrooms must be the King James version.",
-     "link": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
-     "published": "2026-12-14T22:01:23+00:00"
+     "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
+     "summary": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol.",
+     "link": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+     "published": "2026-12-15T13:58:16+00:00"
     },
     {
      "source": "CBS News",
-     "title": "A timeline of the Karen Read case",
-     "summary": "Here's a look at how events have unfolded in the Karen Read case.",
-     "link": "https://www.cbsnews.com/news/karen-read-trial-timeline-john-okeefe/",
-     "published": "2026-12-14T23:02:18+00:00"
+     "title": "Trump on Russia-Ukraine war, \"good relationship\" with China's Xi, path forward with Iran",
+     "summary": "President Trump took questions at the G20 summit in Florida as world leaders' conversations focus on conflicts abroad. CBS News' Ed O'Keefe reports.",
+     "link": "https://www.cbsnews.com/video/trump-on-russia-ukraine-war-good-relationship-with-chinas-xi-path-forward-with-iran/",
+     "published": "2026-12-15T16:42:22+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "Measles cases in Kosovo hit record high as officials blame misinformation for vaccine hesitancy",
-     "summary": "Measles cases in Kosovo surpassed 500 on Monday, a record high as health officials blame misinformation and low vaccination rates for an epidemic in the small Balkan nation.",
-     "link": "https://www.pbs.org/newshour/world/measles-cases-in-kosovo-hit-record-high-as-officials-blame-misinformation-for-vaccine-hesitancy",
-     "published": "2026-12-14T22:54:29+00:00"
+     "title": "WATCH: 'Welcome back.' Ohio's Sherrod Brown sworn in as senator after winning back a seat",
+     "summary": "Brown's swearing-in Tuesday cuts into Republicans' already narrow majority as they labor to pass key legislation in their final weeks in control of the chamber.",
+     "link": "https://www.pbs.org/newshour/politics/watch-welcome-back-ohios-sherrod-brown-sworn-in-as-senator-after-winning-back-a-seat",
+     "published": "2026-12-15T16:01:27+00:00"
     },
     {
      "source": "NPR",
-     "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
-     "summary": "Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy.",
-     "link": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
-     "published": "2026-12-14T19:04:49+00:00"
+     "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+     "summary": "Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang Jiecai.",
+     "link": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
+     "published": "2026-12-15T12:31:01+00:00"
     },
     {
      "source": "CBS News",
-     "title": "The NYC Subway Is Getting More Dangerous. Why?",
-     "summary": "Jie Cai \"Jacky\" Liang, a 42-year-old chef and Chinese immigrant, was riding the subway home in Brooklyn when he was punched, kicked and stomped to death on the platform. Three teenagers, now ages 13, 15 and 17, have…",
-     "link": "https://www.cbsnews.com/video/nyc-subway-getting-more-dangerous-why/",
-     "published": "2026-12-14T22:52:00+00:00"
+     "title": "What to expect from Howard Lutnick's testimony on Nvidia chip smuggling to China",
+     "summary": "Lawmakers plan to question Commerce Secretary Howard Lutnick about Nvidia chip smuggling to China. CBS News' Caitlin Huey-Burns has more on this.",
+     "link": "https://www.cbsnews.com/video/what-to-expect-from-lutnicks-testimony-on-nvidia-chip-smuggling-to-china/",
+     "published": "2026-12-15T16:41:53+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "Candy canes and eggnog get kosher certified as consumers put faith in Jewish dietary rules",
-     "summary": "Traditional Christmas treats like cookies, candy canes and eggnog are getting a surprising label: kosher certified. It is a measure of how mainstream the ancient Jewish dietary laws have become on U.S. store shelves.",
-     "link": "https://www.pbs.org/newshour/health/candy-canes-and-eggnog-get-kosher-certified-as-consumers-put-faith-in-jewish-dietary-rules",
-     "published": "2026-12-14T22:30:28+00:00"
+     "title": "WATCH LIVE: Trump expected to push world leaders for more energy production, AI advancement at G20",
+     "summary": "The agenda is aimed at promoting collaboration and unity on those issues after an opening day that revealed divisions and competing priorities.",
+     "link": "https://www.pbs.org/newshour/world/watch-live-trump-expected-to-push-world-leaders-for-more-energy-production-ai-advancement-at-g20",
+     "published": "2026-12-15T15:21:31+00:00"
     },
     {
      "source": "NPR",
-     "title": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans",
-     "summary": "This emerging technology can measure soil moisture — a tremendous benefit when it comes to recovery from wildfires and raising crops in a drought.",
-     "link": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors",
-     "published": "2026-12-14T14:33:06+00:00"
+     "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+     "summary": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.",
+     "link": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+     "published": "2026-12-15T11:11:00+00:00"
     },
     {
      "source": "CBS News",
-     "title": "New bill from Sen. Hawley would bar AI exports to China",
-     "summary": "A new bill from Missouri Republican Sen. Josh Hawley aims to bar China from importing advanced American AI chips. Hawley says this is the strongest chip ban proposed yet. CBS News' Taurean Small has more.",
-     "link": "https://www.cbsnews.com/video/new-bill-from-sen-hawley-would-bar-ai-exports-to-china/",
-     "published": "2026-12-14T22:50:53+00:00"
+     "title": "Putin's G20 comments show \"no indication\" he'll compromise on Ukraine, former ambassador says",
+     "summary": "Russian President Vladimir Putin denied invading Ukraine during a virtual appearance at the G20 summit. William Taylor, the former U.S. ambassador to Ukraine, reacts.",
+     "link": "https://www.cbsnews.com/video/putins-g20-comments-show-no-indication-hell-compromise-on-ukraine/",
+     "published": "2026-12-15T16:41:00+00:00"
     }
    ]
   }
