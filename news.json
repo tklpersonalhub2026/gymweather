@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:42:50.799767+00:00",
+ "updated": "2026-12-17T22:34:00.657120+00:00",
  "sections": [
   {
    "key": "local",
@@ -7,11 +7,60 @@
    "scope": "Park City · Summit · Wasatch",
    "items": [
     {
+     "source": "Park Record",
+     "title": "A story time for the books: Santa and Mrs. Claus visit the Wasatch County Library",
+     "summary": "Bells jingled all around the room at the Wasatch County Library as an anxious buzz filled the air. Dozens of children sat criss-cross applesauce waiting for the appearance of a certain Christmas icon dressed in red. The…",
+     "link": "https://www.parkrecord.com/2026/12/17/a-story-time-for-the-books-santa-and-mrs-claus-visit-the-wasatch-county-library/",
+     "published": "2026-12-17T22:00:00+00:00"
+    },
+    {
      "source": "TownLift",
-     "title": "UDOT seeks public input on future Cottonwood Canyons bus service",
-     "summary": "SALT LAKE CITY — The Utah Department of Transportation is asking canyon users to share their thoughts on bus service for Big and Little Cottonwood canyons as the agency moves",
-     "link": "https://townlift.com/2026/12/udot-seeks-public-input-on-future-cottonwood-canyons-bus-service/",
-     "published": "2026-12-17T18:02:10+00:00"
+     "title": "How hotels, townhomes, ski lifts and snowmaking became public infrastructure under MIDA",
+     "summary": "MIDA owes $1.1 billion that will be paid back with tax money. Much of it went to resort projects. In 2021, state lawmakers changed the rules so that money could pay for buildings owned by private companies. The senator…",
+     "link": "https://townlift.com/2026/12/how-hotels-townhomes-ski-lifts-and-snowmaking-became-public-infrastructure-under-mida/",
+     "published": "2026-12-17T21:57:21+00:00"
+    },
+    {
+     "source": "KPCW",
+     "title": "20-year-old predictions about Park City’s receding snow line are coming true",
+     "summary": "KPCW is revisiting the results of a study it commissioned with Park City Mountain Resort.",
+     "link": "https://www.kpcw.org/ski-resorts/2026-12-17/20-year-old-predictions-about-park-citys-receding-snow-line-are-coming-true",
+     "published": "2026-12-17T21:39:31+00:00"
+    },
+    {
+     "source": "KPCW",
+     "title": "Vail won't contest Chapek after uncertain board election",
+     "summary": "The board of Park City Mountain's owner criticized Disney's former chief executive during this year's proxy fight.",
+     "link": "https://www.kpcw.org/ski-resorts/2026-12-17/vail-board-reverses-course-backs-chapek-after-uncertain-election",
+     "published": "2026-12-17T21:27:52+00:00"
+    },
+    {
+     "source": "TownLift",
+     "title": "Summit County honors Leslie Thatcher as she signs off after 36 years at KPCW",
+     "summary": "County leaders reflect on the longtime radio journalist's commitment to public accountability, community storytelling and local news.",
+     "link": "https://townlift.com/2026/12/summit-county-honors-leslie-thatcher-as-she-signs-off-after-36-years-at-kpcw/",
+     "published": "2026-12-17T21:14:21+00:00"
+    },
+    {
+     "source": "Park Record",
+     "title": "This Mine gathers community in new center at City Park",
+     "summary": "It’s Park City, so first things first. The Mine, the spacious community center that opened Wednesday toward evening — blue ribbon cut, speeches made, applause muffled by gloves in the welcome cold — was scheduled…",
+     "link": "https://www.parkrecord.com/2026/12/17/this-mine-gathers-community-in-new-center-at-city-park/",
+     "published": "2026-12-17T19:25:50+00:00"
+    },
+    {
+     "source": "KPCW",
+     "title": "New warming yurt opens this weekend at Bonanza Flat",
+     "summary": "A new warming and gear storage hut will open this weekend at the top of Empire Pass, just as the winter shuttle service gets underway.",
+     "link": "https://www.kpcw.org/summit-county/2026-12-17/new-warming-yurt-opens-this-weekend-at-bonanza-flat",
+     "published": "2026-12-17T20:34:23+00:00"
+    },
+    {
+     "source": "TownLift",
+     "title": "Night skiing returns to Park City as Woodward opens Hot Laps lift",
+     "summary": "Woodward Park City opens its Hot Laps lift, offering a full day of skiing and snowboarding, from 9 a.m. to 7 p.m.",
+     "link": "https://townlift.com/2026/12/night-skiing-returns-to-park-city-as-woodward-opens-hot-laps-lift/",
+     "published": "2026-12-17T19:32:56+00:00"
     },
     {
      "source": "Park Record",
@@ -22,59 +71,10 @@
     },
     {
      "source": "KPCW",
-     "title": "Woodward Park City opens Hot Laps lift Friday",
-     "summary": "Woodward Park City will open its Hot Laps chairlift for the winter season Dec. 18.",
-     "link": "https://www.kpcw.org/park-city/2026-12-16/woodward-park-city-opens-hot-laps-lift-friday",
-     "published": "2026-12-17T00:46:39+00:00"
-    },
-    {
-     "source": "Park Record",
-     "title": "Wasatch County resident sues MIDA, county councilor, over $450 million bond funding",
-     "summary": "Wasatch County resident and former Heber City Planning Commission alternate Jami Hewlett has filed a lawsuit in protest of a $450 million bond the Military Installation Development Authority planned to use to finish…",
-     "link": "https://www.parkrecord.com/2026/12/17/wasatch-county-resident-sues-mida-county-councilor-over-450-million-bond-funding/",
-     "published": "2026-12-17T17:33:35+00:00"
-    },
-    {
-     "source": "TownLift",
-     "title": "2027 Sundance Film Festival starts opening day with a Utah-based story",
-     "summary": "PARK CITY, Utah — The 2027 Sundance Film Festival will take place Jan. 21-31 in Boulder, Colorado, marking its first edition outside Utah. While the festival has a new home,",
-     "link": "https://townlift.com/2026/12/2027-sundance-film-festival-starts-opening-day-with-a-utah-based-story/",
-     "published": "2026-12-17T17:10:10+00:00"
-    },
-    {
-     "source": "KPCW",
-     "title": "COVID levels rise in Wasatch Back wastewater",
-     "summary": "Elevated readings at wastewater treatment facilities in the Park City area and Heber Valley follow a statewide trend. Recent local testing has not detected measles.",
-     "link": "https://www.kpcw.org/local-news/2026-12-16/covid-levels-rise-in-wasatch-back-wastewater",
-     "published": "2026-12-17T00:43:31+00:00"
-    },
-    {
-     "source": "TownLift",
-     "title": "Utah national park visitor centers now allow legally carried firearms",
-     "summary": "UTAH — Visitors to Utah’s national parks can now legally carry firearms in public areas of visitor centers and other park facilities under a National Park Service policy change that",
-     "link": "https://townlift.com/2026/12/utah-national-park-visitor-centers-now-allow-legally-carried-firearms/",
-     "published": "2026-12-17T16:09:16+00:00"
-    },
-    {
-     "source": "KPCW",
-     "title": "Brighton raises parking fines to $500 in Big Cottonwood Canyon",
-     "summary": "Town oversees parking alongside State Route 190 from Solitude to the top of Big Cottonwood Canyon.",
-     "link": "https://www.kpcw.org/state-regional/2026-12-16/brighton-raises-parking-fines-to-500-in-big-cottonwood-canyon",
-     "published": "2026-12-17T00:39:52+00:00"
-    },
-    {
-     "source": "Park Record",
-     "title": "Seismic study recommends $6.7 million in upgrades to protect North Summit High School",
-     "summary": "An engineering firm’s analysis of North Summit High School recommended $6.7 million in infrastructure upgrades to harden the campus against earthquakes — about $118 million less than the school board’s most recent bond…",
-     "link": "https://www.parkrecord.com/2026/12/16/seismic-study-recommends-6-7-million-in-upgrades-to-protect-north-summit-high-school/",
-     "published": "2026-12-16T21:48:00+00:00"
-    },
-    {
-     "source": "KPCW",
-     "title": "Heber City resident sues to block up to $450 million in Deer Valley East Village bonds",
-     "summary": "Future property and sales tax revenue from Deer Valley East Village would help repay the proposed bonds. A required public hearing has yet to be rescheduled.",
-     "link": "https://www.kpcw.org/local-news/2026-12-16/heber-city-resident-sues-to-block-up-to-450-million-in-deer-valley-east-village-bonds",
-     "published": "2026-12-17T00:20:26+00:00"
+     "title": "Arts Council offers free workshop, helps artists land festival spots",
+     "summary": "The Park City Summit County Arts Council is offering a free virtual workshop Jan. 15 on how to put together a strong application.",
+     "link": "https://www.kpcw.org/summit-county/2026-12-17/arts-council-offers-free-workshop-helps-artists-land-festival-spots",
+     "published": "2026-12-17T20:30:23+00:00"
     }
    ]
   },
@@ -85,10 +85,31 @@
    "items": [
     {
      "source": "Deseret News",
-     "title": "Naming of the shrew: Meet the nation’s newest mammal",
+     "title": "A new telling of the Savior’s birth and other Christmas resources for families",
      "summary": "",
-     "link": "https://www.deseret.com/lifestyle/2026/12/17/scientists-discover-new-species-of-shrew-in-colorado/",
-     "published": "2026-12-17T18:24:32+00:00"
+     "link": "https://www.deseret.com/faith/2026/12/17/new-telling-christmas-story-resources-for-families-gospel-library/",
+     "published": "2026-12-17T21:20:32+00:00"
+    },
+    {
+     "source": "Salt Lake Tribune",
+     "title": "Bagley Cartoon: New World Order",
+     "summary": "Check out Pat Bagley's latest cartoon: New World Order",
+     "link": "https://www.sltrib.com/opinion/bagley/2026/12/17/bagley-cartoon-new-world-order/",
+     "published": "2026-12-17T19:39:03+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Family of 13-year-old boy killed in Saratoga Springs collision asks for mercy at driver's sentencing",
+     "summary": "The driver of a semitruck that caused a collision that killed a 13-year-old boy and injured his mother was sentenced to 90 days in jail on Tuesday. The victim's family members thanked him for his kindness afterwards and…",
+     "link": "https://www.ksl.com/article/51652533/family-of-13-year-old-boy-killed-in-saratoga-springs-collision-asks-for-mercy-at-drivers-sentencing",
+     "published": "2026-12-17T15:09:00+00:00"
+    },
+    {
+     "source": "Deseret News",
+     "title": "Opinion: The politics of Utah’s budget",
+     "summary": "",
+     "link": "https://www.deseret.com/opinion/2026/12/17/the-politics-of-utahs-budget/",
+     "published": "2026-12-17T21:19:34+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -99,59 +120,38 @@
     },
     {
      "source": "KSL",
-     "title": "Alpine School District superintendent resigns as district prepares to divide",
-     "summary": "The Alpine School District announced the resignation of Superintendent Rob Smith, effective Jan. 1, as the district prepares to divide into three. Craig Carter was announced as interim superintendent.",
-     "link": "https://www.ksl.com/article/51652786/alpine-school-district-superintendent-resigns-as-district-prepares-to-divide",
-     "published": "2026-12-17T11:31:00+00:00"
+     "title": "Christmas fundraiser aims to restore forest devastated by Cottonwood Fire",
+     "summary": "After the Cottonwood Fire burned nearly 100,000 acres, a Utah fundraiser is asking for $5 donations to help replant trees in the Tushar Mountains.",
+     "link": "https://www.ksl.com/article/51652643/christmas-fundraiser-aims-to-restore-forest-devastated-by-cottonwood-fire",
+     "published": "2026-12-17T14:45:00+00:00"
     },
     {
      "source": "Deseret News",
-     "title": "Opinion: Students are ready for hard conversations. Are their colleges?",
-     "summary": "",
-     "link": "https://www.deseret.com/opinion/2026/12/17/students-are-hungry-for-dialogue/",
-     "published": "2026-12-17T17:59:14+00:00"
+     "title": "Utah white supremacist leaders charged in connection with violent assaults",
+     "summary": "Three men arrested following a months-long investigation now face multiple felony charges for their alleged ties to two violent attacks.",
+     "link": "https://www.deseret.com/utah/2026/12/17/utah-white-supremacist-leaders-charged-in-connection-with-violent-assaults/",
+     "published": "2026-12-17T20:59:09+00:00"
     },
     {
      "source": "Salt Lake Tribune",
-     "title": "Utah’s Republican House members buck Trump, vote to override his veto of Epstein files release",
-     "summary": "Utah’s four Republican House members joined in a resounding override of President Donald Trump’s veto of the second Epstein Files disclosure bill. The Senate is expected to hold a similar vote soon.",
+     "title": "Utah’s Republicans — including Mike Lee — buck Trump, vote to override his veto of Epstein files release",
+     "summary": "Utah’s four Republican House members and two senators joined in a resounding override of President Donald Trump’s veto of the second Epstein files disclosure bill.",
      "link": "https://www.sltrib.com/news/politics/2026/12/17/trumps-veto-epstein-files-release/",
      "published": "2026-12-17T17:58:11+00:00"
     },
     {
      "source": "KSL",
-     "title": "Company behind Eagle Mountain data center purchases nearly 300 acres of surrounding land",
-     "summary": "Stadion, the company behind Meta's data center in Eagle Mountain, is gaining nearly 300 more acres of land after the city approved the sale during its latest city council meeting.",
-     "link": "https://www.ksl.com/article/51652645/company-behind-eagle-mountain-data-center-purchases-nearly-300-acres-of-surrounding-land",
-     "published": "2026-12-17T11:22:00+00:00"
+     "title": "Tyler Robinson questions whether FBI tests would be subjective",
+     "summary": "Defense attorneys in the Tyler Robinson capital murder case want to prevent prosecutors from conducting advanced ballistics testing on evidence.",
+     "link": "https://www.ksl.com/article/51652804/tyler-robinson-questions-whether-fbi-tests-would-be-subjective",
+     "published": "2026-12-17T14:23:00+00:00"
     },
     {
      "source": "Deseret News",
-     "title": "Marvel, you’ve lost me",
+     "title": "Lutnick defends record before Banking Committee following Nvidia scandal",
      "summary": "",
-     "link": "https://www.deseret.com/entertainment/2026/12/17/marvel-avengers-doomsday-review-preview/",
-     "published": "2026-12-17T17:28:42+00:00"
-    },
-    {
-     "source": "Salt Lake Tribune",
-     "title": "Voices: Utah still bears the scars of nuclear testing. We shouldn’t take on the nation’s waste.",
-     "summary": "“Utahns have simply paid too heavy a price for the nation’s nuclear ambitions,” Michelle Gottlieb writes in an op-ed, “and we must not create a new generation of Downwinders.”",
-     "link": "https://www.sltrib.com/opinion/commentary/2026/12/17/voices-utah-shouldnt-be-nations/",
-     "published": "2026-12-17T13:05:00+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "Ex-Venezuelan President Nicolás Maduro returns to court to press sovereign immunity claims",
-     "summary": "Former Venezuelan President Nicolás Maduro and his wife, Cilia Flores, have returned to Manhattan federal court to press claims that sovereign immunity protects them from charges.",
-     "link": "https://www.ksl.com/article/51652655/ex-venezuelan-president-nicols-maduro-returns-to-court-to-press-sovereign-immunity-claims",
-     "published": "2026-12-17T11:04:00+00:00"
-    },
-    {
-     "source": "Deseret News",
-     "title": "Deseret News archives: Japanese relocation orders officially come to an end in 1944",
-     "summary": "",
-     "link": "https://www.deseret.com/utah/2024/12/17/deseret-news-archives-japanese-relocation-orders-officially-come-to-an-end-in-1944/",
-     "published": "2026-12-17T16:45:46+00:00"
+     "link": "https://www.deseret.com/politics/2026/12/17/commerce-secretary-howard-lutnick-testifies-before-senate-banking-committee-amid-nvidia-fallout-scandal/",
+     "published": "2026-12-17T20:56:30+00:00"
     }
    ]
   },
@@ -162,10 +162,59 @@
    "items": [
     {
      "source": "CBS News",
-     "title": "Blanche says DOJ will challenge new Epstein files bill in court",
-     "summary": "The Justice Department plans to mount legal challenges against legislation that would force the release of more Epstein files, Attorney General Todd Blanche said.",
-     "link": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/",
-     "published": "2026-12-17T18:35:14+00:00"
+     "title": "Heiress tied to pardon controversy appeared at Trump's G20 dinner",
+     "summary": "Isabela Herrera, who donated millions to a pro-Trump super PAC before her father was pardoned, dined at Mar-a-Lago on Monday.",
+     "link": "https://www.cbsnews.com/news/billionaire-heiress-trump-pardon-controversy-g20-dinner/",
+     "published": "2026-12-17T22:29:34+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+     "summary": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
+     "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+     "published": "2026-12-17T22:09:22+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "4 key takeaways from Howard Lutnick's testimony about Nvidia, AI and China",
+     "summary": "Secretary of Commerce Howard Lutnick faced intense bipartisan criticism from Senate lawmakers on Thursday about his failure to take responsibility to protect U.S. interests in the artificial intelligence race.",
+     "link": "https://www.pbs.org/newshour/politics/4-key-takeaways-from-howard-lutnicks-testimony-about-nvidia-ai-and-china",
+     "published": "2026-12-17T22:07:50+00:00"
+    },
+    {
+     "source": "CBS News",
+     "title": "15-year-old charged in Jacky Liang's killing to be released from custody",
+     "summary": "A New York judge ruled that the 15-year-old charged in connection with the killing of Jacky Liang will be released from custody.",
+     "link": "https://www.cbsnews.com/news/jacky-liang-murder-parole-court-hearing-teen-charged/",
+     "published": "2026-12-17T22:12:34+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "What to expect from the 120th Congress starting in January, led by Democrats",
+     "summary": "On Jan. 3, the 120th Congress is poised to begin its work, which runs through the 2028 presidential election. Here's what to expect on Capitol Hill.",
+     "link": "https://www.pbs.org/newshour/politics/what-to-expect-from-the-120th-congress-starting-in-january-led-by-democrats",
+     "published": "2026-12-17T21:11:17+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+     "summary": "After the president's late night veto on Wednesday, lawmakers vowed to override his decision. They easily reached a two-thirds majority in both chambers.",
+     "link": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
+     "published": "2026-12-17T19:04:18+00:00"
+    },
+    {
+     "source": "CBS News",
+     "title": "After 17 years at $7.25, the federal minimum wage faces a $25 push",
+     "summary": "Democratic lawmakers argue that a higher minimum wage is necessary to keep up with the rising cost of living across the U.S.",
+     "link": "https://www.cbsnews.com/news/federal-minimum-wage-25-dollars-democrats-7-25/",
+     "published": "2026-12-17T22:11:39+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "AI doomsday fears have existed for years. In 2026, they went mainstream",
+     "summary": "The corporate race toward powerful artificial intelligence has never been about the mundane. Increasing productivity and creating glorified search engines were, for many tech leaders, mere pit stops along the road to…",
+     "link": "https://www.pbs.org/newshour/world/ai-doomsday-fears-have-existed-for-years-in-2026-they-went-mainstream",
+     "published": "2026-12-17T20:46:55+00:00"
     },
     {
      "source": "NPR",
@@ -175,60 +224,11 @@
      "published": "2026-12-17T18:25:13+00:00"
     },
     {
-     "source": "PBS NewsHour",
-     "title": "Trump administration is ending Temporary Protected Status for Sudanese nationals",
-     "summary": "President Donald Trump's administration said Wednesday it was ending a temporary status that had protected nearly 1,800 nationals of Sudan from deportation and allowed them to work legally in the United States for…",
-     "link": "https://www.pbs.org/newshour/politics/trump-administration-is-ending-temporary-protected-status-for-sudanese-nationals",
-     "published": "2026-12-17T18:17:44+00:00"
-    },
-    {
      "source": "CBS News",
-     "title": "Lutnick deflects blame for Nvidia chip scandal at Senate hearing",
-     "summary": "Commerce Secretary Howard Lutnick mounted a spirited defense of his handling of chip exports under questioning from senators.",
-     "link": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
-     "published": "2026-12-17T18:30:09+00:00"
-    },
-    {
-     "source": "PBS NewsHour",
-     "title": "EU fines TikTok $2 billion as regulators target features that keep users scrolling",
-     "summary": "The EU's executive arm said its investigation found that TikTok neglected to assess the \"serious risks\" that the video-sharing platform's design posed to its 189 million users in the 27-nation bloc, especially teens and…",
-     "link": "https://www.pbs.org/newshour/world/eu-fines-tiktok-2-billion-as-regulators-target-features-that-keep-users-scrolling",
-     "published": "2026-12-17T17:39:38+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
-     "summary": "A new Census report found the U.S. population grew slightly through the middle of 2026, but the nation also saw the largest number of states losing ground in a single year since World War II.",
-     "link": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
-     "published": "2026-12-17T16:34:58+00:00"
-    },
-    {
-     "source": "CBS News",
-     "title": "Blanche says he didn't authorize Lutnick to say an Alice Huang indictment was coming",
-     "summary": "Commerce Secretary Howard Lutnick said Thursday during Congressional testimony he expected Alice Huang, the alleged Chinese spy at the center of the Nvidia scandal, to be indicted \"very soon.\" But when Attorney General…",
-     "link": "https://www.cbsnews.com/video/blanche-says-he-didnt-authorize-lutnick-to-say-an-alice-huang-indictment-was-coming/",
-     "published": "2026-12-17T18:29:40+00:00"
-    },
-    {
-     "source": "PBS NewsHour",
-     "title": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
-     "summary": "The verdict dealt a crushing blow to Duterte's presidential ambitions. She has been regarded as a front-runner to replace President Ferdinand Marcos Jr., her running mate in the 2022 election before their alliance fell…",
-     "link": "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth",
-     "published": "2026-12-17T17:32:13+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "After taking abortion pills, most who go to the doctor want to know the drugs worked",
-     "summary": "A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access.",
-     "link": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
-     "published": "2026-12-17T16:00:00+00:00"
-    },
-    {
-     "source": "CBS News",
-     "title": "Iran in focus ahead of Trump's meeting with Israel's Eisenkot",
-     "summary": "New Israeli Prime Minister Gadi Eisenkot is slated to meet with President Trump in Florida. CBS News' Ramy Inocencio reports.",
-     "link": "https://www.cbsnews.com/video/iran-in-focus-ahead-of-trumps-meeting-with-israels-eisenkot/",
-     "published": "2026-12-17T18:27:51+00:00"
+     "title": "AI solved an Epstein files mystery, and maybe killed a privacy tool",
+     "summary": "The latest ChatGPT model was able to transform some 109 pages of shredded Epstein files into 182 reconstructed panels.",
+     "link": "https://www.cbsnews.com/news/ai-chatgpt-reconstructs-shredded-epstein-files/",
+     "published": "2026-12-17T22:11:00+00:00"
     }
    ]
   }
