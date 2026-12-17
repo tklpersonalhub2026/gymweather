@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:41:41.453326+00:00",
+ "updated": "2026-12-17T13:50:27.464225+00:00",
  "sections": [
   {
    "key": "local",
@@ -84,11 +84,60 @@
    "scope": "Utah",
    "items": [
     {
+     "source": "Salt Lake Tribune",
+     "title": "Voices: Utah still bears the scars of nuclear testing. We shouldn’t take on the nation’s waste.",
+     "summary": "“Utahns have simply paid too heavy a price for the nation’s nuclear ambitions,” Michelle Gottlieb writes in an op-ed, “and we must not create a new generation of Downwinders.”",
+     "link": "https://www.sltrib.com/opinion/commentary/2026/12/17/voices-utah-shouldnt-be-nations/",
+     "published": "2026-12-17T13:05:00+00:00"
+    },
+    {
      "source": "Deseret News",
-     "title": "Congress at risk of not passing annual defense bill for first time in 65 years",
+     "title": "Trump administration comes to Utah to unveil biggest overhaul of ranching rules in 30 years",
      "summary": "",
-     "link": "https://www.deseret.com/politics/2026/12/16/congress-risk-breaking-ndaa-streak/",
-     "published": "2026-12-17T03:41:25+00:00"
+     "link": "https://www.deseret.com/politics/2026/12/17/trump-administration-makes-it-easier-for-ranchers-to-graze-on-blm-public-land/",
+     "published": "2026-12-17T11:00:01+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Utah strikes first Great Salt Lake mineral-royalty agreement using non-evaporative extraction",
+     "summary": "Utah land managers have struck their first deal to collect royalties from a mineral-extraction company that will use non-evaporative methods to collect lithium from the Great Salt Lake.",
+     "link": "https://www.ksl.com/article/51652461/utah-strikes-first-great-salt-lake-mineral-royalty-agreement-using-non-evaporative-extraction",
+     "published": "2026-12-17T06:34:00+00:00"
+    },
+    {
+     "source": "Salt Lake Tribune",
+     "title": "Letter: Memo to Pete Hegseth: You don’t need testosterone to pull a trigger.",
+     "summary": "",
+     "link": "https://www.sltrib.com/opinion/letters/2026/12/17/letter-memo-pete-hegseth-you-dont/",
+     "published": "2026-12-17T13:01:00+00:00"
+    },
+    {
+     "source": "Deseret News",
+     "title": "Opinion: Prediction markets are knocking on the free-speech door",
+     "summary": "",
+     "link": "https://www.deseret.com/opinion/2026/12/17/attorneys-argue-gambling-is-free-speech/",
+     "published": "2026-12-17T11:00:01+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Trump vetoes Jeffrey Epstein files bill, rejecting bipartisan demands for more transparency",
+     "summary": "President Donald Trump has vetoed a bill that sought to compel his administration to release more Jeffrey Epstein records, refusing to bow again to bipartisan demands for further transparency around the convicted sex…",
+     "link": "https://www.ksl.com/article/51652649/trump-vetoes-jeffrey-epstein-files-bill-rejecting-bipartisan-demands-for-more-transparency",
+     "published": "2026-12-17T06:15:20+00:00"
+    },
+    {
+     "source": "Salt Lake Tribune",
+     "title": "Opinion: Mitch McConnell ruined the Senate he adored",
+     "summary": "",
+     "link": "https://www.sltrib.com/opinion/commentary/2026/12/17/opinion-mitch-mcconnell-ruined/",
+     "published": "2026-12-17T13:01:00+00:00"
+    },
+    {
+     "source": "Deseret News",
+     "title": "Holiday spending is headed for a record. Utahns taking a more cautious approach",
+     "summary": "",
+     "link": "https://www.deseret.com/business/2026/12/17/holiday-spending-christmas-gift-buying-budgets-inflation-affordability-crisis-family-budgets-fiscal-conservative/",
+     "published": "2026-12-17T11:00:01+00:00"
     },
     {
      "source": "KSL",
@@ -99,59 +148,10 @@
     },
     {
      "source": "Salt Lake Tribune",
-     "title": "Box Elder County sheriff appears in court on automobile homicide charge; judge delays bail decision",
-     "summary": "Box Elder County Sheriff Kevin Potter appeared before a judge following his arrest on an automobile homicide charge stemming from a deadly crash in October.",
-     "link": "https://www.sltrib.com/news/2026/12/16/judge-delays-bail-decision-box/",
-     "published": "2026-12-16T16:05:26+00:00"
-    },
-    {
-     "source": "Deseret News",
-     "title": "Here’s what Utah’s newest member of Congress says will guide his efforts to make housing more affordable",
-     "summary": "",
-     "link": "https://www.deseret.com/utah/2026/12/16/utah-congressman-elect-ben-mcadams-says-housing-his-first-priority-announces-new-utah-housing-solutions-compact/",
-     "published": "2026-12-17T03:30:00+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "Idaho man accused of stealing money from vulnerable adults in Utah",
-     "summary": "The owner of an Orem-based residential care business is accused of illegally cashing clients' Social Security checks and making unlawful ATM withdrawals.",
-     "link": "https://www.ksl.com/article/51652544/idaho-man-accused-of-stealing-money-from-vulnerable-adults-in-utah",
-     "published": "2026-12-16T21:40:00+00:00"
-    },
-    {
-     "source": "Salt Lake Tribune",
-     "title": "Opinion: Why are Republicans standing by this wildly unpopular school policy?",
-     "summary": "",
-     "link": "https://www.sltrib.com/opinion/commentary/2026/12/16/opinion-why-are-republicans/",
-     "published": "2026-12-16T13:01:00+00:00"
-    },
-    {
-     "source": "Deseret News",
-     "title": "A wrestler asked for warning before facing transgender opponents. The Supreme Court said no, for now",
-     "summary": "",
-     "link": "https://www.deseret.com/politics/2026/12/16/wrestler-ask-warning-supreme-court/",
-     "published": "2026-12-17T01:36:35+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "Copper Hills students give blood in honor of classmate with leukemia",
-     "summary": "Copper Hills High School junior Ben Brough received a bone marrow transplant from his sister Tuesday. On Wednesday, his classmates held a blood drive in his honor.",
-     "link": "https://www.ksl.com/article/51652615/copper-hills-students-give-blood-in-honor-of-classmate-with-leukemia",
-     "published": "2026-12-16T21:24:00+00:00"
-    },
-    {
-     "source": "Salt Lake Tribune",
-     "title": "Speaking off the cuff, LDS apostle calls Book of Mormon detractors ‘nutjobs,’ stirs online uproar",
-     "summary": "A Latter-day Saint apostle quipped that nonbelievers in the Book of Mormon are “nutjobs.” Some defended the remarks. Others were appalled. And a number of observers are asking if such comments fall in line with the…",
-     "link": "https://www.sltrib.com/religion/2026/12/16/lds-apostle-david-bednar-calls/",
-     "published": "2026-12-16T13:00:01+00:00"
-    },
-    {
-     "source": "Deseret News",
-     "title": "Utah’s quality of life is at lowest level since 2011",
-     "summary": "",
-     "link": "https://www.deseret.com/business/2026/12/16/utah-us-housing-affordability-income-inflation-job-opportunities-child-care-economy/",
-     "published": "2026-12-16T23:45:14+00:00"
+     "title": "Tribune editorial: If Utah can pay for downtown fun and games, it can pay for schools and healthcare",
+     "summary": "\"We may be able to have our fun and be responsible as well,\" the editorial board writes. \"If the people and local officials stay alert and involved.\"",
+     "link": "https://www.sltrib.com/opinion/editorial/2026/12/17/tribune-editorial-utah-can-have/",
+     "published": "2026-12-17T13:00:01+00:00"
     }
    ]
   },
@@ -162,17 +162,17 @@
    "items": [
     {
      "source": "CBS News",
-     "title": "Trump vetoes Epstein files bill minutes before midnight deadline",
-     "summary": "Minutes before a midnight deadline, President Trump vetoed legislation that would compel the release of the remaining Justice Department files related to the late sex offender Jeffrey Epstein.",
-     "link": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
-     "published": "2026-12-17T05:52:57+00:00"
+     "title": "Trump expected to meet with new Israeli prime minister, sources say",
+     "summary": "President Trump is expected to meet with Israeli Prime Minister Gadi Eisenkot next week at his Mar-a-Lago resort, multiple sources say.",
+     "link": "https://www.cbsnews.com/news/trump-israeli-prime-minister-gadi-eisenkot-expected-meeting-florida/",
+     "published": "2026-12-17T13:45:39+00:00"
     },
     {
      "source": "NPR",
-     "title": "Trump vetoes second Epstein transparency bill",
-     "summary": "The veto is only the president's third in his second term. It signals his disapproval on a bipartisan issue where his party has once again gone against his wishes.",
-     "link": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
-     "published": "2026-12-17T05:26:09+00:00"
+     "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+     "summary": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
+     "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+     "published": "2026-12-17T12:13:24+00:00"
     },
     {
      "source": "PBS NewsHour",
@@ -183,10 +183,17 @@
     },
     {
      "source": "CBS News",
-     "title": "House passes aviation safety bill nearly 2 years after midair crash",
-     "summary": "The ROTOR Act aims to address systemic aviation safety issues that were spotlighted as a result of the 2025 midair collision between an Army helicopter and American Airlines jet.",
-     "link": "https://www.cbsnews.com/news/house-aviation-safety-bill-rotor-act-dca-crash/",
-     "published": "2026-12-17T03:47:00+00:00"
+     "title": "Lutnick testifying today at Senate hearing on Nvidia chip scandal",
+     "summary": "As lawmakers probe Nvidia, both Democrats and Republicans on the Senate Banking Committee are expected to grill Commerce Secretary Howard Lutnick.",
+     "link": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+     "published": "2026-12-17T13:37:02+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "How to stop trying to fix yourself and unlock contentment",
+     "summary": "This New Year's instead of trying to optimize your life, learn what it means to \"rest in what you already have.\" Here's advice for shifting your mindset from a psychiatrist and Zen priest.",
+     "link": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
+     "published": "2026-12-17T12:00:00+00:00"
     },
     {
      "source": "PBS NewsHour",
@@ -196,18 +203,18 @@
      "published": "2026-12-16T23:50:12+00:00"
     },
     {
-     "source": "NPR",
-     "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
-     "summary": "Civil rights groups argue Trump officials discriminated against naturalized U.S. citizens by removing links to translations of federal voter registration forms and other resources in 20 languages.",
-     "link": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
-     "published": "2026-12-16T22:57:06+00:00"
+     "source": "CBS News",
+     "title": "Trump vetoes Epstein files bill minutes before midnight deadline",
+     "summary": "Minutes before a midnight deadline, President Trump vetoed legislation that would compel the release of the remaining Justice Department files related to the late sex offender Jeffrey Epstein.",
+     "link": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
+     "published": "2026-12-17T13:35:41+00:00"
     },
     {
-     "source": "CBS News",
-     "title": "House renews controversial spy authority for 6 months",
-     "summary": "The authority, known as FISA Section 702, lapsed this summer. National security officials are urging its immediate renewal to allow time for a judicial review before a March deadline.",
-     "link": "https://www.cbsnews.com/news/house-fisa-section-702-reauthorization-vote-surveillance-warrant-senate/",
-     "published": "2026-12-17T03:38:54+00:00"
+     "source": "NPR",
+     "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+     "summary": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public…",
+     "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+     "published": "2026-12-17T10:22:33+00:00"
     },
     {
      "source": "PBS NewsHour",
@@ -217,18 +224,11 @@
      "published": "2026-12-16T23:45:00+00:00"
     },
     {
-     "source": "NPR",
-     "title": "Rep. Henry Cuellar, who Trump pardoned, may now be facing a censure in the House",
-     "summary": "The House ethics committee has recommended the Texas Democrat face a censure vote after concluding he took hundreds of thousands of dollars in \"impermissible payments\" from foreign entities.",
-     "link": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee",
-     "published": "2026-12-16T22:52:15+00:00"
-    },
-    {
      "source": "CBS News",
-     "title": "Pilot of missing NH plane believed to have left country",
-     "summary": "Andrew Mahn, the pilot of the plane that went missing in New Hampshire, is no longer believed to be in the country.",
-     "link": "https://www.cbsnews.com/news/missing-plane-new-hampshire-pilot-andrew-mahn/",
-     "published": "2026-12-17T02:31:19+00:00"
+     "title": "Eye Opener: Epstein bill vetoed",
+     "summary": "President Trump vetoes a bipartisan bill to force more transparency in the Jeffrey Epstein case. All that and all that matters in today's Eye Opener.",
+     "link": "https://www.cbsnews.com/video/eye-opener-epstein-bill-vetoed/",
+     "published": "2026-12-17T13:32:55+00:00"
     }
    ]
   }
