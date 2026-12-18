@@ -1,11 +1,18 @@
 {
- "updated": "2026-12-18T14:04:22.282905+00:00",
+ "updated": "2026-12-18T18:47:41.208094+00:00",
  "sections": [
   {
    "key": "local",
    "title": "LOCAL",
    "scope": "Park City · Summit · Wasatch",
    "items": [
+    {
+     "source": "TownLift",
+     "title": "Park City schools to begin installing new emergency alert system over winter break",
+     "summary": "The district is expanding its school safety measures through wearable panic buttons, additional emergency response training and coordination with local first responders.",
+     "link": "https://townlift.com/2026/12/park-city-schools-to-begin-installing-new-emergency-alert-system-over-winter-break/",
+     "published": "2026-12-18T18:11:33+00:00"
+    },
     {
      "source": "Park Record",
      "title": "Vail Resorts concedes activist investor nominee earned enough votes to join board",
@@ -22,10 +29,10 @@
     },
     {
      "source": "TownLift",
-     "title": "Vail backs counting disputed votes that would put Disney’s former CEO on its board",
-     "summary": "PARK CITY, Utah — Vail Resorts said Thursday that the disputed votes from its Dec. 14 shareholder election should be counted, a result the company says would put former Walt",
-     "link": "https://townlift.com/2026/12/vail-backs-counting-disputed-votes-that-would-put-disneys-former-ceo-on-its-board/",
-     "published": "2026-12-17T22:53:32+00:00"
+     "title": "Moab, Arches National Park review fall shuttle pilot ahead of spring service",
+     "summary": "MOAB, Utah — Grand County and the National Park Service are reviewing ridership data and visitor feedback after completing a two-month, fare-free shuttle pilot program between Moab and Arches National",
+     "link": "https://townlift.com/2026/12/moab-arches-national-park-review-fall-shuttle-pilot-ahead-of-spring-service/",
+     "published": "2026-12-18T17:35:17+00:00"
     },
     {
      "source": "KPCW",
@@ -43,10 +50,10 @@
     },
     {
      "source": "TownLift",
-     "title": "How hotels, townhomes, ski lifts and snowmaking became public infrastructure under MIDA",
-     "summary": "MIDA owes $1.1 billion that will be paid back with tax money. Much of it went to resort projects. In 2021, state lawmakers changed the rules so that money could pay for buildings owned by private companies. The senator…",
-     "link": "https://townlift.com/2026/12/how-hotels-townhomes-ski-lifts-and-snowmaking-became-public-infrastructure-under-mida/",
-     "published": "2026-12-17T21:57:21+00:00"
+     "title": "Beyond the slopes: Creative ways to après in Park City",
+     "summary": "From slopeside saloons and fireside s'mores to Champagne sabering and DJ parties, Park City's après scene has something for every mountain-goer, lift ticket or not",
+     "link": "https://townlift.com/2026/12/beyond-the-slopes-creative-ways-to-apres-in-park-city/",
+     "published": "2026-12-18T17:08:42+00:00"
     },
     {
      "source": "KPCW",
@@ -64,17 +71,10 @@
     },
     {
      "source": "TownLift",
-     "title": "Summit County honors Leslie Thatcher as she signs off after 36 years at KPCW",
-     "summary": "County leaders reflect on the longtime radio journalist's commitment to public accountability, community storytelling and local news.",
-     "link": "https://townlift.com/2026/12/summit-county-honors-leslie-thatcher-as-she-signs-off-after-36-years-at-kpcw/",
-     "published": "2026-12-17T21:14:21+00:00"
-    },
-    {
-     "source": "KPCW",
-     "title": "Park City Ride On program rewards users for taking public transit",
-     "summary": "Park City’s Ride On winter rewards program returned for the season Tuesday.",
-     "link": "https://www.kpcw.org/park-city/2026-12-17/park-city-ride-on-program-rewards-users-for-taking-public-transit",
-     "published": "2026-12-18T00:03:26+00:00"
+     "title": "Cox calls for MIDA reform",
+     "summary": "MIDA bonds have backed hotels since 2021 and listed ski lifts and snowmaking since 2024. Lawmakers and Cox approved the 2021 law that let the agency finance privately owned buildings.",
+     "link": "https://townlift.com/2026/12/cox-says-mida-has-gone-beyond-what-it-was-meant-to-do/",
+     "published": "2026-12-18T15:56:14+00:00"
     }
    ]
   },
@@ -84,32 +84,18 @@
    "scope": "Utah",
    "items": [
     {
-     "source": "Salt Lake Tribune",
-     "title": "The Salt Lake Tribune’s most read op-eds of 2026",
-     "summary": "Find out which perspectives resonated most this year.",
-     "link": "https://www.sltrib.com/opinion/commentary/2026/12/18/salt-lake-tribunes-most-read-op/",
-     "published": "2026-12-18T13:05:00+00:00"
-    },
-    {
      "source": "Deseret News",
-     "title": "Are foreign adversaries flaming the fire of data center hate? Gov. Cox weighs in",
+     "title": "Congress passes long-overdue Farm Bill for first time since 2018",
      "summary": "",
-     "link": "https://www.deseret.com/u-s-world/2026/12/18/pro-chinese-communists-flame-the-fire-of-data-center-hate/",
-     "published": "2026-12-18T11:00:01+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "Utah's Colombian community holding Novenas Navideñas activities to mark Christmas season",
-     "summary": "Members of Utah's Colombian community are hosting numerous Novenas Navideñas activities, typical in the South American country, to mark Christmas season.",
-     "link": "https://www.ksl.com/article/51652901/utahs-colombian-community-holding-novenas-navideas-activities-to-mark-christmas-season",
-     "published": "2026-12-18T06:54:10+00:00"
+     "link": "https://www.deseret.com/politics/2026/12/18/farm-bill-passes-congress-first-time-since-2018/",
+     "published": "2026-12-18T18:39:58+00:00"
     },
     {
      "source": "Salt Lake Tribune",
-     "title": "Opinion: Amazingly, Trump can still shock the conscience",
-     "summary": "",
-     "link": "https://www.sltrib.com/opinion/commentary/2026/12/18/opinion-amazingly-trump-can-still/",
-     "published": "2026-12-18T13:01:00+00:00"
+     "title": "‘They had hopes and dreams’: At least 152 Utahns experiencing homelessness died in Salt Lake County this year",
+     "summary": "Community representatives and organizations memorialize Pamela Atkinson and at least 152 homeless Utahns who died in the past year.",
+     "link": "https://www.sltrib.com/news/2026/12/18/least-152-people-died-while/",
+     "published": "2026-12-18T17:07:02+00:00"
     },
     {
      "source": "KSL",
@@ -120,17 +106,17 @@
     },
     {
      "source": "Deseret News",
-     "title": "‘Nothing could’ve prepared me’: Opera star expresses awe of Tabernacle Choir during Christmas concert — and the audience was in awe of him",
+     "title": "What Google’s $1 billion settlement means for your child’s classroom",
      "summary": "",
-     "link": "https://www.deseret.com/entertainment/2026/12/17/2026-tabernacle-choir-christmas-concert-highlights/",
-     "published": "2026-12-18T05:36:41+00:00"
+     "link": "https://www.deseret.com/education/2026/12/18/schools-will-have-the-power-to-turn-off-googles-ai/",
+     "published": "2026-12-18T17:39:42+00:00"
     },
     {
      "source": "Salt Lake Tribune",
-     "title": "An out-of-state developer just backed down from a Salt Lake City rezone attempt. Neighbors are planning a party.",
-     "summary": "The California developer owns century-old homes and a red-brick apartment building near 400 South and 800 East that it wanted to redevelop.",
-     "link": "https://www.sltrib.com/news/2026/12/18/salt-lake-city-neighbors-plan/",
-     "published": "2026-12-18T13:00:01+00:00"
+     "title": "Bagley Cartoon: A Brief History of Nutjobs",
+     "summary": "Check out Pat Bagley's latest cartoon: A Brief History of Nutjobs",
+     "link": "https://www.sltrib.com/opinion/bagley/2026/12/18/bagley-cartoon-brief-history/",
+     "published": "2026-12-18T16:11:59+00:00"
     },
     {
      "source": "KSL",
@@ -141,17 +127,31 @@
     },
     {
      "source": "Deseret News",
-     "title": "Utah governor says Perpetual Fertility Fund would not follow California’s IVF-for-all policy",
+     "title": "What homebuyers really think about high mortgage rates",
      "summary": "",
-     "link": "https://www.deseret.com/politics/2026/12/17/utah-governor-proposes-loan-program-for-ivf-but-will-not-apply-to-everyone-like-in-california/",
-     "published": "2026-12-18T01:30:00+00:00"
+     "link": "https://www.deseret.com/u-s-world/2026/12/18/many-new-homeonwers-feel-buyers-remorse-over-mortgages-with-high-rates-national-poll-finds/",
+     "published": "2026-12-18T17:20:51+00:00"
     },
     {
      "source": "Salt Lake Tribune",
-     "title": "Could Utah finally eliminate its tax on Social Security? Gov. Cox isn’t so sure lawmakers will.",
-     "summary": "Two years ago, Utah Gov. Spencer Cox made it a budget priority for the state to completely eliminate its tax on Social Security. Now, he says he’s “kind of given up.”",
-     "link": "https://www.sltrib.com/news/politics/2026/12/18/social-security-tax-gov-spencer/",
-     "published": "2026-12-18T13:00:01+00:00"
+     "title": "The Salt Lake Tribune’s most read op-eds of 2026",
+     "summary": "Find out which perspectives resonated most this year.",
+     "link": "https://www.sltrib.com/opinion/commentary/2026/12/18/salt-lake-tribunes-most-read-op/",
+     "published": "2026-12-18T13:05:00+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Utah developer EDGEhomes tapped for buildout of first housing project at The Point development",
+     "summary": "Utah housing developer EDGEhomes will lead the buildout of the first housing development at The Point after its board of directors voted unanimously to sell the developer 66 acres in an $85 million deal.",
+     "link": "https://www.ksl.com/article/51652812/utah-developer-edgehomes-tapped-for-buildout-of-first-housing-project-at-the-point-development",
+     "published": "2026-12-17T22:33:00+00:00"
+    },
+    {
+     "source": "Deseret News",
+     "title": "Deseret News archives: When Piltdown Man was discovered in 1912, many were already skeptical",
+     "summary": "",
+     "link": "https://www.deseret.com/utah/2024/12/18/deseret-news-archives-piltdown-man-discovered-1912-many-skeptical/",
+     "published": "2026-12-18T17:05:41+00:00"
     }
    ]
   },
@@ -161,74 +161,74 @@
    "scope": "United States",
    "items": [
     {
-     "source": "NPR",
-     "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
-     "summary": "Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy — replete with coding, gaming, trash talk and testosterone.",
-     "link": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
-     "published": "2026-12-18T14:01:47+00:00"
-    },
-    {
      "source": "CBS News",
-     "title": "Heiress tied to pardon controversy appeared at Trump's G20 dinner",
-     "summary": "Isabela Herrera, who donated millions to a pro-Trump super PAC before her father was pardoned, dined at Mar-a-Lago on Monday.",
-     "link": "https://www.cbsnews.com/news/billionaire-heiress-trump-pardon-controversy-g20-dinner/",
-     "published": "2026-12-18T13:55:44+00:00"
+     "title": "The Fine Line Between Justice and Vengeance | Case by Case | \"48 Hours\" Podcast",
+     "summary": "\"48 Hours\" correspondent Erin Moriarty and director Lynn Novick sit down to discuss victims, vengeance, and the meaning of justice in America. Novick explores these topics as in her four-part PBS documentary \"Crime and…",
+     "link": "https://www.cbsnews.com/video/121826-48-hours-case-by-case-episode-35/",
+     "published": "2026-12-19T00:00:00+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "Australian antisemitism inquiry finds no intelligence failures before Bondi Beach shooting",
-     "summary": "A major independent inquiry into antisemitism in Australia has said in its final report that there was no intelligence failure among the country's security and law enforcement agencies that could have prevented the…",
-     "link": "https://www.pbs.org/newshour/world/australian-antisemitism-inquiry-finds-no-intelligence-failures-before-bondi-beach-shooting",
-     "published": "2026-12-18T00:20:15+00:00"
-    },
-    {
-     "source": "CBS News",
-     "title": "Are pet wellness plans worth the extra money?",
-     "summary": "Pet wellness plans help cover routine vet costs, but whether they're worth paying for depends on a few factors.",
-     "link": "https://www.cbsnews.com/news/are-pet-wellness-plans-worth-extra-money/",
-     "published": "2026-12-18T13:33:00+00:00"
+     "title": "The U.S. population grew at the slowest rate ever recorded amid Trump's immigration crackdown",
+     "summary": "The U.S. population grew at the slowest yearly rate ever recorded amid President Donald Trump's immigration crackdown, as for the first time in decades, more people moved out of the United States than into it, according…",
+     "link": "https://www.pbs.org/newshour/politics/the-u-s-population-grew-at-the-slowest-rate-ever-recorded-amid-trumps-immigration-crackdown",
+     "published": "2026-12-18T18:06:07+00:00"
     },
     {
      "source": "NPR",
-     "title": "Remembering artist, writer and filmmaker Frank Miller",
-     "summary": "Miller, who died Dec. 6, wrote influential series for both the Marvel and DC Comics franchises. His credits include Sin City, The Amazing Spider-Man and Daredevil . Originally broadcast in 2005.",
-     "link": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
-     "published": "2026-12-18T13:12:39+00:00"
-    },
-    {
-     "source": "PBS NewsHour",
-     "title": "Turning Point USA convenes AmericaFest as it confronts a post-Trump Republican Party",
-     "summary": "A decade after Charlie Kirk cofounded Turning Point USA, the influential conservative group is at a potentially perilous crossroads, fighting to retain its sway within a demoralized Republican Party as it gingerly…",
-     "link": "https://www.pbs.org/newshour/politics/turning-point-usa-convenes-americafest-as-it-confronts-a-post-trump-republican-party",
-     "published": "2026-12-18T00:10:34+00:00"
+     "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+     "summary": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
+     "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+     "published": "2026-12-18T15:53:15+00:00"
     },
     {
      "source": "CBS News",
-     "title": "5 debt moves to make before the new year",
-     "summary": "The decisions you make about your debt now could have a lasting impact on your finances in 2027.",
-     "link": "https://www.cbsnews.com/news/debt-moves-to-make-before-new-year-2027/",
-     "published": "2026-12-18T13:29:43+00:00"
+     "title": "AI-fueled cyberattacks are overwhelming the experts who stop them",
+     "summary": "Cybersecurity pros are overwhelmed by the rising volume of cyberattacks as AI enables hackers to work at machine speed.",
+     "link": "https://www.cbsnews.com/news/ai-cyberattacks-cybersecurity-experts-overwhelmed/",
+     "published": "2026-12-18T18:37:12+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "Trump's defeat over the Epstein files may signal a weakening grip on his own party",
+     "summary": "The overwhelming congressional override of President Donald Trump's attempt to block the release of additional Jeffrey Epstein files offered him an early taste of the unpleasantness likely to come more frequently in his…",
+     "link": "https://www.pbs.org/newshour/politics/trumps-defeat-over-the-epstein-files-may-signal-a-weakening-grip-on-his-own-party",
+     "published": "2026-12-18T17:31:30+00:00"
     },
     {
      "source": "NPR",
-     "title": "The organization Charlie Kirk founded looks to a post-Trump future",
-     "summary": "An uneasy time for Turning Point USA's annual event for young conservatives, as Trump suffers setbacks in Washington.",
-     "link": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
-     "published": "2026-12-18T13:03:38+00:00"
-    },
-    {
-     "source": "PBS NewsHour",
-     "title": "Congress pushes back against Trump, overriding his Epstein files veto",
-     "summary": "A bill that aims to force the release of more Epstein files has now become law. In a rare act of defiance, Congress voted swiftly and overwhelmingly to override President Trump's veto for the first time since he…",
-     "link": "https://www.pbs.org/newshour/show/congress-pushes-back-against-trump-overriding-his-epstein-files-veto",
-     "published": "2026-12-17T23:55:41+00:00"
+     "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+     "summary": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
+     "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+     "published": "2026-12-18T15:52:14+00:00"
     },
     {
      "source": "CBS News",
-     "title": "Plane reported missing in New Hampshire found abandoned in Canada",
-     "summary": "What began as a search for a potentially crashed plane in a remote area of New Hampshire has turned into an international investigation into the whereabouts of a pilot previously convicted of federal fraud charges.",
-     "link": "https://www.cbsnews.com/news/missing-new-hampshire-plane-found-canada-police/",
-     "published": "2026-12-18T13:18:22+00:00"
+     "title": "Judge rules holding ICE detainees at Guantanamo is illegal",
+     "summary": "A federal judge on Friday ruled that the Trump administration's effort to hold ICE detainees at the naval base in Guantanamo Bay, Cuba, is illegal.",
+     "link": "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/",
+     "published": "2026-12-18T18:35:36+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "Luigi Mangione arrives for sentencing in the killing of UnitedHealthcare's CEO",
+     "summary": "Luigi Mangione arrived in court for his sentencing Friday on federal stalking charges in the killing of UnitedHealthcare CEO Brian Thompson, a point-blank attack that rattled corporate America while galvanizing anger at…",
+     "link": "https://www.pbs.org/newshour/nation/luigi-mangione-arrives-for-sentencing-in-the-killing-of-unitedhealthcares-ceo",
+     "published": "2026-12-18T17:14:34+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+     "summary": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.",
+     "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
+     "published": "2026-12-18T15:26:52+00:00"
+    },
+    {
+     "source": "CBS News",
+     "title": "Johnson defends Trump's Epstein bill veto, believes there's no smoking gun in files",
+     "summary": "House Speaker Mike Johnson says he doesn't believe there's a smoking gun in the Epstein files as he defends President Trump's veto of legislation requiring the release of the remaining Justice Department files. Watch…",
+     "link": "https://www.cbsnews.com/video/johnson-defends-trumps-epstein-bill-veto-says-no-smoking-gun-files/",
+     "published": "2026-12-18T18:32:57+00:00"
     }
    ]
   }
