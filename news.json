@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:47:41.208094+00:00",
+ "updated": "2026-12-18T22:29:33.251307+00:00",
  "sections": [
   {
    "key": "local",
@@ -7,18 +7,60 @@
    "scope": "Park City · Summit · Wasatch",
    "items": [
     {
-     "source": "TownLift",
-     "title": "Park City schools to begin installing new emergency alert system over winter break",
-     "summary": "The district is expanding its school safety measures through wearable panic buttons, additional emergency response training and coordination with local first responders.",
-     "link": "https://townlift.com/2026/12/park-city-schools-to-begin-installing-new-emergency-alert-system-over-winter-break/",
-     "published": "2026-12-18T18:11:33+00:00"
+     "source": "KPCW",
+     "title": "Wasatch County approves bigger property tax break for eligible seniors",
+     "summary": "The county raised its property tax credit by 20% for eligible senior homeowners whose incomes are above the cutoff for Utah’s Circuit Breaker program.",
+     "link": "https://www.kpcw.org/local-news/2026-12-18/wasatch-county-approves-bigger-property-tax-break-for-eligible-seniors",
+     "published": "2026-12-18T22:27:39+00:00"
     },
     {
      "source": "Park Record",
-     "title": "Vail Resorts concedes activist investor nominee earned enough votes to join board",
-     "summary": "Vail Resorts said late Thursday that it appears that former Disney CEO Bob Chapek, one of two nominees from dissident shareholder Oasis management, has apparently won enough votes to take a board position, unseating…",
-     "link": "https://www.parkrecord.com/2026/12/17/vail-resorts-concedes-activist-investor-nominee-earned-enough-votes-to-join-board/",
-     "published": "2026-12-18T00:30:10+00:00"
+     "title": "Leslie Thatcher signs off from KPCW after 36 years",
+     "summary": "After three decades of asking tough questions, holding public officials accountable and helping Park City-area residents understand the issues affecting them, longtime KPCW reporter Leslie Thatcher signed off the air…",
+     "link": "https://www.parkrecord.com/2026/12/18/leslie-thatcher-signs-off-from-kpcw-after-36-years/",
+     "published": "2026-12-18T21:52:57+00:00"
+    },
+    {
+     "source": "TownLift",
+     "title": "Park City Mountain and Deer Valley add terrain ahead of the holidays as winter conditions improve",
+     "summary": "Both resorts are expanding trail offerings after a late-November shift in weather, with cold temperatures helping snowmaking crews prepare for the Christmas crowds.",
+     "link": "https://townlift.com/2026/12/park-city-mountain-and-deer-valley-add-terrain-ahead-of-the-holidays-as-winter-conditions-improve/",
+     "published": "2026-12-18T20:53:17+00:00"
+    },
+    {
+     "source": "Park Record",
+     "title": "‘Local News Hour’ has a new voice in Connor Thomas",
+     "summary": "The former Summit County reporter for KPCW will take over the NPR affiliate's flagship news program from longtime host Leslie Thatcher on Jan. 4. The post ‘Local News Hour’ has a new voice in Connor Thomas appeared…",
+     "link": "https://www.parkrecord.com/2026/12/18/local-news-hour-has-a-new-voice-in-connor-thomas/",
+     "published": "2026-12-18T21:45:00+00:00"
+    },
+    {
+     "source": "TownLift",
+     "title": "Park City schools see 38% increase in out-of-district applications",
+     "summary": "More than half of prospective students live within the South Summit School District as Park City looks to offset declining enrollment.",
+     "link": "https://townlift.com/2026/12/park-city-schools-see-38-increase-in-out-of-district-applications/",
+     "published": "2026-12-18T20:13:57+00:00"
+    },
+    {
+     "source": "KPCW",
+     "title": "‘OK, we’ll leave it at that’: A Leslie Thatcher retrospective",
+     "summary": "After 36 years on the air, Leslie Thatcher turns from asking the questions to answering them, looking back on the unlikely path that brought her to KPCW, the changes she's witnessed and what comes after the final…",
+     "link": "https://www.kpcw.org/podcast/the-community-campfire/2026-12-18/ok-well-leave-it-at-that-a-leslie-thatcher-retrospective",
+     "published": "2026-12-18T18:49:07+00:00"
+    },
+    {
+     "source": "Park Record",
+     "title": "Midway Ice Rink opens for the season with new upgrades",
+     "summary": "On Tuesday, Midway Ice Rink manager Shannon Wilson laced up her skates for the first time this season. On two newly replaced knees, Wilson cautiously tested out the ice, weaving around the open-air rink. The post Midway…",
+     "link": "https://www.parkrecord.com/2026/12/18/midway-ice-rink-opens-for-the-season-with-new-upgrades/",
+     "published": "2026-12-18T21:30:00+00:00"
+    },
+    {
+     "source": "TownLift",
+     "title": "Junction Commons clears water district annexation hurdle, but service agreement still needed",
+     "summary": "The 4-1 vote comes amid ongoing discussions about water availability and future development in the Snyderville Basin.",
+     "link": "https://townlift.com/2026/12/junction-commons-clears-water-district-annexation-hurdle-but-service-agreement-still-needed/",
+     "published": "2026-12-18T19:12:37+00:00"
     },
     {
      "source": "KPCW",
@@ -28,53 +70,11 @@
      "published": "2026-12-18T00:15:33+00:00"
     },
     {
-     "source": "TownLift",
-     "title": "Moab, Arches National Park review fall shuttle pilot ahead of spring service",
-     "summary": "MOAB, Utah — Grand County and the National Park Service are reviewing ridership data and visitor feedback after completing a two-month, fare-free shuttle pilot program between Moab and Arches National",
-     "link": "https://townlift.com/2026/12/moab-arches-national-park-review-fall-shuttle-pilot-ahead-of-spring-service/",
-     "published": "2026-12-18T17:35:17+00:00"
-    },
-    {
-     "source": "KPCW",
-     "title": "Heber City seeks tenants for former Wasatch Wave buildings",
-     "summary": "Heber City is looking for businesses to move into the former Wasatch Wave buildings as part of its effort to revitalize downtown.",
-     "link": "https://www.kpcw.org/heber-city/2026-12-17/heber-city-seeks-tenants-for-former-wasatch-wave-buildings",
-     "published": "2026-12-18T00:07:56+00:00"
-    },
-    {
      "source": "Park Record",
-     "title": "Sundance Mountain Resort seeks to balance preservation and progress",
-     "summary": "Sundance Mountain Resort has undergone a significant transformation over the past few years — and there’s more to come. But resort President Chad Linebaugh said what isn’t being developed is more important. “Our goal is…",
-     "link": "https://www.parkrecord.com/2026/12/17/sundance-mountain-resort-seeks-to-balance-preservation-and-progress/",
-     "published": "2026-12-17T23:30:00+00:00"
-    },
-    {
-     "source": "TownLift",
-     "title": "Beyond the slopes: Creative ways to après in Park City",
-     "summary": "From slopeside saloons and fireside s'mores to Champagne sabering and DJ parties, Park City's après scene has something for every mountain-goer, lift ticket or not",
-     "link": "https://townlift.com/2026/12/beyond-the-slopes-creative-ways-to-apres-in-park-city/",
-     "published": "2026-12-18T17:08:42+00:00"
-    },
-    {
-     "source": "KPCW",
-     "title": "MIdway ice rink open for the season",
-     "summary": "Ice skaters can last up their skates for another winter season at Midway’s Town Square.",
-     "link": "https://www.kpcw.org/wasatch-county/2026-12-17/midway-ice-rink-open-for-the-season",
-     "published": "2026-12-18T00:07:25+00:00"
-    },
-    {
-     "source": "Park Record",
-     "title": "A story time for the books: Santa and Mrs. Claus visit the Wasatch County Library",
-     "summary": "Bells jingled all around the room at the Wasatch County Library as an anxious buzz filled the air. Dozens of children sat criss-cross applesauce waiting for the appearance of a certain Christmas icon dressed in red. The…",
-     "link": "https://www.parkrecord.com/2026/12/17/a-story-time-for-the-books-santa-and-mrs-claus-visit-the-wasatch-county-library/",
-     "published": "2026-12-17T22:00:00+00:00"
-    },
-    {
-     "source": "TownLift",
-     "title": "Cox calls for MIDA reform",
-     "summary": "MIDA bonds have backed hotels since 2021 and listed ski lifts and snowmaking since 2024. Lawmakers and Cox approved the 2021 law that let the agency finance privately owned buildings.",
-     "link": "https://townlift.com/2026/12/cox-says-mida-has-gone-beyond-what-it-was-meant-to-do/",
-     "published": "2026-12-18T15:56:14+00:00"
+     "title": "More Wasatch County seniors may now qualify for property tax relief",
+     "summary": "In the interest of additional financial aid for seniors, the Wasatch County Council voted on Wednesday to increase the income limit for those that may qualify for property tax relief. The post More Wasatch County…",
+     "link": "https://www.parkrecord.com/2026/12/18/more-wasatch-county-seniors-may-now-qualify-for-property-tax-relief/",
+     "published": "2026-12-18T21:15:00+00:00"
     }
    ]
   },
@@ -85,10 +85,31 @@
    "items": [
     {
      "source": "Deseret News",
-     "title": "Congress passes long-overdue Farm Bill for first time since 2018",
+     "title": "Are U.S. military actions in Cuba imminent?",
      "summary": "",
-     "link": "https://www.deseret.com/politics/2026/12/18/farm-bill-passes-congress-first-time-since-2018/",
-     "published": "2026-12-18T18:39:58+00:00"
+     "link": "https://www.deseret.com/u-s-world/2026/12/18/cuba-trump-military-rubio/",
+     "published": "2026-12-18T22:21:20+00:00"
+    },
+    {
+     "source": "Salt Lake Tribune",
+     "title": "‘Spare no expense’: State audit finds the cost of new building near Capitol ballooned by $33M and lacked proper oversight",
+     "summary": "Audit finds construction of North Building near the Capitol lacked proper oversight as costs ballooned and the project expanded to cost more $314 million.",
+     "link": "https://www.sltrib.com/news/politics/2026/12/18/state-audit-finds-cost-new/",
+     "published": "2026-12-18T21:34:37+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Northbound I-15 temporarily closed near Sandy after crash",
+     "summary": "A crash on northbound I-15 completely closed the interstate around 1:30 p.m. on Friday.",
+     "link": "https://www.ksl.com/article/51653128/northbound-i-15-temporarily-closed-near-sandy-after-crash",
+     "published": "2026-12-18T14:54:26+00:00"
+    },
+    {
+     "source": "Deseret News",
+     "title": "A $400,000 bet on Maduro’s capture. Now a jury must decide",
+     "summary": "",
+     "link": "https://www.deseret.com/u-s-world/2026/12/18/what-a-soldier-knew-before-maduros-capture-is-now-before-a-jury/",
+     "published": "2026-12-18T22:04:36+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -99,17 +120,17 @@
     },
     {
      "source": "KSL",
-     "title": "John Swan Adams elected Kaysville interim mayor as Tamara Tran prepares to join Utah Senate",
-     "summary": "John Swan Adams was announced as the new interim mayor of Kaysville Thursday night. Swan Adams will replace Tamara Tran as she prepares to take her seat in the Utah Senate.",
-     "link": "https://www.ksl.com/article/51652876/john-swan-adams-elected-kaysville-interim-mayor-as-tamara-tran-prepares-to-join-utah-senate",
-     "published": "2026-12-18T06:36:36+00:00"
+     "title": "Who has the snowpack? Utah's total is normal while others face snow drought risks",
+     "summary": "Winter officially begins on Monday, and Utah's snowpack is in a stronger place than most of its regional neighbors heading into the astronomical season.",
+     "link": "https://www.ksl.com/article/51653076/who-has-the-snowpack-utahs-total-is-normal-while-others-face-snow-drought-risks",
+     "published": "2026-12-18T14:36:00+00:00"
     },
     {
      "source": "Deseret News",
-     "title": "What Google’s $1 billion settlement means for your child’s classroom",
+     "title": "The next arms race is in orbit",
      "summary": "",
-     "link": "https://www.deseret.com/education/2026/12/18/schools-will-have-the-power-to-turn-off-googles-ai/",
-     "published": "2026-12-18T17:39:42+00:00"
+     "link": "https://www.deseret.com/u-s-world/2026/12/18/us-china-russia-space-arms-race-weapons-systems-anti-satellite-testing-war/",
+     "published": "2026-12-18T21:55:47+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -120,38 +141,17 @@
     },
     {
      "source": "KSL",
-     "title": "5 years later, case against former Salt Lake City police employee has yet to go to trial",
-     "summary": "Five years after a former Salt Lake police IT employee was charged, his case remains unresolved amid several issues including lost evidence and disputes over search warrants.",
-     "link": "https://www.ksl.com/article/51652933/5-years-later-case-against-former-salt-lake-city-police-employee-has-yet-to-go-to-trial",
-     "published": "2026-12-18T06:19:08+00:00"
+     "title": "Luigi Mangione gets over 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
+     "summary": "Luigi Mangione has been sentenced to more than 35 years in prison on federal stalking charges in the killing of UnitedHealthcare CEO Brian Thompson.",
+     "link": "https://www.ksl.com/article/51652966/luigi-mangione-is-set-to-be-sentenced-in-the-killing-of-unitedhealthcares-ceo",
+     "published": "2026-12-18T14:31:05+00:00"
     },
     {
      "source": "Deseret News",
-     "title": "What homebuyers really think about high mortgage rates",
+     "title": "Democrats push to allow new parents to vote remotely next Congress",
      "summary": "",
-     "link": "https://www.deseret.com/u-s-world/2026/12/18/many-new-homeonwers-feel-buyers-remorse-over-mortgages-with-high-rates-national-poll-finds/",
-     "published": "2026-12-18T17:20:51+00:00"
-    },
-    {
-     "source": "Salt Lake Tribune",
-     "title": "The Salt Lake Tribune’s most read op-eds of 2026",
-     "summary": "Find out which perspectives resonated most this year.",
-     "link": "https://www.sltrib.com/opinion/commentary/2026/12/18/salt-lake-tribunes-most-read-op/",
-     "published": "2026-12-18T13:05:00+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "Utah developer EDGEhomes tapped for buildout of first housing project at The Point development",
-     "summary": "Utah housing developer EDGEhomes will lead the buildout of the first housing development at The Point after its board of directors voted unanimously to sell the developer 66 acres in an $85 million deal.",
-     "link": "https://www.ksl.com/article/51652812/utah-developer-edgehomes-tapped-for-buildout-of-first-housing-project-at-the-point-development",
-     "published": "2026-12-17T22:33:00+00:00"
-    },
-    {
-     "source": "Deseret News",
-     "title": "Deseret News archives: When Piltdown Man was discovered in 1912, many were already skeptical",
-     "summary": "",
-     "link": "https://www.deseret.com/utah/2024/12/18/deseret-news-archives-piltdown-man-discovered-1912-many-skeptical/",
-     "published": "2026-12-18T17:05:41+00:00"
+     "link": "https://www.deseret.com/politics/2026/12/18/democrats-push-allow-new-parents-vote-remotely/",
+     "published": "2026-12-18T21:48:12+00:00"
     }
    ]
   },
@@ -162,17 +162,17 @@
    "items": [
     {
      "source": "CBS News",
-     "title": "The Fine Line Between Justice and Vengeance | Case by Case | \"48 Hours\" Podcast",
-     "summary": "\"48 Hours\" correspondent Erin Moriarty and director Lynn Novick sit down to discuss victims, vengeance, and the meaning of justice in America. Novick explores these topics as in her four-part PBS documentary \"Crime and…",
-     "link": "https://www.cbsnews.com/video/121826-48-hours-case-by-case-episode-35/",
-     "published": "2026-12-19T00:00:00+00:00"
+     "title": "Luigi Mangione sentenced to 35 years in UnitedHealthcare CEO killing",
+     "summary": "Luigi Mangione was sentenced to 35 years in prison Friday after pleading guilty to federal stalking charges and admitting to killing UnitedHealthcare CEO Brian Thompson.",
+     "link": "https://www.cbsnews.com/live-updates/luigi-mangione-awaiting-federal-sentencing-inside-nyc-courtroom/",
+     "published": "2026-12-18T22:29:24+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "The U.S. population grew at the slowest rate ever recorded amid Trump's immigration crackdown",
-     "summary": "The U.S. population grew at the slowest yearly rate ever recorded amid President Donald Trump's immigration crackdown, as for the first time in decades, more people moved out of the United States than into it, according…",
-     "link": "https://www.pbs.org/newshour/politics/the-u-s-population-grew-at-the-slowest-rate-ever-recorded-amid-trumps-immigration-crackdown",
-     "published": "2026-12-18T18:06:07+00:00"
+     "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
+     "summary": "Luigi Mangione was sentenced to more than 35 years in prison on Friday for fatally stalking UnitedHealthcare CEO Brian Thompson, whose family tearfully told the court he wasn't a symbol of corporate greed and didn't…",
+     "link": "https://www.pbs.org/newshour/nation/luigi-mangione-sentenced-to-more-than-35-years-in-prison-in-killing-of-unitedhealthcare-ceo",
+     "published": "2026-12-18T21:34:54+00:00"
     },
     {
      "source": "NPR",
@@ -183,17 +183,17 @@
     },
     {
      "source": "CBS News",
-     "title": "AI-fueled cyberattacks are overwhelming the experts who stop them",
-     "summary": "Cybersecurity pros are overwhelmed by the rising volume of cyberattacks as AI enables hackers to work at machine speed.",
-     "link": "https://www.cbsnews.com/news/ai-cyberattacks-cybersecurity-experts-overwhelmed/",
-     "published": "2026-12-18T18:37:12+00:00"
+     "title": "Luigi Mangione sentenced to 35 years in UnitedHealthcare CEO killing",
+     "summary": "Luigi Mangione was sentenced Friday to 35 years and five months in prison in the 2024 killing of UnitedHealthcare CEO Brian Thompson.",
+     "link": "https://www.cbsnews.com/news/luigi-mangione-sentencing-federal-trial-unitedhealthcare-brian-thompson-murder/",
+     "published": "2026-12-18T22:25:46+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "Trump's defeat over the Epstein files may signal a weakening grip on his own party",
-     "summary": "The overwhelming congressional override of President Donald Trump's attempt to block the release of additional Jeffrey Epstein files offered him an early taste of the unpleasantness likely to come more frequently in his…",
-     "link": "https://www.pbs.org/newshour/politics/trumps-defeat-over-the-epstein-files-may-signal-a-weakening-grip-on-his-own-party",
-     "published": "2026-12-18T17:31:30+00:00"
+     "title": "House Democratic Leader Jeffries unveils agenda for first 100 hours of the new Congress",
+     "summary": "It's an ambitious undertaking for the Democrats, who swept to power after the blowout midterm elections and won a 260-seat House majority, one of the biggest for either party in more than 30 years.",
+     "link": "https://www.pbs.org/newshour/politics/house-democratic-leader-jeffries-unveils-agenda-for-first-100-hours-of-the-new-congress",
+     "published": "2026-12-18T21:17:51+00:00"
     },
     {
      "source": "NPR",
@@ -204,17 +204,17 @@
     },
     {
      "source": "CBS News",
-     "title": "Judge rules holding ICE detainees at Guantanamo is illegal",
-     "summary": "A federal judge on Friday ruled that the Trump administration's effort to hold ICE detainees at the naval base in Guantanamo Bay, Cuba, is illegal.",
-     "link": "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/",
-     "published": "2026-12-18T18:35:36+00:00"
+     "title": "Appeals court overturns Richard Allen's convictions in Delphi murders",
+     "summary": "An Indiana appeals court has overturned Richard Allen's convictions for the 2017 murders of Libby German and Abby Williams in Delphi.",
+     "link": "https://www.cbsnews.com/news/richard-allen-convictions-overturned-delphi-murders-indiana/",
+     "published": "2026-12-18T22:23:22+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "Luigi Mangione arrives for sentencing in the killing of UnitedHealthcare's CEO",
-     "summary": "Luigi Mangione arrived in court for his sentencing Friday on federal stalking charges in the killing of UnitedHealthcare CEO Brian Thompson, a point-blank attack that rattled corporate America while galvanizing anger at…",
-     "link": "https://www.pbs.org/newshour/nation/luigi-mangione-arrives-for-sentencing-in-the-killing-of-unitedhealthcares-ceo",
-     "published": "2026-12-18T17:14:34+00:00"
+     "title": "11 favorite movies to watch from 2026, according to our experts",
+     "summary": "As life slows down during the holidays, there is no better time to catch up on the year's best films.",
+     "link": "https://www.pbs.org/newshour/arts/11-favorite-movies-to-watch-from-2026-according-to-our-experts",
+     "published": "2026-12-18T21:05:29+00:00"
     },
     {
      "source": "NPR",
@@ -225,10 +225,10 @@
     },
     {
      "source": "CBS News",
-     "title": "Johnson defends Trump's Epstein bill veto, believes there's no smoking gun in files",
-     "summary": "House Speaker Mike Johnson says he doesn't believe there's a smoking gun in the Epstein files as he defends President Trump's veto of legislation requiring the release of the remaining Justice Department files. Watch…",
-     "link": "https://www.cbsnews.com/video/johnson-defends-trumps-epstein-bill-veto-says-no-smoking-gun-files/",
-     "published": "2026-12-18T18:32:57+00:00"
+     "title": "What happens next as Luigi Mangione is sentenced on federal charges in Brian Thompson killing",
+     "summary": "A federal court sentenced Luigi Mangione to 35 years and 5 months on Friday for stalking charges in the killing of UnitedHealthcare CEO Brian Thompson. Mangione may appeal the sentence and is facing a state murder trial…",
+     "link": "https://www.cbsnews.com/video/what-happens-next-as-luigi-mangione-is-sentenced-on-federal-charges-in-brian-thompson-killing/",
+     "published": "2026-12-18T22:12:54+00:00"
     }
    ]
   }
