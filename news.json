@@ -1,11 +1,18 @@
 {
- "updated": "2026-12-19T01:36:45.482184+00:00",
+ "updated": "2026-12-19T06:56:03.492734+00:00",
  "sections": [
   {
    "key": "local",
    "title": "LOCAL",
    "scope": "Park City · Summit · Wasatch",
    "items": [
+    {
+     "source": "TownLift",
+     "title": "“Solstice Storm” Monday brings significant snow and frigid temperatures for holiday week",
+     "summary": "Unseasonably warm temps this weekend will give way as a strong cold front moves through Monday morning, bringing a burst of snowfall for valleys and mountains. Additional snowfall and plummeting temps follow Tuesday…",
+     "link": "https://townlift.com/2026/12/solstice-storm-monday-brings-significant-snow-and-frigid-temperatures-for-holiday-week/",
+     "published": "2026-12-19T05:35:32+00:00"
+    },
     {
      "source": "KPCW",
      "title": "Kouri Richins denied new murder trial, setting stage for appeal",
@@ -19,13 +26,6 @@
      "summary": "Kouri Darden Richins, the Kamas mother of three convicted of killing her husband, Eric Richins, has been denied a new trial after a judge ruled that she had insufficient evidence to prove alleged procedural errors had a…",
      "link": "https://www.parkrecord.com/2026/12/18/summit-county-judge-denies-new-trial-for-kouri-richins/",
      "published": "2026-12-18T22:42:46+00:00"
-    },
-    {
-     "source": "TownLift",
-     "title": "Park City Mountain and Deer Valley add terrain ahead of the holidays as winter conditions improve",
-     "summary": "Both resorts are expanding trail offerings after a late-November shift in weather, with cold temperatures helping snowmaking crews prepare for the Christmas crowds.",
-     "link": "https://townlift.com/2026/12/park-city-mountain-and-deer-valley-add-terrain-ahead-of-the-holidays-as-winter-conditions-improve/",
-     "published": "2026-12-18T20:53:17+00:00"
     },
     {
      "source": "KPCW",
@@ -43,10 +43,10 @@
     },
     {
      "source": "TownLift",
-     "title": "Park City schools see 38% increase in out-of-district applications",
-     "summary": "More than half of prospective students live within the South Summit School District as Park City looks to offset declining enrollment.",
-     "link": "https://townlift.com/2026/12/park-city-schools-see-38-increase-in-out-of-district-applications/",
-     "published": "2026-12-18T20:13:57+00:00"
+     "title": "Park City Mountain and Deer Valley add terrain ahead of the holidays as winter conditions improve",
+     "summary": "Both resorts are expanding trail offerings after a late-November shift in weather, with cold temperatures helping snowmaking crews prepare for the Christmas crowds.",
+     "link": "https://townlift.com/2026/12/park-city-mountain-and-deer-valley-add-terrain-ahead-of-the-holidays-as-winter-conditions-improve/",
+     "published": "2026-12-18T20:53:17+00:00"
     },
     {
      "source": "KPCW",
@@ -64,10 +64,10 @@
     },
     {
      "source": "TownLift",
-     "title": "Junction Commons clears water district annexation hurdle, but service agreement still needed",
-     "summary": "The 4-1 vote comes amid ongoing discussions about water availability and future development in the Snyderville Basin.",
-     "link": "https://townlift.com/2026/12/junction-commons-clears-water-district-annexation-hurdle-but-service-agreement-still-needed/",
-     "published": "2026-12-18T19:12:37+00:00"
+     "title": "Park City schools see 38% increase in out-of-district applications",
+     "summary": "More than half of prospective students live within the South Summit School District as Park City looks to offset declining enrollment.",
+     "link": "https://townlift.com/2026/12/park-city-schools-see-38-increase-in-out-of-district-applications/",
+     "published": "2026-12-18T20:13:57+00:00"
     },
     {
      "source": "KPCW",
@@ -85,10 +85,17 @@
    "items": [
     {
      "source": "Deseret News",
-     "title": "A ‘Lord of the Rings’ star and an opera singer just met — and have already become friends — thanks to the Tabernacle Choir",
+     "title": "What are the 10 most expensive homes for sale in Utah?",
      "summary": "",
-     "link": "https://www.deseret.com/entertainment/2026/12/18/john-rhys-davies-freddie-de-tommaso-talk-tabernacle-choir-christmas-concert/",
-     "published": "2026-12-19T00:56:31+00:00"
+     "link": "https://www.deseret.com/utah/2026/12/18/10-most-expensive-homes-for-sale-in-utah/",
+     "published": "2026-12-19T02:00:00+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Tooele restaurant provides 4,800 free meals through partnership with Switchpoint",
+     "summary": "Mumbai House is serving free meals four days a week to people staying at Switchpoint and others in the Tooele community who need food assistance.",
+     "link": "https://www.ksl.com/article/51653085/tooele-restaurant-provides-4800-free-meals-through-partnership-with-switchpoint",
+     "published": "2026-12-18T22:30:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -98,25 +105,18 @@
      "published": "2026-12-18T21:34:37+00:00"
     },
     {
-     "source": "KSL",
-     "title": "Billionaire philanthropist MacKenzie Scott donates $4M to Utah nonprofit Spy Hop",
-     "summary": "A Utah nonprofit that helps young people explore their creativity is getting a major financial boost from billionaire philanthropist MacKenzie Scott.",
-     "link": "https://www.ksl.com/article/51653125/billionaire-philanthropist-mackenzie-scott-donates-4m-to-utah-nonprofit-spy-hop",
-     "published": "2026-12-18T18:34:00+00:00"
-    },
-    {
      "source": "Deseret News",
-     "title": "Bipartisan support sends America the Beautiful Act to the White House",
+     "title": "A ‘Lord of the Rings’ star and an opera singer just met — and have already become friends — thanks to the Tabernacle Choir",
      "summary": "",
-     "link": "https://www.deseret.com/environment/2026/12/18/america-the-beautiful-act-passes-congress-national-parks-public-lands/",
-     "published": "2026-12-18T23:21:02+00:00"
+     "link": "https://www.deseret.com/entertainment/2026/12/18/john-rhys-davies-freddie-de-tommaso-talk-tabernacle-choir-christmas-concert/",
+     "published": "2026-12-19T00:56:31+00:00"
     },
     {
      "source": "KSL",
-     "title": "2 arrested at South Salt Lake massage business, accused of engaging in prostitution",
-     "summary": "Two women at a South Salt Lake massage business were arrested Thursday and accused of offering sex acts for money.",
-     "link": "https://www.ksl.com/article/51653069/2-arrested-at-south-salt-lake-massage-business-accused-of-engaging-in-prostitution",
-     "published": "2026-12-18T18:04:00+00:00"
+     "title": "Weber State University employee arrested for sexual exploitation of teen",
+     "summary": "A Weber State University employee was arrested Thursday and accused of sexually extorting a 15-year-old girl through the internet.",
+     "link": "https://www.ksl.com/article/51653169/weber-state-university-employee-arrested-for-sexual-exploitation-of-teen",
+     "published": "2026-12-18T22:06:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -127,17 +127,17 @@
     },
     {
      "source": "Deseret News",
-     "title": "Opinion: Almost 40,000 Utah kids are about to lose free school lunch — we can fix that",
+     "title": "Bipartisan support sends America the Beautiful Act to the White House",
      "summary": "",
-     "link": "https://www.deseret.com/opinion/2026/12/18/utah-kids-shouldnt-lose-access-to-free-lunch/",
-     "published": "2026-12-18T22:51:03+00:00"
+     "link": "https://www.deseret.com/environment/2026/12/18/america-the-beautiful-act-passes-congress-national-parks-public-lands/",
+     "published": "2026-12-18T23:21:02+00:00"
     },
     {
      "source": "KSL",
-     "title": "Freddie De Tommaso and John Rhys-Davies join Tabernacle Choir for 'amazing gift'",
-     "summary": "The first of three performances of the Tabernacle Choir Christmas Concert was held on Thursday, with guest artists Freddie De Tommaso, opera singer, narrated by actor John Rhys-Davies. The guest artists and choir…",
-     "link": "https://www.ksl.com/article/51653098/freddie-de-tommaso-and-john-rhys-davies-join-tabernacle-choir-for-amazing-gift",
-     "published": "2026-12-18T17:29:00+00:00"
+     "title": "Family says driver lied about hitting 8-year-old Eagle Mountain boy",
+     "summary": "A Utah County boy is recovering after getting hit by a car this week on the way to school. The incident was caught on video, but the boy's family says the driver wasn't honest about it.",
+     "link": "https://www.ksl.com/article/51653136/family-says-driver-lied-about-hitting-8-year-old-eagle-mountain-boy",
+     "published": "2026-12-18T21:26:01+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -148,10 +148,10 @@
     },
     {
      "source": "Deseret News",
-     "title": "48,000 swords, 1,600 Hobbit feet and 25 years later",
+     "title": "Opinion: Almost 40,000 Utah kids are about to lose free school lunch — we can fix that",
      "summary": "",
-     "link": "https://www.deseret.com/entertainment/2026/12/18/the-lord-of-the-rings-triology-by-the-numbers/",
-     "published": "2026-12-18T22:40:23+00:00"
+     "link": "https://www.deseret.com/opinion/2026/12/18/utah-kids-shouldnt-lose-access-to-free-lunch/",
+     "published": "2026-12-18T22:51:03+00:00"
     }
    ]
   },
@@ -162,10 +162,10 @@
    "items": [
     {
      "source": "CBS News",
-     "title": "Kindergarten teacher sends gingerbread man on worldwide adventure",
-     "summary": "A kindergarten teacher in Missouri inspired her students to believe that the gingerbread man they had baked escaped the classroom's play oven. She asked hundreds of businesses, sports teams and tourist attractions…",
-     "link": "https://www.cbsnews.com/video/kindergarten-teacher-sends-gingerbread-man-on-worldwide-adventure/",
-     "published": "2026-12-19T01:21:24+00:00"
+     "title": "Rubio says Somalis without permanent residence can be deported",
+     "summary": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported.",
+     "link": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
+     "published": "2026-12-19T04:29:38+00:00"
     },
     {
      "source": "PBS NewsHour",
@@ -176,17 +176,17 @@
     },
     {
      "source": "NPR",
-     "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+     "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
      "summary": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
      "link": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
      "published": "2026-12-18T23:47:40+00:00"
     },
     {
      "source": "CBS News",
-     "title": "Prison inmates help Kentucky family escape house fire",
-     "summary": "Three Kentucky inmates on a work detail spotted smoke coming from a burning house. One inmate carried out two children, while the other two helped the children's grandmother to safety. Mark Strassmann has the story.",
-     "link": "https://www.cbsnews.com/video/prison-inmates-help-kentucky-family-escape-house-fire/",
-     "published": "2026-12-19T01:17:27+00:00"
+     "title": "Luigi Mangione sentenced to 35 years in UnitedHealthcare CEO killing",
+     "summary": "Luigi Mangione was sentenced Friday to 35 years and five months in prison for the 2024 killing of UnitedHealthcare CEO Brian Thompson.",
+     "link": "https://www.cbsnews.com/news/luigi-mangione-sentencing-federal-trial-unitedhealthcare-brian-thompson-murder/",
+     "published": "2026-12-19T04:22:42+00:00"
     },
     {
      "source": "PBS NewsHour",
@@ -204,10 +204,10 @@
     },
     {
      "source": "CBS News",
-     "title": "Airports prepare for holiday travel surge as severe weather threatens disruptions",
-     "summary": "Airlines are closely monitoring weather reports with millions expected to travel this holiday season. Kris Van Cleave reports and Rob Marciano has the forecast.",
-     "link": "https://www.cbsnews.com/video/airports-prepare-for-holiday-travel-surge-as-severe-weather-threatens-disruptions/",
-     "published": "2026-12-19T01:13:39+00:00"
+     "title": "Mike Waltz says if U.S. decides to intervene in Cuba, its people \"will be far better for it\"",
+     "summary": "Incoming White House press secretary Mike Waltz said the Trump administration's plans for Cuba are \"ultimately [Mr. Trump's] choice,\" but pointed to the operation to remove Nicolas Maduro from power in Venezuela as a…",
+     "link": "https://www.cbsnews.com/video/mike-waltz-says-if-u-s-decides-to-intervene-in-cuba-its-people-will-be-far-better-for-it/",
+     "published": "2026-12-19T03:36:08+00:00"
     },
     {
      "source": "PBS NewsHour",
@@ -225,10 +225,10 @@
     },
     {
      "source": "CBS News",
-     "title": "Commerce Department adds more foreign companies to exports blacklist",
-     "summary": "The Commerce Department on Friday added 47 entities and individuals to its export blacklist. The move blocks them from getting products like Nvidia's most advanced AI chips. CBS News' Sam Vinograd has more.",
-     "link": "https://www.cbsnews.com/video/commerce-department-adds-more-foreign-companies-to-blacklist/",
-     "published": "2026-12-19T01:10:47+00:00"
+     "title": "Waltz: If U.S. intervenes in Cuba, its people \"will be far better\"",
+     "summary": "Asked how the administration is weighing the prospect of a military operation in Cuba, Waltz said \"it's not just military action,\" pointing to the charges against Raúl Castro.",
+     "link": "https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/",
+     "published": "2026-12-19T03:32:00+00:00"
     }
    ]
   }
