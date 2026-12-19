@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:29:25.076948+00:00",
+ "updated": "2026-12-19T23:25:09.741221+00:00",
  "sections": [
   {
    "key": "local",
@@ -7,18 +7,18 @@
    "scope": "Park City · Summit · Wasatch",
    "items": [
     {
+     "source": "Park Record",
+     "title": "Betty Diaries: Don’t be such a grinch (or do)",
+     "summary": "If nothing else, the brouhaha over Santa’s arrival in Park City has given two of literature’s most notoriously beloved Christmas curmudgeons a fresh round of publicity. The post Betty Diaries: Don’t be such a grinch (or…",
+     "link": "https://www.parkrecord.com/2026/12/19/betty-diaries-dont-be-such-a-grinch-or-do/",
+     "published": "2026-12-19T22:15:00+00:00"
+    },
+    {
      "source": "TownLift",
      "title": "Man sues Kamas, rodeo company for allegedly releasing steer during Fiesta Days pig chase",
      "summary": "KAMAS, Utah — A Utah man is suing Kamas City and a rodeo operator after he was injured when a steer was released into an arena during a pig chase",
      "link": "https://townlift.com/2026/12/man-sues-kamas-rodeo-company-for-allegedly-releasing-steer-during-fiesta-days-pig-chase/",
      "published": "2026-12-19T17:59:19+00:00"
-    },
-    {
-     "source": "Park Record",
-     "title": "Alpine Distilling’s Sara Sergent guides a ‘chef’s table’ of gin making",
-     "summary": "The experience puts guests in the distiller’s seat by selecting botanicals, dialing in a flavor profile and learning the science behind what makes a gin. The post Alpine Distilling’s Sara Sergent guides a ‘chef’s table’…",
-     "link": "https://www.parkrecord.com/2026/12/19/alpine-distillings-sara-sergent-guides-a-chefs-table-of-gin-making/",
-     "published": "2026-12-19T16:00:00+00:00"
     },
     {
      "source": "KPCW",
@@ -29,10 +29,10 @@
     },
     {
      "source": "Park Record",
-     "title": "More Dogs on Main: Gifts of the oligarch on your list",
-     "summary": "\"Christmas is fast upon us, and I confess to feeling less Christmas-y than usual.\" The post More Dogs on Main: Gifts of the oligarch on your list appeared first on Park Record .",
-     "link": "https://www.parkrecord.com/2026/12/19/more-dogs-on-main-gifts-of-the-oligarch-on-your-list/",
-     "published": "2026-12-19T15:30:00+00:00"
+     "title": "Alpine Distilling’s Sara Sergent guides a ‘chef’s table’ of gin making",
+     "summary": "The experience puts guests in the distiller’s seat by selecting botanicals, dialing in a flavor profile and learning the science behind what makes a gin. The post Alpine Distilling’s Sara Sergent guides a ‘chef’s table’…",
+     "link": "https://www.parkrecord.com/2026/12/19/alpine-distillings-sara-sergent-guides-a-chefs-table-of-gin-making/",
+     "published": "2026-12-19T16:00:00+00:00"
     },
     {
      "source": "TownLift",
@@ -50,10 +50,10 @@
     },
     {
      "source": "Park Record",
-     "title": "Priced out",
-     "summary": "\"For years, Utahns have been told that building more housing will improve affordability.\" The post Priced out appeared first on Park Record .",
-     "link": "https://www.parkrecord.com/2026/12/19/priced-out/",
-     "published": "2026-12-19T14:00:00+00:00"
+     "title": "More Dogs on Main: Gifts of the oligarch on your list",
+     "summary": "\"Christmas is fast upon us, and I confess to feeling less Christmas-y than usual.\" The post More Dogs on Main: Gifts of the oligarch on your list appeared first on Park Record .",
+     "link": "https://www.parkrecord.com/2026/12/19/more-dogs-on-main-gifts-of-the-oligarch-on-your-list/",
+     "published": "2026-12-19T15:30:00+00:00"
     },
     {
      "source": "TownLift",
@@ -71,10 +71,10 @@
     },
     {
      "source": "Park Record",
-     "title": "Claims about bond inflammatory",
-     "summary": "\"Wasatch County residents deserve a vigorous debate about the MIDA Mountain Village bonds.\" The post Claims about bond inflammatory appeared first on Park Record .",
-     "link": "https://www.parkrecord.com/2026/12/19/claims-about-bond-inflammatory/",
-     "published": "2026-12-19T13:30:00+00:00"
+     "title": "Priced out",
+     "summary": "\"For years, Utahns have been told that building more housing will improve affordability.\" The post Priced out appeared first on Park Record .",
+     "link": "https://www.parkrecord.com/2026/12/19/priced-out/",
+     "published": "2026-12-19T14:00:00+00:00"
     }
    ]
   },
@@ -85,10 +85,17 @@
    "items": [
     {
      "source": "Deseret News",
-     "title": "Opinion: Is guilt driving your Christmas shopping?",
+     "title": "Latter-day Saint runner at SVU makes history on the course and in the classroom",
      "summary": "",
-     "link": "https://www.deseret.com/opinion/2026/12/19/anxiousness-about-buying-christmas-gifts-for-loved-ones/",
-     "published": "2026-12-19T19:11:23+00:00"
+     "link": "https://www.deseret.com/faith/2026/12/19/church-news-latter-day-saint-svu-runner-makes-history-bayleigh-armstrong/",
+     "published": "2026-12-19T22:16:49+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Vance faces difficult reception at Turning Point convention",
+     "summary": "Vice President JD Vance fought through boos and heckles on Saturday at Turning Point USA's annual convention as he acknowledged young conservatives' disappointment.",
+     "link": "https://www.ksl.com/article/news/us/vance-is-taking-center-stage-at-the-turning-point-conference-as-he-considers-a-run-for-president/51653230",
+     "published": "2026-12-19T15:55:52+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -98,18 +105,18 @@
      "published": "2026-12-19T13:05:00+00:00"
     },
     {
-     "source": "KSL",
-     "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
-     "summary": "Severe weather is expected to impact the Eastern U.S. in the days leading up to Christmas. The National Weather Service warns of snow, heavy rain, and gusty winds that could disrupt holiday travel for millions.",
-     "link": "https://www.ksl.com/article/news/us/a-massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-us/51653260",
-     "published": "2026-12-19T12:04:00+00:00"
+     "source": "Deseret News",
+     "title": "Opinion: Utah’s measles outbreak is over, but the immunity gap remains",
+     "summary": "",
+     "link": "https://www.deseret.com/opinion/2026/12/19/measles-outbreak-is-over-need-for-vaccines/",
+     "published": "2026-12-19T21:05:59+00:00"
     },
     {
-     "source": "Deseret News",
-     "title": "What homebuyers really think about high mortgage rates",
-     "summary": "",
-     "link": "https://www.deseret.com/u-s-world/2026/12/18/many-new-homeonwers-feel-buyers-remorse-over-mortgages-with-high-rates-national-poll-finds/",
-     "published": "2026-12-19T16:26:06+00:00"
+     "source": "KSL",
+     "title": "Have You Seen This? Newborn says first words",
+     "summary": "Is it a coincidence that this baby made these little sounds? Or are we witnessing the rise of the world's most polite and chatty baby?",
+     "link": "https://www.ksl.com/article/51648411/have-you-seen-this-newborn-says-first-words",
+     "published": "2026-12-19T15:44:54+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -119,18 +126,18 @@
      "published": "2026-12-19T13:01:00+00:00"
     },
     {
-     "source": "KSL",
-     "title": "Layton officer shoots, kills armed suspect during domestic call, police say",
-     "summary": "A Layton police officer shot and killed a 31-year-old man Saturday morning after the man pulled a handgun while the officer was responding to a reported domestic violence incident, police said.",
-     "link": "https://www.ksl.com/article//layton-officer-fatally-shoots-armed-suspect/51653243",
-     "published": "2026-12-19T11:30:27+00:00"
+     "source": "Deseret News",
+     "title": "Opinion: Is guilt driving your Christmas shopping?",
+     "summary": "",
+     "link": "https://www.deseret.com/opinion/2026/12/19/anxiousness-about-buying-christmas-gifts-for-loved-ones/",
+     "published": "2026-12-19T19:11:23+00:00"
     },
     {
-     "source": "Deseret News",
-     "title": "Deseret News archives: More than 40 years later, Wilberg Mine disaster still on southeastern Utahns’ minds",
-     "summary": "",
-     "link": "https://www.deseret.com/utah/2024/12/19/deseret-news-archives-40-years-later-wilberg-mine-disaster-still-on-southeastern-utahns-minds/",
-     "published": "2026-12-19T16:21:05+00:00"
+     "source": "KSL",
+     "title": "Semis catch fire, spill oil on I-80 near Lambs Canyon",
+     "summary": "Two semitrucks crashed on Saturday, catching fire and spilling oil across I-80 near Lambs Canyon. The fires were quickly extinguished, but traffic delays stretched back for miles.",
+     "link": "https://www.ksl.com/article/51653280/semis-catch-fire-spill-oil-on-i-80-near-lambs-canyon",
+     "published": "2026-12-19T15:36:14+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -140,18 +147,11 @@
      "published": "2026-12-19T13:00:01+00:00"
     },
     {
-     "source": "KSL",
-     "title": "Holiday spending is headed for a record. Utahns taking a more cautious approach",
-     "summary": "This year's winter holiday shopping season started with a bang and is set to surpass the $1 trillion mark for the first time ever, according to projections from the National Retail Federation.",
-     "link": "https://www.ksl.com/article/news/features/cost-of-utah/holiday-spending-is-headed-for-a-record-utahns-taking-a-more-cautious-approach/51652694",
-     "published": "2026-12-19T11:09:00+00:00"
-    },
-    {
      "source": "Deseret News",
-     "title": "Opinion: Self-government continues to win the war of independence",
+     "title": "What homebuyers really think about high mortgage rates",
      "summary": "",
-     "link": "https://www.deseret.com/opinion/2026/12/19/250th-anniversary-of-thomas-paines-american-crisis/",
-     "published": "2026-12-19T16:00:00+00:00"
+     "link": "https://www.deseret.com/u-s-world/2026/12/18/many-new-homeonwers-feel-buyers-remorse-over-mortgages-with-high-rates-national-poll-finds/",
+     "published": "2026-12-19T16:26:06+00:00"
     }
    ]
   },
@@ -162,17 +162,59 @@
    "items": [
     {
      "source": "CBS News",
-     "title": "The Missing Fiancée | Post Mortem",
-     "summary": "\"48 Hours\" correspondents Anne-Marie Green and Natalie Morales discuss the case of Laura Costa, who went missing while on vacation with her fiancé, Luis Akay. Police discovered surveillance footage that showed Akay…",
-     "link": "https://www.cbsnews.com/video/121926-48-hours-post-mortem-episode-9/",
-     "published": "2026-12-20T00:00:00+00:00"
+     "title": "Thousands of anti-government protesters rally in Tel Aviv",
+     "summary": "Thousands of right-wing anti-government protesters gathered on Saturday night in central Tel Aviv for their largest rally yet since new Israeli Prime Minister Gadi Eisenkot took office earlier this month.",
+     "link": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
+     "published": "2026-12-19T23:09:39+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "The last Saturday before Christmas means it's time for millions of people to go shopping",
-     "summary": "The retail industry calls it \"Super Saturday,\" and it's likely to be the nation's second-busiest day of the holiday shopping season after Black Friday, according to Sensormatic Solutions, which tracks foot traffic at…",
-     "link": "https://www.pbs.org/newshour/economy/the-last-saturday-before-christmas-means-its-time-for-millions-of-people-to-go-shopping",
-     "published": "2026-12-19T20:08:13+00:00"
+     "title": "Ohio Supreme Court upholds state ban on hormone therapy, puberty blockers for trans youth",
+     "summary": "House Bill 68 bars doctors from prescribing hormone therapy or puberty-blocking drugs to patients under 18 for the purpose of gender transitions. It also prohibits transition surgeries for minors and bars transgender…",
+     "link": "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth",
+     "published": "2026-12-19T22:46:45+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+     "summary": "Snow, wind and severe thunderstorms could snarl air and road traffic for millions in central and eastern U.S. starting Tuesday.",
+     "link": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
+     "published": "2026-12-19T22:31:42+00:00"
+    },
+    {
+     "source": "CBS News",
+     "title": "Waltz: If U.S. intervenes in Cuba, its people \"will be far better\"",
+     "summary": "Asked how the administration is weighing the prospect of a military operation in Cuba, Waltz said \"it's not just military action,\" pointing to the charges against Raúl Castro.",
+     "link": "https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/",
+     "published": "2026-12-19T22:20:01+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "Ecuador searches for the missing after heavy rains turbocharged by El Niño unleash deadly flooding",
+     "summary": "At least nine people died on Friday in San Vicente, on the coast in the western province of Manabi, after hours of continuous rainfall, overflowing streams and a flash flood. Three people died in the nearby major port…",
+     "link": "https://www.pbs.org/newshour/world/ecuador-searches-for-the-missing-after-heavy-rains-turbocharged-by-el-nino-unleash-deadly-flooding",
+     "published": "2026-12-19T22:12:45+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+     "summary": "Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for deportation.",
+     "link": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+     "published": "2026-12-19T21:00:36+00:00"
+    },
+    {
+     "source": "CBS News",
+     "title": "Republicans divided on Vance at Turning Point USA's AmericaFest",
+     "summary": "Vice President JD Vance was greeted by a vocal contingent of critics who booed and shouted as he conceded the midterms went poorly​ for Republicans.",
+     "link": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/",
+     "published": "2026-12-19T22:19:15+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "WATCH: Vance speaks at Turning Point USA's AmericaFest conference in Phoenix",
+     "summary": "The raucous greeting for Vance, which included competing chants from his supporters and frequent interruptions from dissidents, was a sign of the deep divisions on the right as he contemplates running for president with…",
+     "link": "https://www.pbs.org/newshour/politics/watch-vance-speaks-at-turning-point-usas-americafest-conference-in-phoenix",
+     "published": "2026-12-19T20:51:20+00:00"
     },
     {
      "source": "NPR",
@@ -182,53 +224,11 @@
      "published": "2026-12-19T11:58:09+00:00"
     },
     {
-     "source": "PBS NewsHour",
-     "title": "What parents should know about the federal school choice tax credit taking effect in 2027",
-     "summary": "The administration has called the Education Freedom Tax Credit initiative \"America's first nationwide school choice program.\" But state governors are largely split along party lines on the controversial plan, which…",
-     "link": "https://www.pbs.org/newshour/education/what-parents-should-know-about-the-federal-school-choice-tax-credit-taking-effect-in-2027",
-     "published": "2026-12-19T19:47:14+00:00"
-    },
-    {
      "source": "CBS News",
-     "title": "3 people rescued after U.S. strike on alleged drug boat near Colombia",
-     "summary": "The strike was the latest by the military since the Trump administration began targeting ships allegedly involved in the South American drug trade.",
-     "link": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia/",
-     "published": "2026-12-19T19:26:14+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "High fuel costs are eating into city budgets, which has a domino effect",
-     "summary": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities.",
-     "link": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
-     "published": "2026-12-19T11:00:00+00:00"
-    },
-    {
-     "source": "PBS NewsHour",
-     "title": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
-     "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as the massive storm system still carries some uncertainty around the timing and magnitude of rainfall or snowfall.",
-     "link": "https://www.pbs.org/newshour/nation/massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-u-s",
-     "published": "2026-12-19T19:06:56+00:00"
-    },
-    {
-     "source": "CBS News",
-     "title": "Rubio says Somalis without permanent residence can be deported",
-     "summary": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported.",
-     "link": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
-     "published": "2026-12-19T18:28:13+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-     "summary": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
-     "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-     "published": "2026-12-19T10:00:00+00:00"
-    },
-    {
-     "source": "CBS News",
-     "title": "4 arrests made in deadly campsite shooting",
-     "summary": "Four people have been arrested in connection with the fatal shooting​ of a 19-year-old college student last month at a campsite in the Florida Panhandle, sheriff's officials said.",
-     "link": "https://www.cbsnews.com/news/carey-vinson-florida-campsite-shooting-arrests/",
-     "published": "2026-12-19T17:47:50+00:00"
+     "title": "Watch: Mike Waltz talks Trump administration's plans in Cuba",
+     "summary": "Ambassador to the United Nations Mike Waltz sat down with CBS News' Aaron MacLean on the \"School of War\" podcast to discuss the Trump administration's plans in Cuba amid reports that U.S. troops are being sent to…",
+     "link": "https://www.cbsnews.com/video/watch-mike-waltz-talks-trump-administrations-plans-in-cuba/",
+     "published": "2026-12-19T22:18:00+00:00"
     }
    ]
   }
