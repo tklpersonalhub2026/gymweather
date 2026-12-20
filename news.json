@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:46:38.408998+00:00",
+ "updated": "2026-12-20T18:54:33.309660+00:00",
  "sections": [
   {
    "key": "local",
@@ -84,6 +84,13 @@
    "scope": "Utah",
    "items": [
     {
+     "source": "Deseret News",
+     "title": "Congress approves temporary spy powers renewal after Sen. Lee lifts objections",
+     "summary": "",
+     "link": "https://www.deseret.com/politics/2026/12/20/congress-renews-fisa-temporary/",
+     "published": "2026-12-20T16:26:50+00:00"
+    },
+    {
      "source": "Salt Lake Tribune",
      "title": "The case of the missing time capsule is solved for historic Utah building",
      "summary": "It wasn't easy to located, but a time capsule was recently found in the century-old Utah County Courthouse. A new one has been placed there, to be opened in 50 years.",
@@ -92,10 +99,45 @@
     },
     {
      "source": "KSL",
-     "title": "Hill Air Force Base Santa Brigade delivers presents to more than 600 foster children",
-     "summary": "Hill Air Force Base partnered with the Utah Foster Care for their annual Santa Brigade, delivering presents for more than 600 children currently in foster care from Draper to Logan.",
-     "link": "https://www.ksl.com/article/51652473/hill-air-force-base-santa-brigade-delivers-presents-to-more-than-600-foster-children",
-     "published": "2026-12-20T07:26:00+00:00"
+     "title": "Why 2 Broadway stars have spent over a month in Utah",
+     "summary": "Although they're both Broadway actors with a slew of credits to their names, Matt Doyle and Arielle Jacobs only recently crossed paths for the first time ... in Utah.",
+     "link": "https://www.deseret.com/entertainment/2026/12/19/humbug-musical-matt-doyle-arielle-jacobs-uvu-utah/",
+     "published": "2026-12-20T11:26:19+00:00"
+    },
+    {
+     "source": "Deseret News",
+     "title": "Deseret News archives: ‘It’s a Wonderful Life’ debuted way back in 1946",
+     "summary": "",
+     "link": "https://www.deseret.com/utah/2024/12/20/deseret-news-archives-its-a-wonderful-life-debuted-in-1946/",
+     "published": "2026-12-20T15:04:21+00:00"
+    },
+    {
+     "source": "Salt Lake Tribune",
+     "title": "Voices: The LDS Church owes Utahns accountability, not another rebrand",
+     "summary": "“Rebranding a past is not reckoning with it;” Bonnie Rock writes in an op-ed, “it is virtue signaling.”",
+     "link": "https://www.sltrib.com/opinion/commentary/2026/12/19/voices-lds-church-owes-utahns/",
+     "published": "2026-12-20T13:05:00+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Utah could generate billions by taxing data center electricity use",
+     "summary": "A report found a 4-cent-per-kilowatt-hour data center tax could generate $3.06 billion annually in Utah, compared with $148 million from existing facilities.",
+     "link": "https://www.ksl.com/article/51652539/utah-could-generate-billions-by-taxing-data-center-electricity-use",
+     "published": "2026-12-20T11:12:00+00:00"
+    },
+    {
+     "source": "Salt Lake Tribune",
+     "title": "Letter: The question, Does Israel have a right to exist?, is a red herring. Utah’s new rabbi dodges a harder one.",
+     "summary": "",
+     "link": "https://www.sltrib.com/opinion/letters/2026/12/21/letter-question-does-israel-have/",
+     "published": "2026-12-20T13:01:00+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Proposed EMS restructuring sparks safety debate in southwestern Utah",
+     "summary": "A proposed shift in ambulance coverage along Old Highway 91 in southwestern Utah has prompted safety and response-time concerns among residents as Washington County commissioners weigh bids from two emergency service…",
+     "link": "https://www.ksl.com/article/51653149/proposed-ems-restructuring-sparks-safety-debate-in-southwestern-utah",
+     "published": "2026-12-20T10:38:00+00:00"
     },
     {
      "source": "Deseret News",
@@ -106,51 +148,9 @@
     },
     {
      "source": "Salt Lake Tribune",
-     "title": "Voices: The LDS Church owes Utahns accountability, not another rebrand",
-     "summary": "“Rebranding a past is not reckoning with it;” Bonnie Rock writes in an op-ed, “it is virtue signaling.”",
-     "link": "https://www.sltrib.com/opinion/commentary/2026/12/19/voices-lds-church-owes-utahns/",
-     "published": "2026-12-20T13:05:00+00:00"
-    },
-    {
-     "source": "Deseret News",
-     "title": "A tribe, a treaty and a ‘mountain’ of toxic waste. An Idaho land fight reaches U.S. Supreme Court",
-     "summary": "",
-     "link": "https://www.deseret.com/the-west/2026/12/20/simplot-supreme-court/",
-     "published": "2026-12-20T07:01:00+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "Super Saturday draws record holiday shopping crowds",
-     "summary": "The crowds were evident at Fashion Place Mall in Murray, where parking lots reached capacity and shoppers made their way through stores in search of last-minute Christmas gifts.",
-     "link": "https://www.ksl.com/article/51653303/super-saturday-draws-record-holiday-shopping-crowds",
-     "published": "2026-12-19T22:01:44+00:00"
-    },
-    {
-     "source": "Salt Lake Tribune",
      "title": "Opinion: For Trump, the reckoning is almost here",
      "summary": "",
      "link": "https://www.sltrib.com/opinion/commentary/2026/12/21/opinion-trump-reckoning-is-almost/",
-     "published": "2026-12-20T13:01:00+00:00"
-    },
-    {
-     "source": "Deseret News",
-     "title": "12 quotes that defined the world in 2026",
-     "summary": "",
-     "link": "https://www.deseret.com/politics/2026/12/20/the-words-that-tell-the-story-of-2026/",
-     "published": "2026-12-20T07:01:00+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "Netanyahu takes the campaign against Eisenkot's new government to the streets",
-     "summary": "Police were deployed in force across Tel Aviv Saturday night as large crowds gather at a right-wing rally against Prime Minister Gadi Eisenkot's new government.",
-     "link": "https://www.ksl.com/article/51653314/netanyahu-takes-the-campaign-against-eisenkots-new-government-to-the-streets",
-     "published": "2026-12-19T21:57:35+00:00"
-    },
-    {
-     "source": "Salt Lake Tribune",
-     "title": "Letter: The question, Does Israel have a right to exist?, is a red herring. Utah’s new rabbi dodges a harder one.",
-     "summary": "",
-     "link": "https://www.sltrib.com/opinion/letters/2026/12/21/letter-question-does-israel-have/",
      "published": "2026-12-20T13:01:00+00:00"
     }
    ]
@@ -162,10 +162,59 @@
    "items": [
     {
      "source": "CBS News",
-     "title": "This week on \"Sunday Morning\" (Dec. 20)",
-     "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-     "link": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-20-2026/",
-     "published": "2026-12-20T14:45:55+00:00"
+     "title": "Senate approves spy authority while defense bill falls short",
+     "summary": "The Senate approved the reauthorization of a key spy authority, while failing to advance a defense policy bill in a marathon overnight session to finalize their work for the year.",
+     "link": "https://www.cbsnews.com/news/senate-fisa-ndaa-iran-war/",
+     "published": "2026-12-20T18:30:19+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+     "summary": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstration in weeks in Beirut as a power struggle between the two sides intensifies.",
+     "link": "https://www.pbs.org/newshour/world/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks",
+     "published": "2026-12-20T18:08:03+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "Trying to reach a goal? Make a breakthrough this year with our newsletter",
+     "summary": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
+     "link": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+     "published": "2026-12-20T17:02:00+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "Senate refuses to confirm Trump's pick to lead Government Accountability Office",
+     "summary": "Democrats had vocally opposed the nomination of Eric Ueland as comptroller general of the GAO, warning his selection was Trump's attempt to weaken the agency. Retiring Republican Sen. Thom Tillis of North Carolina also…",
+     "link": "https://www.pbs.org/newshour/politics/senate-refuses-to-confirm-trumps-pick-to-lead-government-accountability-office",
+     "published": "2026-12-20T17:52:20+00:00"
+    },
+    {
+     "source": "CBS News",
+     "title": "Transcript: Sen. John Kennedy on \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
+     "summary": "The following is the transcript of the interview with Sen. John Kennedy, Republican of Louisiana, that aired on \"Face the Nation with Margaret Brennan\" on Dec. 20, 2026.",
+     "link": "https://www.cbsnews.com/news/john-kennedy-louisiana-republican-face-the-nation-transcript-12-20-2026/",
+     "published": "2026-12-20T17:50:14+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "Senate burns the midnight oil in last gasp of 119th Congress",
+     "summary": "The Senate wrapped up work for the year in the early hours of Sunday morning. They approved a federal overhaul for college sports but did not pass an annual defense bill.",
+     "link": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+     "published": "2026-12-20T15:23:20+00:00"
+    },
+    {
+     "source": "CBS News",
+     "title": "Wisconsin Health Secretary says she believes the state's measles cases are being undercounted",
+     "summary": "As Wisconsin surged to the highest number of measles cases in the country, the state's Health Secretary Kirsten Johnson told \"Face the Nation with Margaret Brennan\" that she believes the number of measles cases are…",
+     "link": "https://www.cbsnews.com/video/wisconsin-health-secretary-says-she-believes-the-states-measles-cases-are-being-undercounted/",
+     "published": "2026-12-20T17:48:07+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "A new rule bans sexual relations between U.S. senators and staff",
+     "summary": "Sen. Katie Britt, a Republican from Alabama, and Sen. Adam Schiff, a Democrat from California, proposed the change, which was swiftly approved as the Senate wrapped up its work for the year during an all-night session.",
+     "link": "https://www.pbs.org/newshour/politics/a-new-rule-bans-sexual-relations-between-u-s-senators-and-staff",
+     "published": "2026-12-20T17:35:39+00:00"
     },
     {
      "source": "NPR",
@@ -175,60 +224,11 @@
      "published": "2026-12-20T14:12:40+00:00"
     },
     {
-     "source": "PBS NewsHour",
-     "title": "Ohio Supreme Court upholds state ban on hormone therapy, puberty blockers for trans youth",
-     "summary": "House Bill 68 bars doctors from prescribing hormone therapy or puberty-blocking drugs to patients under 18 for the purpose of gender transitions. It also prohibits transition surgeries for minors and bars transgender…",
-     "link": "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth",
-     "published": "2026-12-19T22:46:45+00:00"
-    },
-    {
      "source": "CBS News",
-     "title": "When it comes to movies, how long is too long?",
-     "summary": "In a world of shorter and shorter \"content,\" theater box office returns suggest audiences are seeking longer stories that transport us. \"Sunday Morning\" looks at the attraction of immersive experiences at the movies.",
-     "link": "https://www.cbsnews.com/news/when-it-comes-to-movies-how-long-is-too-long/",
-     "published": "2026-12-20T14:45:39+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-     "summary": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
-     "link": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-     "published": "2026-12-20T13:41:34+00:00"
-    },
-    {
-     "source": "PBS NewsHour",
-     "title": "Ecuador searches for the missing after heavy rains turbocharged by El Niño unleash deadly flooding",
-     "summary": "At least nine people died on Friday in San Vicente, on the coast in the western province of Manabi, after hours of continuous rainfall, overflowing streams and a flash flood. Three people died in the nearby major port…",
-     "link": "https://www.pbs.org/newshour/world/ecuador-searches-for-the-missing-after-heavy-rains-turbocharged-by-el-nino-unleash-deadly-flooding",
-     "published": "2026-12-19T22:12:45+00:00"
-    },
-    {
-     "source": "CBS News",
-     "title": "When it comes to movies, how long is too long?",
-     "summary": "In a world of shorter and shorter \"content,\" movie box office returns suggest audiences are seeking longer stories that transport us, with action movies pushing two-and-a-half hours, and Oscar contenders \"The Odyssey\"…",
-     "link": "https://www.cbsnews.com/video/when-it-comes-to-movies-how-long-is-too-long/",
-     "published": "2026-12-20T14:44:01+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "4 million Americans have no vote in Congress. Who represents them?",
-     "summary": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
-     "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
-     "published": "2026-12-20T10:00:00+00:00"
-    },
-    {
-     "source": "PBS NewsHour",
-     "title": "WATCH: Vance speaks at Turning Point USA's AmericaFest conference in Phoenix",
-     "summary": "The raucous greeting for Vance, which included competing chants from his supporters and frequent interruptions from dissidents, was a sign of the deep divisions on the right as he contemplates running for president with…",
-     "link": "https://www.pbs.org/newshour/politics/watch-vance-speaks-at-turning-point-usas-americafest-conference-in-phoenix",
-     "published": "2026-12-19T20:51:20+00:00"
-    },
-    {
-     "source": "CBS News",
-     "title": "The power of Kirk Franklin's message",
-     "summary": "By fusing hip hop and gospel, Kirk Franklin's blend of modern music and raw vulnerability has found crossover success, while collecting 20 Grammys. He talks about his struggles and troubled childhood, and taking risks…",
-     "link": "https://www.cbsnews.com/news/the-power-of-kirk-franklins-message/",
-     "published": "2026-12-20T14:35:38+00:00"
+     "title": "Transcript: Scott Gottlieb on \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
+     "summary": "The following is the transcript of the interview with Dr. Scott Gottlieb, who is on the boards of Pfizer and UnitedHealthCare, that aired on \"Face the Nation with Margaret Brennan\" on Dec. 20, 2026.",
+     "link": "https://www.cbsnews.com/news/scott-gottlieb-face-the-nation-transcript-12-20-2026/",
+     "published": "2026-12-20T17:43:33+00:00"
     }
    ]
   }
