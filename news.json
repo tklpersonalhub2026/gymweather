@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:15:59.430451+00:00",
+ "updated": "2026-12-21T01:21:09.168615+00:00",
  "sections": [
   {
    "key": "local",
@@ -85,10 +85,17 @@
    "items": [
     {
      "source": "Deseret News",
-     "title": "Faith is on display on Broadway’s biggest stage",
+     "title": "Original Danish translation of the Book of Mormon gets republished for 175th anniversary",
      "summary": "",
-     "link": "https://www.deseret.com/faith/2026/12/20/the-sound-of-music-broadway-revival-puts-faith-family-on-center-stage/",
-     "published": "2026-12-20T22:02:04+00:00"
+     "link": "https://www.deseret.com/faith/2026/12/20/church-news-original-danish-book-of-mormon-republished-for-anniversary/",
+     "published": "2026-12-21T00:16:28+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Historical religious diversity in Salt Lake City weaves rich tapestry of faith",
+     "summary": "Many faiths can trace their origins to the 1800s, just as The Church of Jesus Christ of Latter-day Saints.",
+     "link": "https://www.ksl.com/article/51652247/historical-religious-diversity-in-salt-lake-city-weaves-rich-tapestry-of-faith",
+     "published": "2026-12-20T15:12:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -98,18 +105,18 @@
      "published": "2026-12-20T13:06:37+00:00"
     },
     {
-     "source": "KSL",
-     "title": "Utah Museum of Contemporary Art plans final exhibition before demolition",
-     "summary": "After nearly 50 years in the heart of downtown Salt Lake City, the Utah Museum of Contemporary Art is preparing to say goodbye to its home with an unusual farewell.",
-     "link": "https://www.ksl.com/article/51653297/utah-museum-of-contemporary-art-plans-final-exhibition-before-demolition",
-     "published": "2026-12-20T13:06:00+00:00"
+     "source": "Deseret News",
+     "title": "Faith is on display on Broadway’s biggest stage",
+     "summary": "",
+     "link": "https://www.deseret.com/faith/2026/12/20/the-sound-of-music-broadway-revival-puts-faith-family-on-center-stage/",
+     "published": "2026-12-20T22:02:04+00:00"
     },
     {
-     "source": "Deseret News",
-     "title": "Opinion: How to make Christmas miserable for children — and you too",
-     "summary": "",
-     "link": "https://www.deseret.com/opinion/2026/12/20/making-christmas-miserable/",
-     "published": "2026-12-20T19:00:00+00:00"
+     "source": "KSL",
+     "title": "Utah cougar population could decline 90%, environmental group warns",
+     "summary": "The Center for Biological Diversity claims that Utah's mountain lion population could collapse as soon as 2029; wildlife authorities say they have \"no intent to eliminate cougars from the landscape.\"",
+     "link": "https://www.ksl.com/article/51652610/utah-cougar-population-could-decline-90-environmental-group-warns",
+     "published": "2026-12-20T14:33:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -119,18 +126,18 @@
      "published": "2026-12-20T13:05:00+00:00"
     },
     {
-     "source": "KSL",
-     "title": "A new rule bans sexual relations between US senators and staff",
-     "summary": "The Senate unanimously approved a rules change early Sunday that would prohibit sexual relations between senators and staff, the latest effort as Congress races to modernize its workplace policies in the aftermath of a…",
-     "link": "https://www.ksl.com/article/news/us/a-new-rule-bans-sexual-relations-between-us-senators-and-staff/51653333",
-     "published": "2026-12-20T12:02:00+00:00"
+     "source": "Deseret News",
+     "title": "Opinion: How to make Christmas miserable for children — and you too",
+     "summary": "",
+     "link": "https://www.deseret.com/opinion/2026/12/20/making-christmas-miserable/",
+     "published": "2026-12-20T19:00:00+00:00"
     },
     {
-     "source": "Deseret News",
-     "title": "Congress approves temporary spy powers renewal after Sen. Lee lifts objections",
-     "summary": "",
-     "link": "https://www.deseret.com/politics/2026/12/20/congress-renews-fisa-temporary/",
-     "published": "2026-12-20T16:26:50+00:00"
+     "source": "KSL",
+     "title": "Winter weather advisories issued for Utah ahead of another strong cold front",
+     "summary": "Utah is about to receive another large dose of winter just in time for the official start of the season.",
+     "link": "https://www.ksl.com/article/51653373/winter-weather-advisories-issued-for-utah-ahead-of-another-strong-cold-front",
+     "published": "2026-12-20T13:48:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -140,18 +147,11 @@
      "published": "2026-12-20T13:01:00+00:00"
     },
     {
-     "source": "KSL",
-     "title": "Why 2 Broadway stars have spent over a month in Utah",
-     "summary": "Although they're both Broadway actors with a slew of credits to their names, Matt Doyle and Arielle Jacobs only recently crossed paths for the first time ... in Utah.",
-     "link": "https://www.deseret.com/entertainment/2026/12/19/humbug-musical-matt-doyle-arielle-jacobs-uvu-utah/",
-     "published": "2026-12-20T11:26:19+00:00"
-    },
-    {
      "source": "Deseret News",
-     "title": "Deseret News archives: ‘It’s a Wonderful Life’ debuted way back in 1946",
+     "title": "Congress approves temporary spy powers renewal after Sen. Lee lifts objections",
      "summary": "",
-     "link": "https://www.deseret.com/utah/2024/12/20/deseret-news-archives-its-a-wonderful-life-debuted-in-1946/",
-     "published": "2026-12-20T15:04:21+00:00"
+     "link": "https://www.deseret.com/politics/2026/12/20/congress-renews-fisa-temporary/",
+     "published": "2026-12-20T16:26:50+00:00"
     }
    ]
   },
@@ -161,18 +161,39 @@
    "scope": "United States",
    "items": [
     {
+     "source": "CBS News",
+     "title": "\"Dunesday\" blockbuster showdown officially has a winner",
+     "summary": "The blockbuster showdown between \"Avengers: Doomsday\" and \"Dune: Part Three\" has a winner. Carter Evans has the details.",
+     "link": "https://www.cbsnews.com/video/dunesday-blockbuster-showdown-officially-winner/",
+     "published": "2026-12-21T01:05:39+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+     "summary": "The actor pleaded for AI guardrails on Saturday Night Live. On Sunday, a Washington Post-Ipsos poll found that 70% of Americans believe AI could lead to a doomsday event.",
+     "link": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+     "published": "2026-12-21T00:08:55+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "Why is Christmas celebrated on Dec. 25?",
+     "summary": "Many Christians celebrate Christmas on Dec. 25, although the Bible does not identify the date as Jesus' birthday, and some denominations observe the holiday in January.",
+     "link": "https://www.pbs.org/newshour/world/why-is-christmas-celebrated-on-dec-25",
+     "published": "2026-12-20T22:40:10+00:00"
+    },
+    {
+     "source": "CBS News",
+     "title": "Prospective homeowners finding \"huge gamechanger\" workarounds amid high mortgage rates",
+     "summary": "Historically, high mortgage rates have kept prospective homeowners on the sidelines, but some are finding success by opting to buy a fraction of a home. Akiko Fujita explains.",
+     "link": "https://www.cbsnews.com/video/prospective-homeowners-finding-huge-gamechanger-workarounds-amid-high-mortgage-rates/",
+     "published": "2026-12-21T00:56:21+00:00"
+    },
+    {
      "source": "PBS NewsHour",
      "title": "Fuel leak halts launch countdown for SpaceX's super-sized Starship",
      "summary": "The world's biggest and most powerful rocket was almost halfway fueled when leaking ground equipment at the Texas base automatically halted the countdown.",
      "link": "https://www.pbs.org/newshour/science/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship",
      "published": "2026-12-20T21:59:28+00:00"
-    },
-    {
-     "source": "CBS News",
-     "title": "Full transcript of \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
-     "summary": "On this \"Face the Nation with Margaret Brennan\" broadcast, Sens. John Kennedy and Bernie Sanders join Margaret Brennan.",
-     "link": "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-20-2026/",
-     "published": "2026-12-20T20:04:17+00:00"
     },
     {
      "source": "NPR",
@@ -182,18 +203,18 @@
      "published": "2026-12-20T17:02:00+00:00"
     },
     {
+     "source": "CBS News",
+     "title": "Songwriting keeps Olivia Rodrigo sane, she says",
+     "summary": "Here are some of the takeaways from our interview with singer Olivia Rodrigo during her \"Unraveled\" tour.",
+     "link": "https://www.cbsnews.com/news/olivia-rodrigo-takeaways-60-minutes/",
+     "published": "2026-12-21T00:32:34+00:00"
+    },
+    {
      "source": "PBS NewsHour",
      "title": "Water crisis in the Amazon tests Brazil's reliance on hydropower as data centers expand",
      "summary": "The tensions over how much water Belo Monte releases reflect a challenge facing Brazil and other countries as they look for ways to meet rising power demand — partially driven by data centers — while limiting…",
      "link": "https://www.pbs.org/newshour/science/water-crisis-in-the-amazon-tests-brazils-reliance-on-hydropower-as-data-centers-expand",
      "published": "2026-12-20T21:33:51+00:00"
-    },
-    {
-     "source": "CBS News",
-     "title": "Iran orders one-day government shutdown to save energy",
-     "summary": "The country, which is home to some of the world's largest gas reserves, has been grappling with gas and energy shortages in recent years — particularly in winter.",
-     "link": "https://www.cbsnews.com/news/iran-government-shutdown-save-energy-us-sanctions/",
-     "published": "2026-12-20T19:57:48+00:00"
     },
     {
      "source": "NPR",
@@ -203,32 +224,11 @@
      "published": "2026-12-20T15:23:20+00:00"
     },
     {
-     "source": "PBS NewsHour",
-     "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
-     "summary": "The trio of bills had wide bipartisan support in the Senate and passed without objection early Sunday. The House, which plans a brief session Monday, is expected to approve similar legislation.",
-     "link": "https://www.pbs.org/newshour/politics/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations",
-     "published": "2026-12-20T21:03:37+00:00"
-    },
-    {
      "source": "CBS News",
-     "title": "Face the Nation: Spanberger, Gottlieb, Johnson",
-     "summary": "Missed the second half of the show? Virginia Gov. Abigail Spanberger, former FDA commissioner Dr. Scott Gottlieb and Wisconsin Health Secretary Kirsten Johnson join.",
-     "link": "https://www.cbsnews.com/video/face-the-nation-spanberger-gottlieb-johnson/",
-     "published": "2026-12-20T19:43:36+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-     "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
-     "link": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-     "published": "2026-12-20T14:12:40+00:00"
-    },
-    {
-     "source": "PBS NewsHour",
-     "title": "Faster transfusions could save thousands of crash victims. Drones and refrigerated cars are helping",
-     "summary": "An analysis last year by the National Highway Traffic Safety Administration determined that 43% of all people killed in motor vehicle crashes were alive when medics got to the scene.",
-     "link": "https://www.pbs.org/newshour/health/faster-transfusions-could-save-thousands-of-crash-victims-drones-and-refrigerated-cars-are-helping",
-     "published": "2026-12-20T20:21:14+00:00"
+     "title": "60 Minutes Transcript: Olivia Rodrigo on songwriting, performing",
+     "summary": "Olivia Rodrigo, who spins her own heartache into chart-topping songs, breaks down how she wrote her newest Grammy-nominated album. She also describes her favorite part of every show on her sold-out tour.",
+     "link": "https://www.cbsnews.com/news/olivia-rodrigo-on-songwriting-performing-musical-inspirations-60-minutes-transcript/",
+     "published": "2026-12-21T00:32:33+00:00"
     }
    ]
   }
