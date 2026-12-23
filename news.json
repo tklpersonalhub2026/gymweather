@@ -1,11 +1,25 @@
 {
- "updated": "2026-12-23T10:46:58.005425+00:00",
+ "updated": "2026-12-23T17:37:41.155172+00:00",
  "sections": [
   {
    "key": "local",
    "title": "LOCAL",
    "scope": "Park City · Summit · Wasatch",
    "items": [
+    {
+     "source": "TownLift",
+     "title": "More than 432 acres of Ure Ranch permanently protected for public recreation",
+     "summary": "Future plans include hiking, mountain biking and equestrian trails while preserving wildlife habitat and the Kamas Valley’s agricultural heritage.",
+     "link": "https://townlift.com/2026/12/more-than-432-acres-of-ure-ranch-permanently-protected-for-public-recreation/",
+     "published": "2026-12-23T17:10:44+00:00"
+    },
+    {
+     "source": "Park Record",
+     "title": "Ridgelines: Tom’s 12 Days of Christmas",
+     "summary": "\"In a true Park City tradition, Santa arrived in our mountain town on the Town Lift last Saturday, a chairlift bedecked in holiday lights that warmed the heart of the community families gathered below.\" The post…",
+     "link": "https://www.parkrecord.com/2026/12/23/ridgelines-toms-12-days-of-christmas/",
+     "published": "2026-12-23T15:15:00+00:00"
+    },
     {
      "source": "KPCW",
      "title": "Park City Public Works Director Troy Dayley retires after 37 years",
@@ -14,18 +28,18 @@
      "published": "2026-12-23T01:06:24+00:00"
     },
     {
-     "source": "Park Record",
-     "title": "Obituary: James Hewitson",
-     "summary": "James Lee Hewitson, known to family and friends as Jim, was born on September 16, 1947, and passed away peacefully on December 15, 2026, after a long battle with Parkinsons Disease. Jim was born and raised in Park City…",
-     "link": "https://www.parkrecord.com/2026/12/22/obituary-james-hewitson/",
-     "published": "2026-12-23T00:18:41+00:00"
+     "source": "TownLift",
+     "title": "Park City School District explores future of dual language immersion program",
+     "summary": "A district steering committee is examining program models, with a recommendation expected before the school board this spring.",
+     "link": "https://townlift.com/2026/12/park-city-school-district-explores-future-of-dual-language-immersion-program/",
+     "published": "2026-12-23T16:09:34+00:00"
     },
     {
-     "source": "TownLift",
-     "title": "Former Summit County sheriff seeks to remove prosecutors in case tied to Kouri Richins trial",
-     "summary": "David Edmunds argues the Summit County Attorney’s Office has a conflict of interest in his felony obstruction of justice case.",
-     "link": "https://townlift.com/2026/12/former-summit-county-sheriff-seeks-to-remove-prosecutors-from-obstruction-case/",
-     "published": "2026-12-22T21:45:53+00:00"
+     "source": "Park Record",
+     "title": "Nation faces uncertainty and unknown unknowns",
+     "summary": "\"It has been famously postulated that there are known knowns, known unknowns, and unknown unknowns.\" The post Nation faces uncertainty and unknown unknowns appeared first on Park Record .",
+     "link": "https://www.parkrecord.com/2026/12/23/nation-faces-uncertainty-and-unknown-unknowns/",
+     "published": "2026-12-23T14:45:00+00:00"
     },
     {
      "source": "KPCW",
@@ -36,17 +50,17 @@
     },
     {
      "source": "Park Record",
-     "title": "The Outlook: Brrrr, it’s been a while since last this cold",
-     "summary": "Some of the coldest air we have seen in Utah in a couple of years is in place over Summit and Wasatch counties. This is thanks to a low-pressure system with Arctic origins that brought snow down to sea level around…",
-     "link": "https://www.parkrecord.com/2026/12/22/the-outlook-brrrr-its-been-a-while/",
-     "published": "2026-12-22T23:14:03+00:00"
+     "title": "Green Tips: What’s happening underneath our feet?",
+     "summary": "Incorporating permeable surfaces, clustering buildings near already established roads and retaining native vegetation are all simple ways to reduce impacts on groundwater. The post Green Tips: What’s happening…",
+     "link": "https://www.parkrecord.com/2026/12/23/green-tips-whats-happening-underneath-our-feet/",
+     "published": "2026-12-23T14:45:00+00:00"
     },
     {
      "source": "TownLift",
-     "title": "Park City Christmas events: Santa, torchlight parade and fireworks",
-     "summary": "PARK CITY, Utah — Christmas week brings a mix of holiday traditions and family activities to Park City and the Wasatch Back, with Santa making an appearance at Utah Olympic",
-     "link": "https://townlift.com/2026/12/christmas-week-in-park-city-brings-santa-torchlight-parades-and-holiday-events/",
-     "published": "2026-12-22T21:14:51+00:00"
+     "title": "Jobs of the week, Dec. 23",
+     "summary": "Check out this week’s jobs from local Park City employers, brought to you by the Park City Chamber of Commerce. Tannin Bar is seeking to hire a full-time host/hostess. This",
+     "link": "https://townlift.com/2026/12/jobs-of-the-week-dec-23/",
+     "published": "2026-12-23T13:03:06+00:00"
     },
     {
      "source": "KPCW",
@@ -57,24 +71,10 @@
     },
     {
      "source": "Park Record",
-     "title": "Park City inquires about possibilities for disputed Bonanza Park acreage",
-     "summary": "Parkites have an opportunity to consider a range of possibilities for the future of municipal acreage in Bonanza Park weeks after one proposal for the land was abandoned. The post Park City inquires about possibilities…",
-     "link": "https://www.parkrecord.com/2026/12/22/park-city-inquires-about-possibilities-for-disputed-bonanza-park-acreage/",
-     "published": "2026-12-22T22:30:00+00:00"
-    },
-    {
-     "source": "TownLift",
-     "title": "Judge denies Kouri Richins’ request for a new murder trial",
-     "summary": "Judge rejects claims of judicial bias and improper financial evidence, finding the defense failed to demonstrate that alleged errors affected the fairness of the trial.",
-     "link": "https://townlift.com/2026/12/judge-denies-kouri-richins-request-for-new-murder-trial/",
-     "published": "2026-12-22T20:13:33+00:00"
-    },
-    {
-     "source": "KPCW",
-     "title": "Financial analysts predict Alterra skier visit rebound after warm winter",
-     "summary": "Deer Valley's parent company saw a 20% drop in skier visits, according to a report by third-party financial analysts.",
-     "link": "https://www.kpcw.org/ski-resorts/2026-12-22/financial-analysts-predict-alterra-skier-visit-rebound-after-warm-winter",
-     "published": "2026-12-22T23:40:52+00:00"
+     "title": "Writers on the Range: Where are all the ponderosa trees?",
+     "summary": "\"For a lot of people who love forests, ponderosa trees of the Southwest always seem like old friends.\" The post Writers on the Range: Where are all the ponderosa trees? appeared first on Park Record .",
+     "link": "https://www.parkrecord.com/2026/12/23/writers-on-the-range-where-are-all-the-ponderosa-trees/",
+     "published": "2026-12-23T14:30:00+00:00"
     }
    ]
   },
@@ -84,74 +84,74 @@
    "scope": "Utah",
    "items": [
     {
-     "source": "Salt Lake Tribune",
-     "title": "Clint Eastwood, tough guy titan of Hollywood, dies at 96",
-     "summary": "Clint Eastwood, who rode a career arc from television cowboy and avatar of lone-wolf virility to Oscar-winning director of moody, deliberate probes of blood-red Americana, reigning for more than a half-century as a…",
-     "link": "https://www.sltrib.com/news/nation-world/2026/12/22/clint-eastwood-tough-guy-titan/",
-     "published": "2026-12-23T03:06:06+00:00"
-    },
-    {
      "source": "Deseret News",
-     "title": "Clint Eastwood, iconic movie star and Oscar-winning director, dies at 96",
+     "title": "Perspective: 5 reasons Latter-day Saints say the Book of Mormon has ancient origins",
      "summary": "",
-     "link": "https://www.deseret.com/entertainment/2026/12/22/clint-eastwood-iconic-movie-star-and-oscar-winning-director-dies-at-96/",
-     "published": "2026-12-23T02:44:38+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "Ogden Regional NICU gets special holiday visitor",
-     "summary": "Christmas came early Monday for some families at Ogden Regional Medical Center, when Santa paid a visit to the Neonatal Intensive Care Unit.",
-     "link": "https://www.ksl.com/article/51653713/ogden-regional-nicu-gets-special-holiday-visitor",
-     "published": "2026-12-22T22:29:00+00:00"
-    },
-    {
-     "source": "Deseret News",
-     "title": "Should Lake Powell be drained? Gov. Spencer Cox: ‘Over my dead body’",
-     "summary": "",
-     "link": "https://www.deseret.com/environment/2026/12/22/new-research-says-colorado-river-dams-have-become-the-master/",
-     "published": "2026-12-23T01:30:00+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "Utah audit questions costs of North Capitol Building project that soared to $314M",
-     "summary": "A state audit questions the final cost of the North Capitol Building, but the subjects of the audit have questions about its findings.",
-     "link": "https://www.ksl.com/article/51653677/utah-audit-questions-costs-of-north-capitol-building-project-that-soared-to-314m",
-     "published": "2026-12-22T22:04:00+00:00"
+     "link": "https://www.deseret.com/faith/2026/12/23/book-of-mormon-authorship/",
+     "published": "2026-12-23T17:20:29+00:00"
     },
     {
      "source": "Salt Lake Tribune",
-     "title": "Dreaming of a white Christmas? Here’s how much snow Salt Lake City got and what’s coming.",
-     "summary": "The Great Salt Lake helped fuel another round of snow showers Tuesday, and a weak storm could bring more on Christmas morning.",
-     "link": "https://www.sltrib.com/news/2026/12/22/utah-is-getting-snowy-start/",
-     "published": "2026-12-22T20:35:58+00:00"
-    },
-    {
-     "source": "Deseret News",
-     "title": "Episode 328: Elder Andersen on the spirit of service for America250",
-     "summary": "",
-     "link": "https://www.deseret.com/faith/2026/12/22/church-news-episode-328-elder-neil-l-andersen-new-york-america250-service-and-donations/",
-     "published": "2026-12-22T23:59:41+00:00"
+     "title": "Voices: A prankster used AI to pass my class. His experiment points to a growing threat.",
+     "summary": "“Educators like myself are adapting,” writes Amiee Flynn-Curran in an op/ed. “Nonetheless, I resent the AI industry for putting us in a position to do this labor.”",
+     "link": "https://www.sltrib.com/opinion/commentary/2026/12/23/voices-pranksters-ai-experiment/",
+     "published": "2026-12-23T13:05:00+00:00"
     },
     {
      "source": "KSL",
-     "title": "Where in the world is Jolly Saint Nick? A joint military operation in Colorado can tell you",
-     "summary": "Look up to the skies, but you'll have to be quick. Where in the world is Jolly Saint Nick?",
-     "link": "https://www.ksl.com/article/51653501/where-in-the-world-is-jolly-saint-nick-a-joint-military-operation-in-colorado-can-tell-you",
-     "published": "2026-12-22T21:37:00+00:00"
-    },
-    {
-     "source": "Salt Lake Tribune",
-     "title": "Bagley Cartoon: Rude Awakening",
-     "summary": "Check out Pat Bagley's latest cartoon: Rude Awakening",
-     "link": "https://www.sltrib.com/opinion/bagley/2026/12/22/bagley-cartoon-rude-awakening/",
-     "published": "2026-12-22T17:22:09+00:00"
+     "title": "Unborn child killed, mother critically injured while helping another driver on I-15 in Provo",
+     "summary": "A 21-year-old woman who was 8 months pregnant was hit by a vehicle on southbound I-15 near Provo while on her way home from a Christmas party late Tuesday.",
+     "link": "https://www.ksl.com/article/51654168/unborn-child-killed-mother-fights-for-life-after-provo-crash-en-route-home-from-christmas-party",
+     "published": "2026-12-23T10:03:39+00:00"
     },
     {
      "source": "Deseret News",
-     "title": "Opinion: Christmas was the beginning of a rescue mission",
+     "title": "Remembering talent we lost in 2026",
      "summary": "",
-     "link": "https://www.deseret.com/opinion/2026/12/22/christmas-as-a-rescue-mission/",
-     "published": "2026-12-22T21:58:30+00:00"
+     "link": "https://www.deseret.com/entertainment/2026/12/16/remembering-entertainment-and-celebrity-figures-who-died-in-2026/",
+     "published": "2026-12-23T17:00:15+00:00"
+    },
+    {
+     "source": "Salt Lake Tribune",
+     "title": "Letter: Who really thinks bringing radioactive waste into Utah is a good idea?",
+     "summary": "",
+     "link": "https://www.sltrib.com/opinion/letters/2026/12/23/letter-who-really-thinks-bringing/",
+     "published": "2026-12-23T13:01:00+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Holiday travel, winter weather put pressure on Utah's blood supply",
+     "summary": "A Utah Red Cross director shares how blood donors saved his life as the organization works to prevent a potential winter blood shortage.",
+     "link": "https://www.ksl.com/article/51653911/holiday-travel-winter-weather-put-pressure-on-utahs-blood-supply",
+     "published": "2026-12-23T09:23:00+00:00"
+    },
+    {
+     "source": "Deseret News",
+     "title": "Box Elder County data center plans focus of court hearing, but an immediate ruling isn’t likely",
+     "summary": "A hearing was held Tuesday in a lawsuit filed by foes trying to stall the controversial Box Elder County data center proposal, but the judge has yet to rule in the case.",
+     "link": "https://www.deseret.com/business/2026/12/23/delta-airlines-issues-travel-waivers-for-wednesday-thursday/",
+     "published": "2026-12-23T16:52:44+00:00"
+    },
+    {
+     "source": "Salt Lake Tribune",
+     "title": "Opinion: The most important murder case in America",
+     "summary": "",
+     "link": "https://www.sltrib.com/opinion/commentary/2026/12/23/opinion-most-important-murder-case/",
+     "published": "2026-12-23T13:01:00+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Fed's favored inflation measure shows prices climbed 3.8% in October",
+     "summary": "The Federal Reserve's favorite measure of inflation showed that prices were up 3.8% from a year earlier, above the central bank's 2% target but down from a 3.9% year-over-year increase in October.",
+     "link": "https://www.ksl.com/article/51654135/feds-favored-inflation-measure-shows-prices-climbed-38-in-october",
+     "published": "2026-12-23T08:38:00+00:00"
+    },
+    {
+     "source": "Deseret News",
+     "title": "Opinion: Politicos’ wishlist for Santa",
+     "summary": "",
+     "link": "https://www.deseret.com/opinion/2026/12/23/what-politicians-want-for-christmas-2026/",
+     "published": "2026-12-23T16:45:43+00:00"
     }
    ]
   },
@@ -161,74 +161,74 @@
    "scope": "United States",
    "items": [
     {
-     "source": "CBS News",
-     "title": "The U.S. is deporting detainees despite serious health risks",
-     "summary": "As the Trump administration has ramped up immigrant deportations, a KFF Health News investigation finds that officials are not caring for migrants before travel, putting them at risk of serious health complications in…",
-     "link": "https://www.cbsnews.com/news/ice-deportations-medical-care-investigation/",
-     "published": "2026-12-23T10:00:18+00:00"
-    },
-    {
      "source": "NPR",
-     "title": "Women are becoming grandmothers later. What that means for families",
-     "summary": "New research finds older grandmotherhood can mean less time to help care for grandkids and share family history. It's happening as more families rely on grandparents to avoid expensive childcare.",
-     "link": "https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare",
-     "published": "2026-12-23T10:00:00+00:00"
-    },
-    {
-     "source": "PBS NewsHour",
-     "title": "Clint Eastwood, 'Dirty Harry' actor and Oscar-winning director of 'Unforgiven,' has died at 96",
-     "summary": "Eastwood was the rare artist to leave indelible legacies on both sides of the camera.",
-     "link": "https://www.pbs.org/newshour/arts/clint-eastwood-dirty-harry-actor-and-oscar-winning-director-of-unforgiven-has-died-at-96",
-     "published": "2026-12-23T02:06:00+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
-     "summary": "A new survey finds most parents are uncomfortable with AI toys claiming to be their child's friend and confidante. Meanwhile, New York and California have already suspended sales of such toys.",
-     "link": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
-     "published": "2026-12-23T10:00:00+00:00"
+     "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
+     "summary": "Severe weather is complicating holiday travel, with blizzard conditions in the Midwest, a deadly tornado in Texas and heavy rain expected along the East Coast.",
+     "link": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+     "published": "2026-12-23T17:19:49+00:00"
     },
     {
      "source": "CBS News",
-     "title": "Rep. Raskin puts MAGA insiders on notice ahead of Dem probes",
-     "summary": "As Democrats prepare to take control of Congress in January, the incoming House Judiciary Committee chairman is gearing up to investigate \"all forms of public corruption.\"",
-     "link": "https://www.cbsnews.com/news/jamie-raskin-letters-trump-insiders-preserve-evidence-corruption-investigations/",
-     "published": "2026-12-23T09:46:16+00:00"
+     "title": "Russian missiles slam Ukraine hours before Christmas ceasefire",
+     "summary": "Russian overnight strikes across Ukraine killed at least 17 people and wounded dozens more, including an 8-year-old girl, authorities said.",
+     "link": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/",
+     "published": "2026-12-23T17:19:00+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "What's at stake as Israel's Eisenkot meets with Trump",
-     "summary": "Israel's newly elected prime minister met with President Donald Trump for their first face-to-face talks. It comes less than two weeks after Gadi Eisenkot took office. With Iran, Gaza and military aid on the agenda, the…",
-     "link": "https://www.pbs.org/newshour/show/israeli-prime-minister-visit",
-     "published": "2026-12-22T23:55:02+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
-     "summary": "Some Senate Democrats are asking the Government Accountability Office to review the integrity of U.S. jobs numbers, census data and other statistics after Trump officials cut staffing and surveys.",
-     "link": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
-     "published": "2026-12-23T10:00:00+00:00"
+     "title": "An hourslong Russian barrage ahead of a Christmas ceasefire kills 17 people in Ukraine",
+     "summary": "Ukrainian President Volodymyr Zelenskyy said on X that Russia fired a total of 36 ballistic missiles, 40 cruise and air-launched missiles and more than 240 attack drones in a sustained attack that began late Tuesday…",
+     "link": "https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine",
+     "published": "2026-12-23T16:58:24+00:00"
     },
     {
      "source": "CBS News",
-     "title": "2 killed in strike on alleged drug trafficking boat, Pentagon says",
-     "summary": "Tuesday's strike is the fourth time the U.S. military says it struck an alleged drug boat in the Caribbean.",
-     "link": "https://www.cbsnews.com/news/us-caribbean-drug-boat-strike-military/",
-     "published": "2026-12-23T09:38:46+00:00"
+     "title": "Used Cybertruck prices jump as Tesla prepares to end production",
+     "summary": "Buyers are anteing up for Cybertrucks now that Tesla is pulling the plug on the electric pickup in 2027.",
+     "link": "https://www.cbsnews.com/news/used-cybertruck-prices-jump-tesla-production-end/",
+     "published": "2026-12-23T17:07:38+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "News Wrap: Winter weather and storms make travel treacherous",
-     "summary": "In our news wrap Tuesday, a massive winter storm stretching from Arizona to the upper Midwest is pushing east and threatening holiday travel plans for millions, a federal judge has ordered the release of a woman…",
-     "link": "https://www.pbs.org/newshour/show/news-wrap-winter-weather-and-storms-make-travel-treacherous",
-     "published": "2026-12-22T23:50:16+00:00"
+     "title": "Blizzard conditions disrupt holiday travel in Midwest, while a tornado leaves 1 person dead in Texas",
+     "summary": "Holiday travelers across much of the Midwest and along the East Coast should brace for rainy, slippery and windy conditions over the next two days leading into Christmas Day.",
+     "link": "https://www.pbs.org/newshour/nation/blizzard-conditions-disrupt-holiday-travel-in-midwest-while-a-tornado-leaves-1-person-dead-in-texas",
+     "published": "2026-12-23T16:35:07+00:00"
     },
     {
      "source": "NPR",
-     "title": "Trump upended education in America. What can a new Congress do about it?",
-     "summary": "Here's what has happened to federal education policy in the last two years and what a Democratic Congress can — and in some cases can't — do about it.",
-     "link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
-     "published": "2026-12-23T10:00:00+00:00"
+     "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
+     "summary": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny.",
+     "link": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
+     "published": "2026-12-23T15:15:40+00:00"
+    },
+    {
+     "source": "CBS News",
+     "title": "As Money Moves ends, here's how to get more financial advice from Jill and Mark",
+     "summary": "Money Moves is ending, but you can still get jargon-free, judgment-free financial advice on the Jill on Money podcast.",
+     "link": "https://www.cbsnews.com/video/money-moves-ends-how-to-get-more-financial-advice/",
+     "published": "2026-12-23T17:00:04+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "From Arnold Schwarzenegger to Martin Scorsese, tributes pour in for Clint Eastwood",
+     "summary": "Here's how some of those who knew and admired the actor and Oscar-winning director are remembering him.",
+     "link": "https://www.pbs.org/newshour/arts/from-arnold-schwarzenegger-to-martin-scorsese-tributes-pour-in-for-clint-eastwood",
+     "published": "2026-12-23T16:19:28+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
+     "summary": "In a career that spanned seven decades, William Kennedy put his hometown of Albany, N.Y., on the literary map. The author of Legs and Ironweed said the strength of his writing was rooted in his city.",
+     "link": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
+     "published": "2026-12-23T15:06:47+00:00"
+    },
+    {
+     "source": "CBS News",
+     "title": "A timeline of the Karen Read case",
+     "summary": "Here's a look at how events have unfolded in the Karen Read case.",
+     "link": "https://www.cbsnews.com/news/karen-read-trial-timeline-john-okeefe/",
+     "published": "2026-12-23T16:21:57+00:00"
     }
    ]
   }
