@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:48:26.547777+00:00",
+ "updated": "2026-12-24T21:39:54.529277+00:00",
  "sections": [
   {
    "key": "local",
@@ -7,18 +7,39 @@
    "scope": "Park City · Summit · Wasatch",
    "items": [
     {
+     "source": "Park Record",
+     "title": "Wasatch High School junior earns $30,000 Air Force Academy scholarship",
+     "summary": "Nicholas “Cole” Johnson, a junior at Wasatch High School was accepted into the Air Force ROTC Flight Academy this month. He was one of just seven cadets accepted from Utah. The post Wasatch High School junior earns…",
+     "link": "https://www.parkrecord.com/2026/12/24/wasatch-county-high-school-junior-earns-30000-air-force-academy-scholarship/",
+     "published": "2026-12-24T21:30:00+00:00"
+    },
+    {
+     "source": "KPCW",
+     "title": "Save Our Canyons raises concerns over fuel pipeline that could cross Summit County",
+     "summary": "The conservation nonprofit wants HF Sinclair to expand its existing Pioneer Pipeline through Weber Canyon rather than build a new line that could cross protected watershed areas.",
+     "link": "https://www.kpcw.org/local-news/2026-12-24/save-our-canyons-raises-concerns-over-fuel-pipeline-that-could-cross-summit-county",
+     "published": "2026-12-24T21:15:07+00:00"
+    },
+    {
+     "source": "TownLift",
+     "title": "New Park City tavern opens at ParOne, near Deer Valley East",
+     "summary": "Jack’s Public House is now open, serving mountain-inspired fare, weekend brunch and après",
+     "link": "https://townlift.com/2026/12/new-park-city-tavern-opens-at-parone-near-deer-valley-east/",
+     "published": "2026-12-24T17:03:55+00:00"
+    },
+    {
+     "source": "Park Record",
+     "title": "Park City survey includes question about the future of Main Street core",
+     "summary": "Park City in the National Community Survey that was recently distributed included a question about the future of the Main Street core. The post Park City survey includes question about the future of Main Street core…",
+     "link": "https://www.parkrecord.com/2026/12/24/park-city-survey-includes-question-about-the-future-of-main-street-core/",
+     "published": "2026-12-24T21:30:00+00:00"
+    },
+    {
      "source": "TownLift",
      "title": "Utah declares measles outbreak “officially over” after 715 confirmed cases",
      "summary": "UTAH — Utah’s measles outbreak has officially ended after 715 confirmed cases statewide, but state health officials say vaccination rates remain below the level needed to prevent community spread. The",
      "link": "https://townlift.com/2026/12/utah-declares-measles-outbreak-officially-over-after-715-confirmed-cases/",
      "published": "2026-12-24T16:03:52+00:00"
-    },
-    {
-     "source": "Park Record",
-     "title": "High Valley Transit extends service hours on New Year’s Eve to discourage impaired driving",
-     "summary": "The Summit County Sheriff’s Office is encouraging New Year’s Eve partygoers to use public transportation to get home safely, with a temporary expansion of High Valley Transit’s hours providing service to those…",
-     "link": "https://www.parkrecord.com/2026/12/24/high-valley-transit-extends-service-hours-on-new-years-eve-to-discourage-impaired-driving/",
-     "published": "2026-12-24T16:00:00+00:00"
     },
     {
      "source": "KPCW",
@@ -29,10 +50,10 @@
     },
     {
      "source": "Park Record",
-     "title": "Ure Ranch will serve as East Side’s first county-owned recreation area",
-     "summary": "More than 400 acres previously designated for residential development in the Kamas Valley have been preserved in perpetuity for recreation and conservation as part of the county’s Ure Ranch project. The post Ure Ranch…",
-     "link": "https://www.parkrecord.com/2026/12/23/ure-ranch-will-serve-as-east-sides-first-county-owned-recreation-area/",
-     "published": "2026-12-24T00:09:27+00:00"
+     "title": "Wasatch Back has highest percentage of adults with college degrees in Utah, study finds",
+     "summary": "A new analysis of education levels shows Summit and Wasatch counties have the highest percentage of adults with a bachelor’s degree in Utah, but local officials say those numbers stem from a large volume of…",
+     "link": "https://www.parkrecord.com/2026/12/24/wasatch-back-has-highest-percentage-of-adults-with-college-degrees-in-utah-study-finds/",
+     "published": "2026-12-24T21:00:00+00:00"
     },
     {
      "source": "TownLift",
@@ -50,31 +71,10 @@
     },
     {
      "source": "Park Record",
-     "title": "Park City lodging projections show steep declines during Sundance dates",
-     "summary": "The Sundance Film Festival is not returning to Park City in January. An early reading of the lodging industry highlights the impact, as the cast of filmmakers, studio executives, film lovers and celebrity gawkers…",
-     "link": "https://www.parkrecord.com/2026/12/23/park-city-lodging-projections-show-steep-declines-during-sundance-dates/",
-     "published": "2026-12-23T23:45:00+00:00"
-    },
-    {
-     "source": "TownLift",
-     "title": "Documents show developer could be both builder and bondholder in MIDA’s stalled $450 million bond plan",
-     "summary": "Draft documents line up developer Extell to buy up to $450 million in bonds with construction receipts instead of cash. The money could go to land, ski equipment, shops and restaurants. No new bonds have been issued yet.",
-     "link": "https://townlift.com/2026/12/the-developer-builds-it-bills-for-it-then-could-collect-up-to-12-interest-inside-midas-450-million-bond-plan/",
-     "published": "2026-12-23T21:56:41+00:00"
-    },
-    {
-     "source": "KPCW",
-     "title": "Snowmaking pushes Park City to a winter water production record",
-     "summary": "Park City produced nearly 10 million gallons of water on Dec. 10 as ski resorts ramped up snowmaking. A new pipeline helped meet demand at Canyons Village.",
-     "link": "https://www.kpcw.org/local-news/2026-12-23/snowmaking-pushes-park-city-to-a-winter-water-production-record",
-     "published": "2026-12-23T21:45:00+00:00"
-    },
-    {
-     "source": "Park Record",
-     "title": "Soldier Hollow Nordic Center opens tubing, skiing with more snow in the forecast",
-     "summary": "With a healthy dose of snow received this week in Wasatch County and more to come in the forecast, Soldier Hollow Nordic Center is looking forward to a new year of wintertime excursions for locals and visitors alike.…",
-     "link": "https://www.parkrecord.com/2026/12/23/soldier-hollow-nordic-center-opens-tubing-skiing-with-more-snow-in-the-forecast/",
-     "published": "2026-12-23T23:29:36+00:00"
+     "title": "Park City-based photographer finds the mood of ‘Dreamy Park City’",
+     "summary": "Park City-based fine-art photographer enjoys capturing moody images. The post Park City-based photographer finds the mood of ‘Dreamy Park City’ appeared first on Park Record .",
+     "link": "https://www.parkrecord.com/2026/12/24/park-city-based-photographer-finds-the-mood-of-dreamy-park-city/",
+     "published": "2026-12-24T20:45:00+00:00"
     }
    ]
   },
@@ -85,10 +85,17 @@
    "items": [
     {
      "source": "Deseret News",
-     "title": "Opinion: George Washington crossing the Delaware is a portrait of pluralism",
+     "title": "Opinion: Christmas is overrated",
      "summary": "",
-     "link": "https://www.deseret.com/opinion/2026/12/24/crossing-the-delaware-anniversary/",
-     "published": "2026-12-24T16:00:00+00:00"
+     "link": "https://www.deseret.com/opinion/2026/12/25/christmas-is-overrated/",
+     "published": "2026-12-24T21:00:00+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Elk sightings delight visitors at Hardware sleigh rides",
+     "summary": "Patrons and workers at the Hardware wildlife management area in Blacksmith Fork Canyon say the winter wonderland of snow and feeding elk has returned after a very dry and dismal 2025 season.",
+     "link": "https://www.ksl.com/article/51653726/elk-sightings-delight-visitors-at-hardware-sleigh-rides",
+     "published": "2026-12-24T14:29:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -98,18 +105,18 @@
      "published": "2026-12-24T13:05:00+00:00"
     },
     {
-     "source": "KSL",
-     "title": "Boy killed in crash after swerving to miss deer, police say",
-     "summary": "A teenage boy was killed in a car crash on U.S. 89 on Tuesday after police said he likely swerved to avoid a deer near Kanab.",
-     "link": "https://www.ksl.com/article/51654409/boy-killed-in-crash-after-swerving-to-miss-deer-police-say",
-     "published": "2026-12-24T09:33:31+00:00"
+     "source": "Deseret News",
+     "title": "Opinion: A Savior for the rich and poor alike",
+     "summary": "",
+     "link": "https://www.deseret.com/opinion/2026/12/25/jesus-christ-crosses-divides-of-rich-and-poor/",
+     "published": "2026-12-24T18:07:35+00:00"
     },
     {
-     "source": "Deseret News",
-     "title": "Deseret News archives: Christmas truce of 1914 lives on in lore, lessons today",
-     "summary": "",
-     "link": "https://www.deseret.com/utah/2024/12/24/deseret-news-archives-christmas-truce-of-1914-lives-on-in-lore-lessons-learned/",
-     "published": "2026-12-24T15:58:39+00:00"
+     "source": "KSL",
+     "title": "Man offered money for food, gas spends $45K on dirt bikes, truck wheels, police say",
+     "summary": "A man is charged in Utah County with making about $45,000 in unauthorized purchases on a bank card given to him to buy food and gas.",
+     "link": "https://www.ksl.com/article/51653874/man-offered-money-for-food-gas-spends-45k-on-dirt-bikes-truck-wheels-police-say",
+     "published": "2026-12-24T13:46:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -119,39 +126,32 @@
      "published": "2026-12-24T13:01:00+00:00"
     },
     {
-     "source": "KSL",
-     "title": "Astronauts step out for a Christmas Eve spacewalk days after critical ISS system failure",
-     "summary": "Two astronauts are conducting an urgent spacewalk Thursday to help replace a failed cooling loop on the exterior of the International Space Station.",
-     "link": "https://www.ksl.com/article/51654346/astronauts-step-out-for-a-christmas-eve-spacewalk-days-after-critical-iss-system-failure",
-     "published": "2026-12-24T09:13:00+00:00"
+     "source": "Deseret News",
+     "title": "Opinion: George Washington crossing the Delaware is a portrait of pluralism",
+     "summary": "",
+     "link": "https://www.deseret.com/opinion/2026/12/24/crossing-the-delaware-anniversary/",
+     "published": "2026-12-24T16:00:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
-     "title": "Mitt Romney’s strange political moment with Clint Eastwood",
-     "summary": "Pull up a chair, and we'll tell you about actor Clint Eastwood's strange act at the Republican National Convention in 2012, when Mitt Romney secured his party's nomination for president.",
-     "link": "https://www.sltrib.com/news/2026/12/24/how-clint-eastwoods-improv-act/",
+     "title": "Letter: Covering the LDS Church, Gordon Monson treats anonymous whispers as insight. How is that OK?",
+     "summary": "",
+     "link": "https://www.sltrib.com/opinion/letters/2026/12/24/letter-covering-lds-church-gordon/",
      "published": "2026-12-24T13:00:01+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Utah man encourages old-fashioned type of Christmas with typewriters",
+     "summary": "Reed Sherman has been spending a lot of his time buying, selling and learning how to fix typewriters.",
+     "link": "https://www.ksl.com/article/51653992/utah-man-encourages-old-fashioned-type-of-christmas-with-typewriters",
+     "published": "2026-12-24T12:57:00+00:00"
     },
     {
      "source": "Deseret News",
-     "title": "Opinion: How the federal government got into the business of Santa surveillance",
+     "title": "Deseret News archives: Christmas truce of 1914 lives on in lore, lessons today",
      "summary": "",
-     "link": "https://www.deseret.com/opinion/2026/12/24/opinion-how-the-federal-government-got-into-the-business-of-santa-surveillance/",
-     "published": "2026-12-24T11:00:01+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "This Utah ski resort will let 200 people ski free on Christmas Day. But there's a catch",
-     "summary": "Brighton Ski Resort continues its annual Santa Skis Free event this year, where the first 200 people dressed in head-to-toe costumes will be admitted for a free day on the greatest snow on Earth.",
-     "link": "https://www.ksl.com/article/51654310/this-utah-ski-resort-will-let-200-people-ski-free-on-christmas-day-but-theres-a-catch",
-     "published": "2026-12-24T08:32:00+00:00"
-    },
-    {
-     "source": "Salt Lake Tribune",
-     "title": "Bask in the crackle of a record in this cozy Utah spot that finds its roots in Japan",
-     "summary": "Sink into a plush seat and let the sounds wash over you while getting the stories behind the music.",
-     "link": "https://www.sltrib.com/artsliving/2026/12/24/b-side-hifi-listening-room-provo/",
-     "published": "2026-12-24T13:00:01+00:00"
+     "link": "https://www.deseret.com/utah/2024/12/24/deseret-news-archives-christmas-truce-of-1914-lives-on-in-lore-lessons-learned/",
+     "published": "2026-12-24T15:58:39+00:00"
     }
    ]
   },
@@ -165,14 +165,56 @@
      "title": "Investors feel holiday cheer, but how long will the good times last?",
      "summary": "Stocks are gaining ground heading into 2027 after months of turbulence. Yet a range of risks could dampen investor sentiment next year, according to Wall Street analysts.",
      "link": "https://www.cbsnews.com/news/2027-stock-market-forecast-ai-risks/",
-     "published": "2026-12-24T16:44:02+00:00"
+     "published": "2026-12-24T21:36:23+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+     "summary": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
+     "link": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+     "published": "2026-12-24T21:27:24+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "Winter weather and heavy rain threaten Christmas Eve travels across eastern U.S.",
-     "summary": "Flight delays also were expected to persist across the eastern U.S. after thousands of delays Wednesday.",
-     "link": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s",
-     "published": "2026-12-24T15:51:20+00:00"
+     "title": "U.S. military will support immigration enforcement with planes and National Guard troops, AP reports",
+     "summary": "The agreement follows a deal made in September in which the Pentagon approved the use of up to 5,000 National Guard troops to provide administrative and processing support at Immigration and Customs Enforcement…",
+     "link": "https://www.pbs.org/newshour/nation/u-s-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-ap-reports",
+     "published": "2026-12-24T21:14:30+00:00"
+    },
+    {
+     "source": "CBS News",
+     "title": "Megaspeed to face criminal charges in Singapore",
+     "summary": "Singapore authorities are set to charge cloud computing company Megaspeed, a former Nvidia customer, with violating domestic anti-corruption law.",
+     "link": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/",
+     "published": "2026-12-24T21:32:15+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated",
+     "summary": "The judge stated that the government violated Mendoza's rights by not providing notice and a hearing before detaining him.",
+     "link": "https://www.pbs.org/newshour/nation/judge-rules-man-arrested-by-ice-at-seattle-tacoma-airport-had-rights-violated",
+     "published": "2026-12-24T21:04:50+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+     "summary": "Expanding sewer capacity is costly and time consuming. But smaller fixes, like raised steps at subway entrances, sidewalk rain gardens and a rake in the right hands can make a difference.",
+     "link": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+     "published": "2026-12-24T19:39:49+00:00"
+    },
+    {
+     "source": "CBS News",
+     "title": "Ford sued by families of students who died due to carbon monoxide leak",
+     "summary": "The lawsuits follow a major recall Ford announced earlier this month of more than 700,000 vehicles due to the risk of a carbon monoxide leak.",
+     "link": "https://www.cbsnews.com/news/ford-bronco-carbon-monoxide-lawsuits-recall/",
+     "published": "2026-12-24T21:29:35+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
+     "summary": "Trump told NBC News he planned to sign a bipartisan bill passed by Congress that curbs the export of advanced computer chips to countries such as China.",
+     "link": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
+     "published": "2026-12-24T19:51:30+00:00"
     },
     {
      "source": "NPR",
@@ -183,52 +225,10 @@
     },
     {
      "source": "CBS News",
-     "title": "Urgent Christmas Eve spacewalk begins space station repair",
-     "summary": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete.",
-     "link": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
-     "published": "2026-12-24T16:23:55+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-     "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
-     "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-     "published": "2026-12-24T11:30:18+00:00"
-    },
-    {
-     "source": "PBS NewsHour",
-     "title": "Russia bombards Ukraine ahead of Christmas ceasefire",
-     "summary": "Russia and Ukraine appear to have begun a brief Christmas ceasefire. But not before Moscow launched waves of deadly strikes hours earlier, including in the capital. Drones and ballistic missiles thundered across the…",
-     "link": "https://www.pbs.org/newshour/show/russia-bombards-ukraine-ahead-of-christmas-ceasefire",
-     "published": "2026-12-23T23:50:00+00:00"
-    },
-    {
-     "source": "CBS News",
-     "title": "EPA sensors likely missed Iowa lead azide plume, scientists say",
-     "summary": "Former federal government scientists believe EPA sensors likely missed the Iowa lead azide plume after munitions were detonated, especially since the plane built to track it was grounded.",
-     "link": "https://www.cbsnews.com/news/scientists-question-epa-sensor-placement-iowa-lead-azide-detonation/",
-     "published": "2026-12-24T15:48:14+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-     "summary": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
-     "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-     "published": "2026-12-24T11:13:06+00:00"
-    },
-    {
-     "source": "PBS NewsHour",
-     "title": "News Wrap: Pakistan launches deadly airstrikes on Afghanistan",
-     "summary": "In our news wrap Wednesday, Pakistan launched airstrikes into neighboring Afghanistan, killing at least a dozen people, according to the Taliban government; a powerful storm system is disrupting travel across much of…",
-     "link": "https://www.pbs.org/newshour/show/news-wrap-pakistan-launches-deadly-airstrikes-on-afghanistan",
-     "published": "2026-12-23T23:45:46+00:00"
-    },
-    {
-     "source": "CBS News",
-     "title": "Ukraine and Russia accuse each other of violating holiday truce",
-     "summary": "Russia and Ukraine agreed to a U.S.-brokered series of three 48-hour ceasefires over the Catholic and Orthodox Christmas and New Year period.",
-     "link": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
-     "published": "2026-12-24T15:27:00+00:00"
+     "title": "In Nazareth, Christmas and a new Israeli government bring some hope",
+     "summary": "Nazareth, where Jesus is believed to have grown up, hosts a traditional Christmas market where the local Arab Christian community, along with their Muslim and Jewish neighbors, gathers with their families to enjoy the…",
+     "link": "https://www.cbsnews.com/news/nazareth-christmas-israel-new-government-hope/",
+     "published": "2026-12-24T21:03:51+00:00"
     }
    ]
   }
