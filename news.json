@@ -1,11 +1,32 @@
 {
- "updated": "2026-12-24T09:30:03.598751+00:00",
+ "updated": "2026-12-24T16:48:26.547777+00:00",
  "sections": [
   {
    "key": "local",
    "title": "LOCAL",
    "scope": "Park City · Summit · Wasatch",
    "items": [
+    {
+     "source": "TownLift",
+     "title": "Utah declares measles outbreak “officially over” after 715 confirmed cases",
+     "summary": "UTAH — Utah’s measles outbreak has officially ended after 715 confirmed cases statewide, but state health officials say vaccination rates remain below the level needed to prevent community spread. The",
+     "link": "https://townlift.com/2026/12/utah-declares-measles-outbreak-officially-over-after-715-confirmed-cases/",
+     "published": "2026-12-24T16:03:52+00:00"
+    },
+    {
+     "source": "Park Record",
+     "title": "High Valley Transit extends service hours on New Year’s Eve to discourage impaired driving",
+     "summary": "The Summit County Sheriff’s Office is encouraging New Year’s Eve partygoers to use public transportation to get home safely, with a temporary expansion of High Valley Transit’s hours providing service to those…",
+     "link": "https://www.parkrecord.com/2026/12/24/high-valley-transit-extends-service-hours-on-new-years-eve-to-discourage-impaired-driving/",
+     "published": "2026-12-24T16:00:00+00:00"
+    },
+    {
+     "source": "KPCW",
+     "title": "Alleged Wasatch County road rage shooter reaches tentative plea deal weeks before trial",
+     "summary": "The exact details and terms of the plea are not public, but it would allow DeBoer to avoid next month's trial.",
+     "link": "https://www.kpcw.org/wasatch-county/2026-12-23/alleged-wasatch-county-road-rage-shooter-reaches-tentative-plea-deal-weeks-before-trial",
+     "published": "2026-12-23T22:34:17+00:00"
+    },
     {
      "source": "Park Record",
      "title": "Ure Ranch will serve as East Side’s first county-owned recreation area",
@@ -22,10 +43,10 @@
     },
     {
      "source": "KPCW",
-     "title": "Alleged Wasatch County road rage shooter reaches tentative plea deal weeks before trial",
-     "summary": "The exact details and terms of the plea are not public, but it would allow DeBoer to avoid next month's trial.",
-     "link": "https://www.kpcw.org/wasatch-county/2026-12-23/alleged-wasatch-county-road-rage-shooter-reaches-tentative-plea-deal-weeks-before-trial",
-     "published": "2026-12-23T22:34:17+00:00"
+     "title": "Small but mighty: Park City’s sidewalk plow is ‘Scoop Dogg’",
+     "summary": "The SW50's dog decal is inspired by Hank, the retiring public works director's cocker spaniel.",
+     "link": "https://www.kpcw.org/park-city/2026-12-23/small-but-mighty-park-citys-sidewalk-plow-is-scoop-dogg",
+     "published": "2026-12-23T21:47:12+00:00"
     },
     {
      "source": "Park Record",
@@ -43,10 +64,10 @@
     },
     {
      "source": "KPCW",
-     "title": "Small but mighty: Park City’s sidewalk plow is ‘Scoop Dogg’",
-     "summary": "The SW50's dog decal is inspired by Hank, the retiring public works director's cocker spaniel.",
-     "link": "https://www.kpcw.org/park-city/2026-12-23/small-but-mighty-park-citys-sidewalk-plow-is-scoop-dogg",
-     "published": "2026-12-23T21:47:12+00:00"
+     "title": "Snowmaking pushes Park City to a winter water production record",
+     "summary": "Park City produced nearly 10 million gallons of water on Dec. 10 as ski resorts ramped up snowmaking. A new pipeline helped meet demand at Canyons Village.",
+     "link": "https://www.kpcw.org/local-news/2026-12-23/snowmaking-pushes-park-city-to-a-winter-water-production-record",
+     "published": "2026-12-23T21:45:00+00:00"
     },
     {
      "source": "Park Record",
@@ -54,27 +75,6 @@
      "summary": "With a healthy dose of snow received this week in Wasatch County and more to come in the forecast, Soldier Hollow Nordic Center is looking forward to a new year of wintertime excursions for locals and visitors alike.…",
      "link": "https://www.parkrecord.com/2026/12/23/soldier-hollow-nordic-center-opens-tubing-skiing-with-more-snow-in-the-forecast/",
      "published": "2026-12-23T23:29:36+00:00"
-    },
-    {
-     "source": "KPCW",
-     "title": "Snowmaking pushes Park City to a winter water production record",
-     "summary": "Park City produced nearly 10 million gallons of water on Dec. 10 as ski resorts ramped up snowmaking. A new pipeline helped meet demand at Canyons Village.",
-     "link": "https://www.kpcw.org/local-news/2026-12-23/snowmaking-pushes-park-city-to-a-winter-water-production-record",
-     "published": "2026-12-23T21:45:00+00:00"
-    },
-    {
-     "source": "TownLift",
-     "title": "Stranded snowmobiler assisted near Mirror Lake Highway",
-     "summary": "The Dec. 19 incident marks the second time in a week snowmobilers in the western Uintas requested emergency assistance through text-to-911.",
-     "link": "https://townlift.com/2026/12/stranded-snowmobiler-assisted-near-mirror-lake-highway/",
-     "published": "2026-12-23T21:34:19+00:00"
-    },
-    {
-     "source": "Park Record",
-     "title": "Capital Group’s likely backing of activist investor’s nominee ratchets up pressure on Vail Resorts CEO",
-     "summary": "Capital won’t be shy about suggesting changes, questioning strategies like the Epic Experience, pressuring Vail Reorts CEO Katz to roll out a platform to attract younger riders or expressing disappointment when they…",
-     "link": "https://www.parkrecord.com/2026/12/23/capital-groups-likely-backing-of-activist-investors-nominee-ratchets-up-pressure-on-vail-resorts-ceo/",
-     "published": "2026-12-23T22:48:01+00:00"
     }
    ]
   },
@@ -85,73 +85,73 @@
    "items": [
     {
      "source": "Deseret News",
-     "title": "Church of Jesus Christ leaders call for peace and kindness this Christmas",
+     "title": "Opinion: George Washington crossing the Delaware is a portrait of pluralism",
      "summary": "",
-     "link": "https://www.deseret.com/faith/2026/12/23/church-of-jesus-christ-leaders-share-christmas-messages/",
-     "published": "2026-12-24T02:56:57+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "Unborn child killed, mother critically injured while helping another driver on I-15 in Provo",
-     "summary": "A 21-year-old woman who was 8 months pregnant was hit by a vehicle on southbound I-15 near Provo while on her way home from a Christmas party late Tuesday.",
-     "link": "https://www.ksl.com/article/51654168/unborn-child-killed-mother-fights-for-life-after-provo-crash-en-route-home-from-christmas-party",
-     "published": "2026-12-23T22:30:09+00:00"
+     "link": "https://www.deseret.com/opinion/2026/12/24/crossing-the-delaware-anniversary/",
+     "published": "2026-12-24T16:00:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
-     "title": "LDS Church announces the deaths of three missionaries",
-     "summary": "The LDS Church has publicly reported eight missionary deaths this year.",
-     "link": "https://www.sltrib.com/religion/2026/12/23/lds-church-three-missionaries-have/",
-     "published": "2026-12-23T18:17:47+00:00"
-    },
-    {
-     "source": "Deseret News",
-     "title": "120 million people will listen when a famous choir debuts a new carol on Christmas Eve",
-     "summary": "",
-     "link": "https://www.deseret.com/faith/2026/12/23/new-christmas-carol-arranged-mack-wilberg-kings-college-choir/",
-     "published": "2026-12-24T02:43:47+00:00"
+     "title": "Voices: Here are the 7 ways Utah women will reshape our state in 2027",
+     "summary": "“Strengthening women is not a departure from strengthening families,” Susan R. Madsen writes in an op-ed. “It is part of how we do it.”",
+     "link": "https://www.sltrib.com/opinion/commentary/2026/12/23/voices-7-ways-utah-women-will/",
+     "published": "2026-12-24T13:05:00+00:00"
     },
     {
      "source": "KSL",
-     "title": "California man pleads guilty to role in Utah Ponzi scheme",
-     "summary": "A man from California pleaded guilty in Utah federal court this month for his role in a $23 million fraud scheme.",
-     "link": "https://www.ksl.com/article/51654282/california-man-pleads-guilty-to-role-in-utah-ponzi-scheme",
-     "published": "2026-12-23T22:24:00+00:00"
-    },
-    {
-     "source": "Salt Lake Tribune",
-     "title": "Voices: A prankster used AI to pass my class. His experiment points to a growing threat.",
-     "summary": "“Educators like myself are adapting,” writes Amiee Flynn-Curran in an op/ed. “Nonetheless, I resent the AI industry for putting us in a position to do this labor.”",
-     "link": "https://www.sltrib.com/opinion/commentary/2026/12/23/voices-pranksters-ai-experiment/",
-     "published": "2026-12-23T13:05:00+00:00"
+     "title": "Boy killed in crash after swerving to miss deer, police say",
+     "summary": "A teenage boy was killed in a car crash on U.S. 89 on Tuesday after police said he likely swerved to avoid a deer near Kanab.",
+     "link": "https://www.ksl.com/article/51654409/boy-killed-in-crash-after-swerving-to-miss-deer-police-say",
+     "published": "2026-12-24T09:33:31+00:00"
     },
     {
      "source": "Deseret News",
-     "title": "These 2 states just made Santa’s Christmas Eve route a little easier",
+     "title": "Deseret News archives: Christmas truce of 1914 lives on in lore, lessons today",
      "summary": "",
-     "link": "https://www.deseret.com/family/2026/12/23/these-two-western-states-made-the-top-of-santas-list/",
-     "published": "2026-12-24T02:11:50+00:00"
+     "link": "https://www.deseret.com/utah/2024/12/24/deseret-news-archives-christmas-truce-of-1914-lives-on-in-lore-lessons-learned/",
+     "published": "2026-12-24T15:58:39+00:00"
+    },
+    {
+     "source": "Salt Lake Tribune",
+     "title": "Letter: Support the Salt Lake City’s Expanding Housing Options initiative. Every month of delay is another family priced out.",
+     "summary": "",
+     "link": "https://www.sltrib.com/opinion/letters/2026/12/24/letter-support-salt-lake-citys/",
+     "published": "2026-12-24T13:01:00+00:00"
     },
     {
      "source": "KSL",
-     "title": "Utah community brings Christmas joy to more than 500 children in foster care",
-     "summary": "Raise the Future's Sub for Santa program connects children and young adults with donors across the state. Their donations are delivered statewide, just in time for Christmas morning.",
-     "link": "https://www.ksl.com/article/51653431/utah-community-brings-christmas-joy-to-more-than-500-children-in-foster-care",
-     "published": "2026-12-23T22:02:00+00:00"
+     "title": "Astronauts step out for a Christmas Eve spacewalk days after critical ISS system failure",
+     "summary": "Two astronauts are conducting an urgent spacewalk Thursday to help replace a failed cooling loop on the exterior of the International Space Station.",
+     "link": "https://www.ksl.com/article/51654346/astronauts-step-out-for-a-christmas-eve-spacewalk-days-after-critical-iss-system-failure",
+     "published": "2026-12-24T09:13:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
-     "title": "Letter: Who really thinks bringing radioactive waste into Utah is a good idea?",
-     "summary": "",
-     "link": "https://www.sltrib.com/opinion/letters/2026/12/23/letter-who-really-thinks-bringing/",
-     "published": "2026-12-23T13:01:00+00:00"
+     "title": "Mitt Romney’s strange political moment with Clint Eastwood",
+     "summary": "Pull up a chair, and we'll tell you about actor Clint Eastwood's strange act at the Republican National Convention in 2012, when Mitt Romney secured his party's nomination for president.",
+     "link": "https://www.sltrib.com/news/2026/12/24/how-clint-eastwoods-improv-act/",
+     "published": "2026-12-24T13:00:01+00:00"
     },
     {
      "source": "Deseret News",
-     "title": "Utah health leaders launch coalition in response to legislative Medicaid budget shortfall",
-     "summary": "Leaders in Utah's health sector are forming a coalition ahead of the 2027 Legislative session to advocate for the 300,000 Utahns who rely on Medicaid for health care.",
-     "link": "https://www.deseret.com/utah/2026/12/23/utah-health-leaders-launch-coalition-in-response-to-legislative-medicaid-budget-shortfall/",
-     "published": "2026-12-23T22:40:19+00:00"
+     "title": "Opinion: How the federal government got into the business of Santa surveillance",
+     "summary": "",
+     "link": "https://www.deseret.com/opinion/2026/12/24/opinion-how-the-federal-government-got-into-the-business-of-santa-surveillance/",
+     "published": "2026-12-24T11:00:01+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "This Utah ski resort will let 200 people ski free on Christmas Day. But there's a catch",
+     "summary": "Brighton Ski Resort continues its annual Santa Skis Free event this year, where the first 200 people dressed in head-to-toe costumes will be admitted for a free day on the greatest snow on Earth.",
+     "link": "https://www.ksl.com/article/51654310/this-utah-ski-resort-will-let-200-people-ski-free-on-christmas-day-but-theres-a-catch",
+     "published": "2026-12-24T08:32:00+00:00"
+    },
+    {
+     "source": "Salt Lake Tribune",
+     "title": "Bask in the crackle of a record in this cozy Utah spot that finds its roots in Japan",
+     "summary": "Sink into a plush seat and let the sounds wash over you while getting the stories behind the music.",
+     "link": "https://www.sltrib.com/artsliving/2026/12/24/b-side-hifi-listening-room-provo/",
+     "published": "2026-12-24T13:00:01+00:00"
     }
    ]
   },
@@ -161,18 +161,39 @@
    "scope": "United States",
    "items": [
     {
+     "source": "CBS News",
+     "title": "Investors feel holiday cheer, but how long will the good times last?",
+     "summary": "Stocks are gaining ground heading into 2027 after months of turbulence. Yet a range of risks could dampen investor sentiment next year, according to Wall Street analysts.",
+     "link": "https://www.cbsnews.com/news/2027-stock-market-forecast-ai-risks/",
+     "published": "2026-12-24T16:44:02+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "Winter weather and heavy rain threaten Christmas Eve travels across eastern U.S.",
+     "summary": "Flight delays also were expected to persist across the eastern U.S. after thousands of delays Wednesday.",
+     "link": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s",
+     "published": "2026-12-24T15:51:20+00:00"
+    },
+    {
      "source": "NPR",
-     "title": "Diesel falls below $5 a gallon for the first time in months",
-     "summary": "The price of diesel hit an all-time high in September, driven up by the wars in Iran and Ukraine. What's bringing the price down now?",
-     "link": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
-     "published": "2026-12-24T08:43:50+00:00"
+     "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+     "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
+     "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+     "published": "2026-12-24T14:40:34+00:00"
     },
     {
      "source": "CBS News",
-     "title": "ICE fires officer who fatally shot man in Maine",
-     "summary": "ICE has fired the deportation officer who fatally shot a Colombian immigrant in Maine this summer, citing other alleged violations, two Department of Homeland Security officials tell CBS News.",
-     "link": "https://www.cbsnews.com/news/ice-fires-officer-fatal-shooting-maine/",
-     "published": "2026-12-24T05:37:51+00:00"
+     "title": "Urgent Christmas Eve spacewalk begins space station repair",
+     "summary": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete.",
+     "link": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
+     "published": "2026-12-24T16:23:55+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+     "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
+     "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+     "published": "2026-12-24T11:30:18+00:00"
     },
     {
      "source": "PBS NewsHour",
@@ -182,18 +203,18 @@
      "published": "2026-12-23T23:50:00+00:00"
     },
     {
-     "source": "NPR",
-     "title": "U.S. and China agree to extend their trade truce for 6 months until July",
-     "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles…",
-     "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-     "published": "2026-12-24T06:33:05+00:00"
+     "source": "CBS News",
+     "title": "EPA sensors likely missed Iowa lead azide plume, scientists say",
+     "summary": "Former federal government scientists believe EPA sensors likely missed the Iowa lead azide plume after munitions were detonated, especially since the plane built to track it was grounded.",
+     "link": "https://www.cbsnews.com/news/scientists-question-epa-sensor-placement-iowa-lead-azide-detonation/",
+     "published": "2026-12-24T15:48:14+00:00"
     },
     {
-     "source": "CBS News",
-     "title": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
-     "summary": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
-     "link": "https://www.cbsnews.com/news/us-deportations-central-african-republic/",
-     "published": "2026-12-24T02:00:02+00:00"
+     "source": "NPR",
+     "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+     "summary": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
+     "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+     "published": "2026-12-24T11:13:06+00:00"
     },
     {
      "source": "PBS NewsHour",
@@ -204,31 +225,10 @@
     },
     {
      "source": "CBS News",
-     "title": "SpaceX offers new details on why it restricted Starlink in Ukraine",
-     "summary": "Elon Musk's company's statement is the latest in a series of contradictory explanations from SpaceX and the Trump administration about why Ukraine lost full access to the vital communications network.",
-     "link": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/",
-     "published": "2026-12-24T01:50:06+00:00"
-    },
-    {
-     "source": "PBS NewsHour",
-     "title": "The security challenges of Trump's 23-day stay at Mar-a-Lago",
-     "summary": "President Trump is in the middle of a planned 23-day stay at his Mar-a-Lago resort in Florida, where he opened the doors to world leaders, including the new prime minister of Israel. As White House correspondent Liz…",
-     "link": "https://www.pbs.org/newshour/show/the-security-challenges-of-trumps-23-day-stay-at-mar-a-lago",
-     "published": "2026-12-23T23:40:03+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
-     "summary": "More than 7,000 flights had been delayed nationwide by late afternoon Wednesday, with severe weather threatening holiday travel on what's expected to be the busiest travel day of the season.",
-     "link": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
-     "published": "2026-12-23T17:19:49+00:00"
-    },
-    {
-     "source": "CBS News",
-     "title": "Russian missiles slam Ukraine before Christmas ceasefire",
-     "summary": "Russian missile and drone strikes hit a Red Cross compound in Kyiv and other locations across Ukraine, killing at least 17 people and wounding dozens, before a Christmas ceasefire got underway.",
-     "link": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/",
-     "published": "2026-12-24T01:21:04+00:00"
+     "title": "Ukraine and Russia accuse each other of violating holiday truce",
+     "summary": "Russia and Ukraine agreed to a U.S.-brokered series of three 48-hour ceasefires over the Catholic and Orthodox Christmas and New Year period.",
+     "link": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+     "published": "2026-12-24T15:27:00+00:00"
     }
    ]
   }
