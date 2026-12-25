@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:55:34.091342+00:00",
+ "updated": "2026-12-25T08:53:03.502800+00:00",
  "sections": [
   {
    "key": "local",
@@ -7,11 +7,53 @@
    "scope": "Park City · Summit · Wasatch",
    "items": [
     {
+     "source": "KPCW",
+     "title": "What’s open and closed on Christmas across Wasatch Back",
+     "summary": "Some Wasatch Back businesses and facilities have altered hours through the holidays.",
+     "link": "https://www.kpcw.org/local-news/2026-12-25/whats-open-and-closed-on-christmas-across-wasatch-back",
+     "published": "2026-12-25T08:01:30+00:00"
+    },
+    {
+     "source": "Park Record",
+     "title": "Park City School District to implement wearable panic buttons for staff",
+     "summary": "Park City School District officials are spending winter break installing a new panic button system, which will allow staff to contact the front office of a school or connect directly with law enforcement in an…",
+     "link": "https://www.parkrecord.com/2026/12/24/park-city-school-district-to-implement-wearable-panic-buttons-for-staff/",
+     "published": "2026-12-25T06:45:00+00:00"
+    },
+    {
+     "source": "TownLift",
+     "title": "New Park City tavern opens at ParOne, near Deer Valley East",
+     "summary": "Jack’s Public House is now open, serving mountain-inspired fare, weekend brunch and après",
+     "link": "https://townlift.com/2026/12/new-park-city-tavern-opens-at-parone-near-deer-valley-east/",
+     "published": "2026-12-24T17:03:55+00:00"
+    },
+    {
+     "source": "KPCW",
+     "title": "Mascots make Christmas magic aboard Heber Valley Railroad",
+     "summary": "Every year, the Heber Valley Railroad brings holiday cheer to children and families. There’s one night that provides an extra dose.",
+     "link": "https://www.kpcw.org/heber-city/2026-12-24/mascots-make-christmas-magic-aboard-heber-valley-railroad",
+     "published": "2026-12-25T02:17:02+00:00"
+    },
+    {
      "source": "Park Record",
      "title": "Ballerina Farm recalls jars of tomato relish and chunky pear and apple sauce over botulism concern",
      "summary": "Ballerina Farm of Kamas announced a recall of all jars of Ballerina Farm Tomato Relish and Chunky Pear & Apple Sauce because they have the potential to be contaminated with Clostridium botulinum, a bacterium that can…",
      "link": "https://www.parkrecord.com/2026/12/24/ballerina-farm-recalls-jars-of-tomato-relish-and-chunky-pear-and-apple-sauce-over-botulism-concern/",
      "published": "2026-12-24T22:14:47+00:00"
+    },
+    {
+     "source": "TownLift",
+     "title": "Utah declares measles outbreak “officially over” after 715 confirmed cases",
+     "summary": "UTAH — Utah’s measles outbreak has officially ended after 715 confirmed cases statewide, but state health officials say vaccination rates remain below the level needed to prevent community spread. The",
+     "link": "https://townlift.com/2026/12/utah-declares-measles-outbreak-officially-over-after-715-confirmed-cases/",
+     "published": "2026-12-24T16:03:52+00:00"
+    },
+    {
+     "source": "Park Record",
+     "title": "Wasatch High School junior earns $30,000 Air Force Academy scholarship",
+     "summary": "Nicholas “Cole” Johnson, a junior at Wasatch High School was accepted into the Air Force ROTC Flight Academy this month. He was one of just seven cadets accepted from Utah. The post Wasatch High School junior earns…",
+     "link": "https://www.parkrecord.com/2026/12/24/wasatch-county-high-school-junior-earns-30000-air-force-academy-scholarship/",
+     "published": "2026-12-24T21:30:00+00:00"
     },
     {
      "source": "KPCW",
@@ -22,31 +64,10 @@
     },
     {
      "source": "TownLift",
-     "title": "New Park City tavern opens at ParOne, near Deer Valley East",
-     "summary": "Jack’s Public House is now open, serving mountain-inspired fare, weekend brunch and après",
-     "link": "https://townlift.com/2026/12/new-park-city-tavern-opens-at-parone-near-deer-valley-east/",
-     "published": "2026-12-24T17:03:55+00:00"
-    },
-    {
-     "source": "Park Record",
-     "title": "Wasatch High School junior earns $30,000 Air Force Academy scholarship",
-     "summary": "Nicholas “Cole” Johnson, a junior at Wasatch High School was accepted into the Air Force ROTC Flight Academy this month. He was one of just seven cadets accepted from Utah. The post Wasatch High School junior earns…",
-     "link": "https://www.parkrecord.com/2026/12/24/wasatch-county-high-school-junior-earns-30000-air-force-academy-scholarship/",
-     "published": "2026-12-24T21:30:00+00:00"
-    },
-    {
-     "source": "TownLift",
-     "title": "Utah declares measles outbreak “officially over” after 715 confirmed cases",
-     "summary": "UTAH — Utah’s measles outbreak has officially ended after 715 confirmed cases statewide, but state health officials say vaccination rates remain below the level needed to prevent community spread. The",
-     "link": "https://townlift.com/2026/12/utah-declares-measles-outbreak-officially-over-after-715-confirmed-cases/",
-     "published": "2026-12-24T16:03:52+00:00"
-    },
-    {
-     "source": "KPCW",
-     "title": "Alleged Wasatch County road rage shooter reaches tentative plea deal weeks before trial",
-     "summary": "The exact details and terms of the plea are not public, but it would allow DeBoer to avoid next month's trial.",
-     "link": "https://www.kpcw.org/wasatch-county/2026-12-23/alleged-wasatch-county-road-rage-shooter-reaches-tentative-plea-deal-weeks-before-trial",
-     "published": "2026-12-23T22:34:17+00:00"
+     "title": "Same resorts, a LOT more snow: Park City one year after Utah’s record-low snowpack",
+     "summary": "TownLift photographed the same spots at both resorts on Dec. 21 last year and again Wednesday. At the base of Park City Mountain's First Time lift, last year's photo shows bare ground and standing water. This year's…",
+     "link": "https://townlift.com/2026/12/same-resorts-a-lot-more-snow-park-city-one-year-after-utahs-record-low-snowpack/",
+     "published": "2026-12-23T23:08:11+00:00"
     },
     {
      "source": "Park Record",
@@ -54,27 +75,6 @@
      "summary": "Park City in the National Community Survey that was recently distributed included a question about the future of the Main Street core. The post Park City survey includes question about the future of Main Street core…",
      "link": "https://www.parkrecord.com/2026/12/24/park-city-survey-includes-question-about-the-future-of-main-street-core/",
      "published": "2026-12-24T21:30:00+00:00"
-    },
-    {
-     "source": "TownLift",
-     "title": "Same resorts, a LOT more snow: Park City one year after Utah’s record-low snowpack",
-     "summary": "TownLift photographed the same spots at both resorts on Dec. 21 last year and again Wednesday. At the base of Park City Mountain's First Time lift, last year's photo shows bare ground and standing water. This year's…",
-     "link": "https://townlift.com/2026/12/same-resorts-a-lot-more-snow-park-city-one-year-after-utahs-record-low-snowpack/",
-     "published": "2026-12-23T23:08:11+00:00"
-    },
-    {
-     "source": "KPCW",
-     "title": "Small but mighty: Park City’s sidewalk plow is ‘Scoop Dogg’",
-     "summary": "The SW50's dog decal is inspired by Hank, the retiring public works director's cocker spaniel.",
-     "link": "https://www.kpcw.org/park-city/2026-12-23/small-but-mighty-park-citys-sidewalk-plow-is-scoop-dogg",
-     "published": "2026-12-23T21:47:12+00:00"
-    },
-    {
-     "source": "Park Record",
-     "title": "Wasatch Back has highest percentage of adults with college degrees in Utah, study finds",
-     "summary": "A new analysis of education levels shows Summit and Wasatch counties have the highest percentage of adults with a bachelor’s degree in Utah, but local officials say those numbers stem from a large volume of…",
-     "link": "https://www.parkrecord.com/2026/12/24/wasatch-back-has-highest-percentage-of-adults-with-college-degrees-in-utah-study-finds/",
-     "published": "2026-12-24T21:00:00+00:00"
     }
    ]
   },
@@ -85,17 +85,17 @@
    "items": [
     {
      "source": "Deseret News",
-     "title": "Celebrating the return of a very ‘bright’ idea",
+     "title": "It’s time to party again",
      "summary": "",
-     "link": "https://www.deseret.com/utah/2026/12/24/celebrating-the-return-of-a-very-bright-idea/",
-     "published": "2026-12-25T01:00:00+00:00"
+     "link": "https://www.deseret.com/faith/2026/12/24/why-americans-should-revive-the-party/",
+     "published": "2026-12-25T03:58:38+00:00"
     },
     {
      "source": "KSL",
-     "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
-     "summary": "A federal judge on Wednesday temporarily halted a plan by the Trump administration to deport thousands of Somali refugees it claims could pose a national security threat.",
-     "link": "https://www.ksl.com/article/51654247/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees",
-     "published": "2026-12-24T18:10:00+00:00"
+     "title": "Salt Lake County Jail chaplains deliver 2,200 Christmas gifts to inmates.",
+     "summary": "Inmates at the Salt Lake County Jail got a Christmas care package from Good News Global.",
+     "link": "https://www.ksl.com/article/51654437/salt-lake-county-jail-chaplains-deliver-2200-christmas-gifts-to-inmates",
+     "published": "2026-12-24T22:09:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -106,17 +106,17 @@
     },
     {
      "source": "Deseret News",
-     "title": "Opinion: Christmas is overrated",
+     "title": "Stars of wonder",
      "summary": "",
-     "link": "https://www.deseret.com/opinion/2026/12/25/christmas-is-overrated/",
-     "published": "2026-12-24T21:00:00+00:00"
+     "link": "https://www.deseret.com/faith/2026/12/24/roman-telescope-star-of-bethlehem-light-of-god/",
+     "published": "2026-12-25T03:56:41+00:00"
     },
     {
      "source": "KSL",
-     "title": "Juab High School students turn hospital room into colorful adventure for young patients",
-     "summary": "A hospital room in Nephi has been transformed into a colorful adventure for young patients thanks to three Juab High School students working on a project",
-     "link": "https://www.ksl.com/article/51654023/juab-high-school-students-turn-hospital-room-into-colorful-adventure-for-young-patients",
-     "published": "2026-12-24T17:30:00+00:00"
+     "title": "These 2 states just made Santa's Christmas Eve route a little easier",
+     "summary": "In a new ranking from Action Network, Idaho claimed the title of America's most Santa-friendly state with a score of 82.8 out of 100. Utah followed at 79.4, just a hair ahead of Nebraska at 79.3.",
+     "link": "https://www.ksl.com/article/51654500/these-2-states-just-made-santas-christmas-eve-route-a-little-easier",
+     "published": "2026-12-24T21:15:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -127,17 +127,17 @@
     },
     {
      "source": "Deseret News",
-     "title": "Opinion: A Savior for the rich and poor alike",
+     "title": "Celebrating the return of a very ‘bright’ idea",
      "summary": "",
-     "link": "https://www.deseret.com/opinion/2026/12/25/jesus-christ-crosses-divides-of-rich-and-poor/",
-     "published": "2026-12-24T18:07:35+00:00"
+     "link": "https://www.deseret.com/utah/2026/12/24/celebrating-the-return-of-a-very-bright-idea/",
+     "published": "2026-12-25T01:00:00+00:00"
     },
     {
      "source": "KSL",
-     "title": "New Preston food pantry warehouse more than doubles space to serve Franklin County families",
-     "summary": "The Preston Community Food Pantry serves families throughout Franklin County. But a lack of space was making it harder to accept donations and get food to those who need it.",
-     "link": "https://www.ksl.com/article/51654246/new-preston-food-pantry-warehouse-more-than-doubles-space-to-serve-franklin-county-families",
-     "published": "2026-12-24T16:30:00+00:00"
+     "title": "E-bike, e-scooter safety tips for the holiday season",
+     "summary": "Gifting someone an e-bike or e-scooter this holiday season? AAA Utah has a few tips to keep you and your loved ones safe.",
+     "link": "https://www.ksl.com/article/51653682/e-bike-e-scooter-safety-tips-for-the-holiday-season",
+     "published": "2026-12-24T20:30:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -148,10 +148,10 @@
     },
     {
      "source": "Deseret News",
-     "title": "Opinion: George Washington crossing the Delaware is a portrait of pluralism",
+     "title": "Opinion: Christmas is overrated",
      "summary": "",
-     "link": "https://www.deseret.com/opinion/2026/12/24/crossing-the-delaware-anniversary/",
-     "published": "2026-12-24T16:00:00+00:00"
+     "link": "https://www.deseret.com/opinion/2026/12/25/christmas-is-overrated/",
+     "published": "2026-12-24T21:00:00+00:00"
     }
    ]
   },
@@ -161,11 +161,18 @@
    "scope": "United States",
    "items": [
     {
+     "source": "NPR",
+     "title": "California encourages Colorado River states to follow its lead",
+     "summary": "California says it can cover a huge water deficit for the seven states squabbling over the Colorado River – at least for a couple of years. Can its long-term strategy work upstream?",
+     "link": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+     "published": "2026-12-25T05:01:00+00:00"
+    },
+    {
      "source": "CBS News",
-     "title": "Urgent Christmas Eve spacewalk begins space station repair",
-     "summary": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete.",
-     "link": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
-     "published": "2026-12-25T01:42:59+00:00"
+     "title": "Judge rules ICE agents who arrested man at airport violated his rights",
+     "summary": "A federal judge has ruled that immigration agents who arrested a man and his daughter on a jet bridge at the Seattle-Tacoma International Airport last month violated his rights by detaining him without a hearing.",
+     "link": "https://www.cbsnews.com/news/judge-rules-ice-arrest-man-seattle-airport-violated-rights/",
+     "published": "2026-12-25T04:37:02+00:00"
     },
     {
      "source": "PBS NewsHour",
@@ -175,18 +182,11 @@
      "published": "2026-12-24T23:55:22+00:00"
     },
     {
-     "source": "NPR",
-     "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
-     "summary": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
-     "link": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
-     "published": "2026-12-24T21:27:24+00:00"
-    },
-    {
      "source": "CBS News",
-     "title": "Inside NORAD's Santa tracker",
-     "summary": "NORAD has been tracking Santa's gift-laden flight across the globe for 71 years now, a tradition that began with a snafu on a Sear's catalogue and a phone call to a top secret Cold War hotline. Matt Gutman reports on…",
-     "link": "https://www.cbsnews.com/video/inside-norads-santa-tracker/",
-     "published": "2026-12-25T01:17:12+00:00"
+     "title": "Trump says he will sign export controls bill into law",
+     "summary": "President Trump told reporters at Mar-a-Lago that he would read the bill \"very carefully tonight\" and then \"I'll sign it.\"",
+     "link": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+     "published": "2026-12-25T02:09:17+00:00"
     },
     {
      "source": "PBS NewsHour",
@@ -197,17 +197,17 @@
     },
     {
      "source": "NPR",
-     "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
-     "summary": "Expanding sewer capacity is costly and time consuming. But smaller fixes, like raised steps at subway entrances, sidewalk rain gardens and a rake in the right hands can make a difference.",
-     "link": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
-     "published": "2026-12-24T19:39:49+00:00"
+     "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+     "summary": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
+     "link": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+     "published": "2026-12-24T21:27:24+00:00"
     },
     {
      "source": "CBS News",
-     "title": "Food banks struggling to keep up with spiking demand",
-     "summary": "Food banks have become a lifeline for more families struggling to get by, especially during the holidays. But with inflation up, and some government benefits down, food banks have also been forced to tighten their own…",
-     "link": "https://www.cbsnews.com/video/food-banks-struggling-to-keep-up-with-spiking-demand/",
-     "published": "2026-12-25T01:09:56+00:00"
+     "title": "Urgent Christmas Eve spacewalk begins space station repair",
+     "summary": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete.",
+     "link": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
+     "published": "2026-12-25T01:42:59+00:00"
     },
     {
      "source": "PBS NewsHour",
@@ -218,17 +218,17 @@
     },
     {
      "source": "NPR",
-     "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-     "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
-     "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-     "published": "2026-12-24T14:40:34+00:00"
+     "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+     "summary": "Expanding sewer capacity is costly and time consuming. But smaller fixes, like raised steps at subway entrances, sidewalk rain gardens and a rake in the right hands can make a difference.",
+     "link": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+     "published": "2026-12-24T19:39:49+00:00"
     },
     {
      "source": "CBS News",
-     "title": "Cuban ambassador on talks with U.S., potential military action",
-     "summary": "Ernesto Soberón Guzmán, Cuban ambassador to the United Nations, speaks with Matt Gutman about the increasing tension between his country and the U.S. and the potential for U.S. military action.",
-     "link": "https://www.cbsnews.com/video/cuban-ambassador-on-talks-with-us-potential-military-action/",
-     "published": "2026-12-25T00:59:17+00:00"
+     "title": "Inside NORAD's Santa tracker",
+     "summary": "NORAD has been tracking Santa's gift-laden flight across the globe for 71 years now, a tradition that began with a snafu on a Sear's catalogue and a phone call to a top secret Cold War hotline. Matt Gutman reports on…",
+     "link": "https://www.cbsnews.com/video/inside-norads-santa-tracker/",
+     "published": "2026-12-25T01:17:12+00:00"
     }
    ]
   }
