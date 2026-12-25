@@ -1,11 +1,46 @@
 {
- "updated": "2026-12-25T16:27:48.056313+00:00",
+ "updated": "2026-12-25T21:30:58.637671+00:00",
  "sections": [
   {
    "key": "local",
    "title": "LOCAL",
    "scope": "Park City · Summit · Wasatch",
    "items": [
+    {
+     "source": "TownLift",
+     "title": "Trailblazers: Steve Graff and a life built in the mountains",
+     "summary": "From ski patrol and building mountain bike trails to helping shape Deer Valley’s future, Graff has spent more than three decades cultivating a life rooted in the mountains and the Park City community.",
+     "link": "https://townlift.com/2026/12/trailblazers-steve-graff-and-a-life-built-in-the-mountains/",
+     "published": "2026-12-25T21:24:14+00:00"
+    },
+    {
+     "source": "KPCW",
+     "title": "Park City volunteers help track climate trends for National Weather Service",
+     "summary": "A handful of Park City residents are part of a nationwide network of volunteer weather observers.",
+     "link": "https://www.kpcw.org/park-city/2026-12-25/park-city-volunteers-help-track-climate-trends-for-national-weather-service",
+     "published": "2026-12-25T20:11:50+00:00"
+    },
+    {
+     "source": "Park Record",
+     "title": "Decades of experience help precision snowmaking operations at Deer Valley Resort",
+     "summary": "Across the 4,500 acre mountain, there are thousands of snow guns and fans, several pump houses, water storage ponds and nearly 200 feet of underground air and water piping. The post Decades of experience help precision…",
+     "link": "https://www.parkrecord.com/2026/12/25/decades-of-experience-help-precision-snowmaking-operations-at-deer-valley-resort/",
+     "published": "2026-12-25T17:00:00+00:00"
+    },
+    {
+     "source": "KPCW",
+     "title": "How Wasatch Back cities light their streets each holiday season",
+     "summary": "Every holiday season, Wasatch Back cities illuminate their streets with festive lights, wreaths and ribbons. Here's what it takes to make towns shine each winter.",
+     "link": "https://www.kpcw.org/park-city/2026-12-25/how-wasatch-back-cities-light-their-streets-each-holiday-season",
+     "published": "2026-12-25T19:19:58+00:00"
+    },
+    {
+     "source": "TownLift",
+     "title": "Horse-drawn wagons deliver food and Christmas cheer in Francis",
+     "summary": "An inaugural holiday food drive brings together High Star Ranch residents, city staff and local equestrians to support the Kamas food pantry.",
+     "link": "https://townlift.com/2026/12/horse-drawn-wagons-deliver-food-and-christmas-cheer-in-francis/",
+     "published": "2026-12-25T17:10:05+00:00"
+    },
     {
      "source": "Park Record",
      "title": "A self-guided tour of Midway’s past is ready when you are",
@@ -15,17 +50,10 @@
     },
     {
      "source": "KPCW",
-     "title": "What’s open and closed on Christmas across Wasatch Back",
-     "summary": "Some Wasatch Back businesses and facilities have altered hours through the holidays.",
-     "link": "https://www.kpcw.org/local-news/2026-12-25/whats-open-and-closed-on-christmas-across-wasatch-back",
-     "published": "2026-12-25T08:01:30+00:00"
-    },
-    {
-     "source": "TownLift",
-     "title": "New Park City tavern opens at ParOne, near Deer Valley East",
-     "summary": "Jack’s Public House is now open, serving mountain-inspired fare, weekend brunch and après",
-     "link": "https://townlift.com/2026/12/new-park-city-tavern-opens-at-parone-near-deer-valley-east/",
-     "published": "2026-12-24T17:03:55+00:00"
+     "title": "Arts Council offers free workshop to help artists land festival spots",
+     "summary": "Artists hoping to sell their work at summer arts festival can get some help preparing their applications.",
+     "link": "https://www.kpcw.org/park-city/2026-12-25/arts-council-offers-free-workshop-to-help-artists-land-festival-spots",
+     "published": "2026-12-25T19:04:36+00:00"
     },
     {
      "source": "Park Record",
@@ -35,46 +63,18 @@
      "published": "2026-12-25T15:15:00+00:00"
     },
     {
-     "source": "KPCW",
-     "title": "Mascots make Christmas magic aboard Heber Valley Railroad",
-     "summary": "Every year, the Heber Valley Railroad brings holiday cheer to children and families. There’s one night that provides an extra dose.",
-     "link": "https://www.kpcw.org/heber-city/2026-12-24/mascots-make-christmas-magic-aboard-heber-valley-railroad",
-     "published": "2026-12-25T02:17:02+00:00"
-    },
-    {
      "source": "TownLift",
-     "title": "Utah declares measles outbreak “officially over” after 715 confirmed cases",
-     "summary": "UTAH — Utah’s measles outbreak has officially ended after 715 confirmed cases statewide, but state health officials say vaccination rates remain below the level needed to prevent community spread. The",
-     "link": "https://townlift.com/2026/12/utah-declares-measles-outbreak-officially-over-after-715-confirmed-cases/",
-     "published": "2026-12-24T16:03:52+00:00"
-    },
-    {
-     "source": "Park Record",
-     "title": "Scene Happenings: Dec. 26 and beyond",
-     "summary": "Here is a list of notices and upcoming events in the area. The post Scene Happenings: Dec. 26 and beyond appeared first on Park Record .",
-     "link": "https://www.parkrecord.com/2026/12/25/scene-happenings-dec-26-and-beyond/",
-     "published": "2026-12-25T15:00:00+00:00"
+     "title": "New Park City tavern opens at ParOne, near Deer Valley East",
+     "summary": "Jack’s Public House is now open, serving mountain-inspired fare, weekend brunch and après",
+     "link": "https://townlift.com/2026/12/new-park-city-tavern-opens-at-parone-near-deer-valley-east/",
+     "published": "2026-12-24T17:03:55+00:00"
     },
     {
      "source": "KPCW",
-     "title": "Save Our Canyons raises concerns over fuel pipeline that could cross Summit County",
-     "summary": "The conservation nonprofit wants HF Sinclair to expand its existing Pioneer Pipeline through Weber Canyon rather than build a new line that could cross protected watershed areas.",
-     "link": "https://www.kpcw.org/local-news/2026-12-24/save-our-canyons-raises-concerns-over-fuel-pipeline-that-could-cross-summit-county",
-     "published": "2026-12-24T21:15:07+00:00"
-    },
-    {
-     "source": "TownLift",
-     "title": "Same resorts, a LOT more snow: Park City one year after Utah’s record-low snowpack",
-     "summary": "TownLift photographed the same spots at both resorts on Dec. 21 last year and again Wednesday. At the base of Park City Mountain's First Time lift, last year's photo shows bare ground and standing water. This year's…",
-     "link": "https://townlift.com/2026/12/same-resorts-a-lot-more-snow-park-city-one-year-after-utahs-record-low-snowpack/",
-     "published": "2026-12-23T23:08:11+00:00"
-    },
-    {
-     "source": "Park Record",
-     "title": "Park City School District to implement wearable panic buttons for staff",
-     "summary": "Park City School District officials are spending winter break installing a new panic button system, which will allow staff to contact the front office of a school or connect directly with law enforcement in an…",
-     "link": "https://www.parkrecord.com/2026/12/24/park-city-school-district-to-implement-wearable-panic-buttons-for-staff/",
-     "published": "2026-12-25T06:45:00+00:00"
+     "title": "Park City elementary art program expands to every school",
+     "summary": "For more than a decade, the Kimball Art Center has partnered with the Park City School District to provide art education to elementary students.",
+     "link": "https://www.kpcw.org/park-city/2026-12-25/park-city-elementary-art-program-expands-to-every-school",
+     "published": "2026-12-25T18:48:31+00:00"
     }
    ]
   },
@@ -85,10 +85,17 @@
    "items": [
     {
      "source": "Deseret News",
-     "title": "Deseret News archives: Apollo 8 astronauts celebrated, worshipped high above the planet",
+     "title": "Opinion: Wasted food is a national problem. This Utah nonprofit has an answer",
      "summary": "",
-     "link": "https://www.deseret.com/utah/2024/12/25/deseret-news-archives-apollo-8-astronauts-celebrated-worshipped-above-the-planet/",
-     "published": "2026-12-25T16:23:34+00:00"
+     "link": "https://www.deseret.com/opinion/2026/12/25/turning-food-waste-into-meals-for-those-in-need/",
+     "published": "2026-12-25T18:00:00+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Senate approves Sen. Curtis' bill to protect wildland firefighters",
+     "summary": "The U.S. Senate has approved bipartisan legislation aimed at protecting wildland firefighters from the long-term health risks of wildfire smoke.",
+     "link": "https://www.ksl.com/article/51653664/senate-approves-sen-curtis-bill-to-protect-wildland-firefighters",
+     "published": "2026-12-25T13:49:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -98,11 +105,18 @@
      "published": "2026-12-25T13:00:01+00:00"
     },
     {
+     "source": "Deseret News",
+     "title": "How Mack Wilberg brought a forgotten carol to the King’s College Choir",
+     "summary": "",
+     "link": "https://www.deseret.com/faith/2026/12/23/new-christmas-carol-arranged-mack-wilberg-kings-college-choir/",
+     "published": "2026-12-25T17:35:25+00:00"
+    },
+    {
      "source": "KSL",
-     "title": "US stocks rise in their final, abbreviated day of trading for the week",
-     "summary": "The U.S. stock market is rising as it heads toward the finish of a second straight winning week. The S&P 500 climbed 0.8% Thursday in an abbreviated day of trading, which will end at 1 p.m. Eastern time.",
-     "link": "https://www.ksl.com/article/51654332/us-stocks-rise-in-their-final-abbreviated-day-of-trading-for-the-week",
-     "published": "2026-12-25T09:21:00+00:00"
+     "title": "Powerful winter weather is derailing Christmas plans across the country",
+     "summary": "A cross-country storm that buried the Seattle area in snow, unleashed a tornado in Texas and caused hundreds of crashes in Minnesota has battered the Northeast and is snarling Christmas plans nationwide.",
+     "link": "https://www.ksl.com/article/51654481/powerful-winter-weather-is-derailing-christmas-plans-across-the-country",
+     "published": "2026-12-25T13:05:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -113,17 +127,10 @@
     },
     {
      "source": "Deseret News",
-     "title": "Opinion: The gift of God’s love",
+     "title": "Deseret News archives: Apollo 8 astronauts celebrated, worshipped high above the planet",
      "summary": "",
-     "link": "https://www.deseret.com/opinion/2026/12/25/the-gift-of-love-at-christmas/",
-     "published": "2026-12-25T11:00:00+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-     "summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
-     "link": "https://www.ksl.com/article/51654525/pope-leo-xiv-laments-suffering-of-children-in-ukraine-gaza-and-sudan-in-christmas-message",
-     "published": "2026-12-25T08:48:00+00:00"
+     "link": "https://www.deseret.com/utah/2024/12/25/deseret-news-archives-apollo-8-astronauts-celebrated-worshipped-above-the-planet/",
+     "published": "2026-12-25T16:23:34+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -133,18 +140,11 @@
      "published": "2026-12-25T13:00:00+00:00"
     },
     {
-     "source": "Deseret News",
-     "title": "Opinion: The peace only Christmas can give",
-     "summary": "",
-     "link": "https://www.deseret.com/opinion/2026/12/25/christmas-can-bring-true-peace/",
-     "published": "2026-12-25T11:00:00+00:00"
-    },
-    {
      "source": "KSL",
-     "title": "How a British racing car inspired this celebrated Utah architect",
-     "summary": "When Prescott Muir and his homegrown architecture firm celebrated 50 years in business this month, it was only natural to assume it was the culmination of years of careful strategizing, planning and steering a steady…",
-     "link": "https://www.ksl.com/article/news/business/how-a-british-racing-car-inspired-this-celebrated-utah-architect/51653425",
-     "published": "2026-12-25T08:01:00+00:00"
+     "title": "Trump administration reorganizes outdoor agencies like National Park Service",
+     "summary": "The Trump administration is planning to reorganize agencies that oversee national parks, wildlife organizations and energy extraction after they saw extensive staffing cuts over the last few years.",
+     "link": "https://www.ksl.com/article/news/utah/environment/trump-administration-reorganizes-outdoor-agencies-like-national-park-service/51653987",
+     "published": "2026-12-25T12:29:37+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -161,18 +161,60 @@
    "scope": "United States",
    "items": [
     {
+     "source": "PBS NewsHour",
+     "title": "Despite a tough crackdown on defectors, these North Koreans risked it all to reach the South",
+     "summary": "The Associated Press spoke with the two defectors about why they chose such perilous routes to start new lives in South Korea.",
+     "link": "https://www.pbs.org/newshour/world/despite-a-tough-crackdown-on-defectors-these-north-koreans-risked-it-all-to-reach-the-south",
+     "published": "2026-12-25T20:50:05+00:00"
+    },
+    {
      "source": "CBS News",
-     "title": "Chevy Chase recovering from \"a small heart issue,\" wife says",
-     "summary": "Actor and comedian Chevy Chase is \"on the mend\" after \"a small heart issue,\" his wife said in a health update posted on his Instagram account.",
-     "link": "https://www.cbsnews.com/news/chevy-chase-recovering-heart-health/",
-     "published": "2026-12-25T15:43:00+00:00"
+     "title": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
+     "summary": "The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees and power outages across the U.S.",
+     "link": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
+     "published": "2026-12-25T20:43:16+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+     "summary": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend.",
+     "link": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+     "published": "2026-12-25T18:50:32+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "Trump says he likes John McEntee but questions the potential 2028 GOP hopeful's position on Iran",
-     "summary": "McEntee, whose duties included carrying Trump's bags during his first term, criticized the Iran war at a recent Turning Point USA conference.",
-     "link": "https://www.pbs.org/newshour/politics/trump-says-he-likes-john-mcentee-but-questions-the-potential-2028-gop-hopefuls-position-on-iran",
-     "published": "2026-12-25T14:57:39+00:00"
+     "title": "It's a time of collective career anxiety. Some employees are turning to 'loud working'",
+     "summary": "The trend involves actions like sending emails late at night and highlighting personal achievements in meetings.",
+     "link": "https://www.pbs.org/newshour/nation/its-a-time-of-collective-career-anxiety-some-employees-are-turning-to-loud-working",
+     "published": "2026-12-25T20:35:27+00:00"
+    },
+    {
+     "source": "CBS News",
+     "title": "Stampede at Christmas charity event in Nigeria kills at least 19",
+     "summary": "Another 12 people were injured at the event organized by a senator at the City Boy Movement secretariat in Calabar, Nigeria.",
+     "link": "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/",
+     "published": "2026-12-25T19:51:08+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+     "summary": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
+     "link": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+     "published": "2026-12-25T17:33:44+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade",
+     "summary": "Cubans are ending one of their most difficult years in decades, burdened by a sweeping U.S. energy blockade affecting every aspect of their lives and facing mounting questions over a possible U.S. military intervention.",
+     "link": "https://www.pbs.org/newshour/world/cubans-find-little-to-celebrate-as-hardships-mount-with-sanctions-and-u-s-energy-blockade",
+     "published": "2026-12-25T19:47:31+00:00"
+    },
+    {
+     "source": "CBS News",
+     "title": "King Charles says tech must not eclipse humanity, compassion",
+     "summary": "It was King Charles' fifth holiday address since ascending to the throne after his mother, Queen Elizabeth II, died in September 2022.",
+     "link": "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/",
+     "published": "2026-12-25T16:40:49+00:00"
     },
     {
      "source": "NPR",
@@ -182,53 +224,11 @@
      "published": "2026-12-25T12:21:37+00:00"
     },
     {
-     "source": "CBS News",
-     "title": "Camilla misses U.K. royal family's Christmas Day service due to flu",
-     "summary": "The traditional Christmas Day service was at St. Mary Magdalene Church on the king's private Sandringham Estate in Norfolk, eastern England.",
-     "link": "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/",
-     "published": "2026-12-25T15:03:33+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "How AI companies can avoid paying their fair share",
-     "summary": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
-     "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
-     "published": "2026-12-25T12:00:00+00:00"
-    },
-    {
      "source": "PBS NewsHour",
-     "title": "News Wrap: Suicide bomber kills 27 at funeral in Pakistan",
-     "summary": "In our news wrap Thursday, a suicide bombing at a funeral in northwestern Pakistan killed at least 27 people, a massive winter storm brought rainy conditions across the eastern United States and prosecutors in Singapore…",
-     "link": "https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan",
-     "published": "2026-12-24T23:55:22+00:00"
-    },
-    {
-     "source": "CBS News",
-     "title": "Secret Santa delivers nearly $10,000 in cash to strangers in Baltimore",
-     "summary": "An anonymous wealthy businessman took on the role of Secret Santa, bringing about $10,000 to give out in Baltimore. Steve Hartman goes on the road for this story.",
-     "link": "https://www.cbsnews.com/video/secret-santa-delivers-nearly-10000-in-cash-to-strangers-in-baltimore/",
-     "published": "2026-12-25T14:42:22+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-     "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
-     "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-     "published": "2026-12-25T10:56:42+00:00"
-    },
-    {
-     "source": "PBS NewsHour",
-     "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
-     "summary": "Officials in Kyiv and Moscow say a two-day Christmas ceasefire is largely holding. But Russian President Putin and Ukrainian President Zelenskyy have also accused each other of violating the truce. To discuss the…",
-     "link": "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands",
-     "published": "2026-12-24T23:50:41+00:00"
-    },
-    {
-     "source": "CBS News",
-     "title": "Giving bikes to kids in need",
-     "summary": "Texan John Carona recently set a new Guinness World Record, giving 1,000 bicycles away in an hour to children in need.",
-     "link": "https://www.cbsnews.com/video/giving-bikes-to-kids-in-need/",
-     "published": "2026-12-25T14:26:29+00:00"
+     "title": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth capabilities",
+     "summary": "Japan plans to spend 66.3 trillion yen over the next five years to bolster military capabilities against China's growing naval activity.",
+     "link": "https://www.pbs.org/newshour/world/japan-approves-a-record-82-8-billion-defense-budget-ramping-up-drones-and-stealth-capabilities",
+     "published": "2026-12-25T19:20:03+00:00"
     }
    ]
   }
