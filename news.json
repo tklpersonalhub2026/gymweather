@@ -1,11 +1,39 @@
 {
- "updated": "2026-12-26T14:29:03.315835+00:00",
+ "updated": "2026-12-26T19:03:03.935427+00:00",
  "sections": [
   {
    "key": "local",
    "title": "LOCAL",
    "scope": "Park City · Summit · Wasatch",
    "items": [
+    {
+     "source": "KPCW",
+     "title": "Summit County, Park City require all dogs to be leashed",
+     "summary": "E-collars help pups run free outside of dog parks and other designated off-leash areas.",
+     "link": "https://www.kpcw.org/summit-county/2026-12-26/summit-county-park-city-require-all-dogs-to-be-leashed",
+     "published": "2026-12-26T17:44:00+00:00"
+    },
+    {
+     "source": "Park Record",
+     "title": "More Dogs on Main: That’s it for 2026",
+     "summary": "\"That about does it for 2026. It was an interesting year.\" The post More Dogs on Main: That’s it for 2026 appeared first on Park Record .",
+     "link": "https://www.parkrecord.com/2026/12/26/more-dogs-on-main-thats-it-for-2026/",
+     "published": "2026-12-26T15:30:00+00:00"
+    },
+    {
+     "source": "TownLift",
+     "title": "Sonia Levitin: A Teacher, Writer, Dramatist, and Artist Who Keeps on Giving",
+     "summary": "What happens when two women find common ground across eras and family histories? Roughly 15 years back, friends dubbed me the “Energizer Bunny” due to my relentless drive. But sitting",
+     "link": "https://townlift.com/2026/12/sonia-levitin-a-teacher-writer-dramatist-and-artist-who-keeps-on-giving/",
+     "published": "2026-12-26T15:03:41+00:00"
+    },
+    {
+     "source": "Park Record",
+     "title": "Newest home prices set before rates hit 7%, making winter market different",
+     "summary": "\"The latest numbers for 84060 and 84098 look calm. Here's what they can't show yet, and what buyers and sellers can do about it this winter.\" The post Newest home prices set before rates hit 7%, making winter market…",
+     "link": "https://www.parkrecord.com/2026/12/26/newest-home-prices-set-before-rates-hit-7-making-winter-market-different/",
+     "published": "2026-12-26T15:00:00+00:00"
+    },
     {
      "source": "TownLift",
      "title": "Trailblazers: Steve Graff and a life built in the mountains",
@@ -22,10 +50,10 @@
     },
     {
      "source": "Park Record",
-     "title": "Decades of experience help precision snowmaking operations at Deer Valley Resort",
-     "summary": "Across the 4,500 acre mountain, there are thousands of snow guns and fans, several pump houses, water storage ponds and nearly 200 feet of underground air and water piping. The post Decades of experience help precision…",
-     "link": "https://www.parkrecord.com/2026/12/25/decades-of-experience-help-precision-snowmaking-operations-at-deer-valley-resort/",
-     "published": "2026-12-25T17:00:00+00:00"
+     "title": "The Porcupine Quill: North Summit’s cautionary school tale",
+     "summary": "\"The high school I attended in Atlanta is still standing, and guess what? My mother graduated from that same school in 1942.\" The post The Porcupine Quill: North Summit’s cautionary school tale appeared first on Park…",
+     "link": "https://www.parkrecord.com/2026/12/26/the-porcupine-quill-north-summits-cautionary-school-tale/",
+     "published": "2026-12-26T14:30:00+00:00"
     },
     {
      "source": "KPCW",
@@ -42,39 +70,11 @@
      "published": "2026-12-25T17:10:05+00:00"
     },
     {
-     "source": "Park Record",
-     "title": "A self-guided tour of Midway’s past is ready when you are",
-     "summary": "Midway’s Historic Preservation Committee suggests first stopping at Midway Town Hall when embarking on its self-guided walking tour of the city’s most historic buildings and homes. The tour takes walkers on a journey…",
-     "link": "https://www.parkrecord.com/2026/12/25/a-self-guided-tour-of-midways-past-is-ready-when-you-are/",
-     "published": "2026-12-25T16:00:00+00:00"
-    },
-    {
      "source": "KPCW",
      "title": "Arts Council offers free workshop to help artists land festival spots",
      "summary": "Artists hoping to sell their work at summer arts festival can get some help preparing their applications.",
      "link": "https://www.kpcw.org/park-city/2026-12-25/arts-council-offers-free-workshop-to-help-artists-land-festival-spots",
      "published": "2026-12-25T19:04:36+00:00"
-    },
-    {
-     "source": "Park Record",
-     "title": "Parttime Parkite’s pizza project perks up the Culver City Film Festival",
-     "summary": "Part-time Parkite's pizza documentary short wins at Culver City Film Festival. The post Parttime Parkite’s pizza project perks up the Culver City Film Festival appeared first on Park Record .",
-     "link": "https://www.parkrecord.com/2026/12/25/parttime-parkites-pizza-project-perks-up-the-culver-city-film-festival/",
-     "published": "2026-12-25T15:15:00+00:00"
-    },
-    {
-     "source": "TownLift",
-     "title": "New Park City tavern opens at ParOne, near Deer Valley East",
-     "summary": "Jack’s Public House is now open, serving mountain-inspired fare, weekend brunch and après",
-     "link": "https://townlift.com/2026/12/new-park-city-tavern-opens-at-parone-near-deer-valley-east/",
-     "published": "2026-12-24T17:03:55+00:00"
-    },
-    {
-     "source": "KPCW",
-     "title": "Park City elementary art program expands to every school",
-     "summary": "For more than a decade, the Kimball Art Center has partnered with the Park City School District to provide art education to elementary students.",
-     "link": "https://www.kpcw.org/park-city/2026-12-25/park-city-elementary-art-program-expands-to-every-school",
-     "published": "2026-12-25T18:48:31+00:00"
     }
    ]
   },
@@ -84,25 +84,11 @@
    "scope": "Utah",
    "items": [
     {
-     "source": "Salt Lake Tribune",
-     "title": "Letter: Nothing exceeds like excess: Here’s why Trump needs two presidential libraries.",
-     "summary": "",
-     "link": "https://www.sltrib.com/opinion/letters/2026/12/26/letter-nothing-exceeds-like-excess/",
-     "published": "2026-12-26T13:01:00+00:00"
-    },
-    {
      "source": "Deseret News",
-     "title": "The best faith-based films of 2026",
+     "title": "Salt Lake Temple Celebration is 100 days away",
      "summary": "",
-     "link": "https://www.deseret.com/entertainment/2026/12/26/the-best-faith-based-films-of-2026/",
-     "published": "2026-12-26T11:00:00+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "Utah native, 'High School Musical' actress nominated for London theater award",
-     "summary": "20 years after KayCee Stroh first graced televisions by announcing she loves to \"pop and lock and jam and break,\" the Utah actress has been nominated for a London stage production.",
-     "link": "https://www.ksl.com/article/51654293/utah-native-high-school-musical-actress-nominated-for-london-theater-award",
-     "published": "2026-12-25T22:29:00+00:00"
+     "link": "https://www.deseret.com/faith/2026/12/26/salt-lake-temple-celebration-begins-in-100-days/",
+     "published": "2026-12-26T17:44:18+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -112,18 +98,39 @@
      "published": "2026-12-26T13:01:00+00:00"
     },
     {
+     "source": "KSL",
+     "title": "Latter-day Saints in 2026: The stories that shaped the year",
+     "summary": "Latter-day Saints embraced a new era under church President Dallin H. Oaks in a year marked by record growth, change and preparation for a global celebration.",
+     "link": "https://www.deseret.com/faith/2026/12/26/church-of-jesus-christ-lds-stories-in-2026/",
+     "published": "2026-12-26T11:31:53+00:00"
+    },
+    {
      "source": "Deseret News",
-     "title": "A look back at America 250’s big moments",
+     "title": "2026: A near-unmatched year of Latter-day Saint temple progress",
      "summary": "",
-     "link": "https://www.deseret.com/politics/2026/12/26/america-250-anniversary-recap-year-in-review-2026/",
-     "published": "2026-12-26T11:00:00+00:00"
+     "link": "https://www.deseret.com/faith/2026/12/26/latter-day-saint-temple-progress-accelerates-in-2026/",
+     "published": "2026-12-26T16:41:24+00:00"
+    },
+    {
+     "source": "Salt Lake Tribune",
+     "title": "Letter: Nothing exceeds like excess: Here’s why Trump needs two presidential libraries.",
+     "summary": "",
+     "link": "https://www.sltrib.com/opinion/letters/2026/12/26/letter-nothing-exceeds-like-excess/",
+     "published": "2026-12-26T13:01:00+00:00"
     },
     {
      "source": "KSL",
-     "title": "Despite backlash from some, Weber County officials will keep cooperative accord with ICE",
-     "summary": "Despite backlash from some immigrant advocates, Weber County officials say they'll maintain the cooperative accord with ICE.",
-     "link": "https://www.ksl.com/article/51654254/despite-backlash-from-some-weber-county-officials-will-keep-cooperative-accord-with-ice",
-     "published": "2026-12-25T21:07:00+00:00"
+     "title": "Salt Lake Temple Celebration is 100 days away",
+     "summary": "After seven years of extensive renovations, the Salt Lake Temple is just 100 days away from opening its doors to the public once again.",
+     "link": "https://www.ksl.com/article/51654780/salt-lake-temple-celebration-is-100-days-away",
+     "published": "2026-12-26T11:24:08+00:00"
+    },
+    {
+     "source": "Deseret News",
+     "title": "Deseret News archives: Saga of USS Pueblo hostages a bittersweet reunion",
+     "summary": "",
+     "link": "https://www.deseret.com/utah/2024/12/26/deseret-news-archives-uss-pueblo-hostages-bittersweet-reunion/",
+     "published": "2026-12-26T16:19:30+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -133,25 +140,18 @@
      "published": "2026-12-26T13:00:01+00:00"
     },
     {
-     "source": "Deseret News",
-     "title": "News about Latter-day Saints in 2026: A prophet’s first year, explosive missionary growth and a renovated Salt Lake Temple",
-     "summary": "",
-     "link": "https://www.deseret.com/faith/2026/12/26/church-of-jesus-christ-lds-stories-in-2026/",
-     "published": "2026-12-26T11:00:00+00:00"
-    },
-    {
      "source": "KSL",
-     "title": "Massachusetts driver 'narrowly escaped death' after tree crashes in storm",
-     "summary": "A driver received an early Christmas gift as he narrowly escaped death when a huge tree came crashing down on his truck in Wrentham, Massachusetts.",
-     "link": "https://www.ksl.com/article/51654602/massachusetts-driver-narrowly-escaped-death-after-tree-crashes-in-storm",
-     "published": "2026-12-25T20:35:00+00:00"
+     "title": "Congress bans prediction market bets on deaths and wars — thanks to these Utah lawmakers",
+     "summary": "Prediction markets that are regulated by the federal government could no longer be permitted to allow bets on deaths, assassinations, wars or other certain events under bipartisan legislation that passed Congress on…",
+     "link": "https://www.ksl.com/article/news/business/congress-bans-prediction-market-bets-on-deaths-and-wars--thanks-to-these-utah-lawmakers/51653690",
+     "published": "2026-12-26T11:19:00+00:00"
     },
     {
-     "source": "Salt Lake Tribune",
-     "title": "‘Little jewels of Salt Lake’: These historic ‘Up’ houses are holding on as the city builds up around them",
-     "summary": "These holdouts, including a home once owned by a Utah beer baron, have a few stories to tell.",
-     "link": "https://www.sltrib.com/news/2026/12/26/list-map-salt-lake-citys-historic/",
-     "published": "2026-12-26T13:00:00+00:00"
+     "source": "Deseret News",
+     "title": "Opinion: Will the 120th Congress do what it was elected to do?",
+     "summary": "",
+     "link": "https://www.deseret.com/opinion/2026/12/26/will-the-120th-congress-do-what-it-was-elected-to-do/",
+     "published": "2026-12-26T16:00:00+00:00"
     }
    ]
   },
@@ -162,10 +162,59 @@
    "items": [
     {
      "source": "CBS News",
-     "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
-     "summary": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
-     "link": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
-     "published": "2026-12-26T13:24:09+00:00"
+     "title": "Saturday Sessions: Brandi Carlile plays \"You Without Me\"",
+     "summary": "Eleven-time Grammy Award winner Brandi Carlile has worked with everyone from Soundgarden to Dolly Parton. Her latest album, \"Returning to Myself,\" is up for Best Americana Album among other Grammy nominations. Here's…",
+     "link": "https://www.cbsnews.com/video/saturday-sessions-brandi-carlile-plays-you-without-me/",
+     "published": "2026-12-26T18:59:18+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "Why your electric bills have gone up so much in recent years",
+     "summary": "Average national retail residential electricity prices rose 10.9% from 2024 to 2026, according to the U.S. Energy Information Administration.",
+     "link": "https://www.pbs.org/newshour/economy/why-your-electric-bills-have-gone-up-so-much-in-recent-years",
+     "published": "2026-12-26T18:22:32+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+     "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
+     "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+     "published": "2026-12-26T17:13:16+00:00"
+    },
+    {
+     "source": "CBS News",
+     "title": "This week on \"Sunday Morning\" (Dec. 27)",
+     "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
+     "link": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-27-2026/",
+     "published": "2026-12-26T18:07:36+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
+     "summary": "This is the second stampede involving the distribution of Christmas food in Nigeria, after 19 people died on Friday during a stampede at a Christmas charity event in the southern city of Calabar.",
+     "link": "https://www.pbs.org/newshour/world/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution",
+     "published": "2026-12-26T17:49:14+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
+     "summary": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
+     "link": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
+     "published": "2026-12-26T15:10:21+00:00"
+    },
+    {
+     "source": "CBS News",
+     "title": "Saturday Sessions: Brandi Carlile plays \"Returning to Myself\"",
+     "summary": "Eleven-time Grammy Award winner Brandi Carlile has worked with everyone from Soundgarden to Dolly Parton. Her latest album, \"Returning to Myself,\" is up for Best Americana Album among other Grammy nominations. Here's…",
+     "link": "https://www.cbsnews.com/video/saturday-sessions-brandi-carlile-plays-returning-to-myself/",
+     "published": "2026-12-26T17:45:29+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "Congress' outgoing budget scorekeeper expects U.S. will solve fiscal impasse. It's just unclear when",
+     "summary": "\"We still as a nation come together and solve problems,\" said Phillip Swagel, who will leave the Congressional Budget Office next month after running the agency for more than seven years. \"Maybe we do it a little bit…",
+     "link": "https://www.pbs.org/newshour/economy/congress-outgoing-budget-scorekeeper-expects-u-s-will-solve-fiscal-impasse-its-just-unclear-when",
+     "published": "2026-12-26T17:22:41+00:00"
     },
     {
      "source": "NPR",
@@ -175,60 +224,11 @@
      "published": "2026-12-26T13:00:00+00:00"
     },
     {
-     "source": "PBS NewsHour",
-     "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of U.S. military intervention grow",
-     "summary": "According to the announcement on Thursday night, the downgrade in relations was effective immediately.",
-     "link": "https://www.pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow",
-     "published": "2026-12-25T23:57:42+00:00"
-    },
-    {
      "source": "CBS News",
-     "title": "Dad's holiday season disrupted after \"relatively uncommon\" diagnosis",
-     "summary": "Tyler Beck thought his physical was routine. Then his doctor said he had signs of multiple myeloma and needed more tests.",
-     "link": "https://www.cbsnews.com/news/texas-multiple-myeloma-cancer-diagnosis-treatment/",
-     "published": "2026-12-26T13:00:17+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "Boko Haram attack kills dozens of Chadian soldiers",
-     "summary": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
-     "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-     "published": "2026-12-26T11:32:03+00:00"
-    },
-    {
-     "source": "PBS NewsHour",
-     "title": "West Bank Christians celebrate Christmas amid attacks on homes and churches",
-     "summary": "In Bethlehem, thousands of people gathered in Manger Square this week to celebrate the place where Christians believe Jesus was born. But for the small Christian community that lives on the West Bank, the past few years…",
-     "link": "https://www.pbs.org/newshour/show/west-bank-christians-celebrate-christmas-amid-attacks-on-homes-and-churches",
-     "published": "2026-12-25T23:40:04+00:00"
-    },
-    {
-     "source": "CBS News",
-     "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
-     "summary": "The assault happened Thursday in the Lake Chad region when the armed group stormed a military patrol.",
-     "link": "https://www.cbsnews.com/news/boko-haram-attack-chad/",
-     "published": "2026-12-26T10:49:23+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "How one family went from auto shop owners to environmental campaigners",
-     "summary": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law.",
-     "link": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
-     "published": "2026-12-26T10:00:00+00:00"
-    },
-    {
-     "source": "PBS NewsHour",
-     "title": "Brooks and Capehart on what to expect from Congress, Trump and AI in 2027",
-     "summary": "David Brooks of The Atlantic and Jonathan Capehart of MS NOW join William Brangham to discuss the week in politics, including what the 119th Congress accomplished, what to expect from the incoming Democratic majority…",
-     "link": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-what-to-expect-from-congress-trump-and-ai-in-2027",
-     "published": "2026-12-25T23:35:53+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "Ahead of 2028, Vance navigates the VP trap",
-     "summary": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
-     "link": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
-     "published": "2026-12-26T10:00:00+00:00"
+     "title": "Brandi Carlile shares inspiration behind Grammy-nominated album, \"Returning to Myself\"",
+     "summary": "Eleven-time Grammy Award winner Brandi Carlile has worked with everyone from Soundgarden to Dolly Parton. Her latest album, \"Returning to Myself,\" is up for Best Americana Album among other nominations. She shares the…",
+     "link": "https://www.cbsnews.com/video/brandi-carlile-shares-inspiration-behind-grammy-nominated-album-returning-to-myself/",
+     "published": "2026-12-26T17:42:00+00:00"
     }
    ]
   }
