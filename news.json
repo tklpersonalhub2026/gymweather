@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:03:03.935427+00:00",
+ "updated": "2026-12-26T22:43:22.252607+00:00",
  "sections": [
   {
    "key": "local",
@@ -7,18 +7,18 @@
    "scope": "Park City · Summit · Wasatch",
    "items": [
     {
+     "source": "Park Record",
+     "title": "Park City High School math teacher dies; friends set up Go Fund Me account",
+     "summary": "John Perry, a Park City High School math teacher, died at the age of 42 on Tuesday, a friend, Fritz Edelstein, reported. “Three days ago, his wife, Melissa, woke up to find John had passed away during the night,”…",
+     "link": "https://www.parkrecord.com/2026/12/26/park-city-high-school-math-teacher-dies-friends-set-up-go-fund-me-account/",
+     "published": "2026-12-26T20:29:45+00:00"
+    },
+    {
      "source": "KPCW",
      "title": "Summit County, Park City require all dogs to be leashed",
      "summary": "E-collars help pups run free outside of dog parks and other designated off-leash areas.",
      "link": "https://www.kpcw.org/summit-county/2026-12-26/summit-county-park-city-require-all-dogs-to-be-leashed",
      "published": "2026-12-26T17:44:00+00:00"
-    },
-    {
-     "source": "Park Record",
-     "title": "More Dogs on Main: That’s it for 2026",
-     "summary": "\"That about does it for 2026. It was an interesting year.\" The post More Dogs on Main: That’s it for 2026 appeared first on Park Record .",
-     "link": "https://www.parkrecord.com/2026/12/26/more-dogs-on-main-thats-it-for-2026/",
-     "published": "2026-12-26T15:30:00+00:00"
     },
     {
      "source": "TownLift",
@@ -29,10 +29,10 @@
     },
     {
      "source": "Park Record",
-     "title": "Newest home prices set before rates hit 7%, making winter market different",
-     "summary": "\"The latest numbers for 84060 and 84098 look calm. Here's what they can't show yet, and what buyers and sellers can do about it this winter.\" The post Newest home prices set before rates hit 7%, making winter market…",
-     "link": "https://www.parkrecord.com/2026/12/26/newest-home-prices-set-before-rates-hit-7-making-winter-market-different/",
-     "published": "2026-12-26T15:00:00+00:00"
+     "title": "More Dogs on Main: That’s it for 2026",
+     "summary": "\"That about does it for 2026. It was an interesting year.\" The post More Dogs on Main: That’s it for 2026 appeared first on Park Record .",
+     "link": "https://www.parkrecord.com/2026/12/26/more-dogs-on-main-thats-it-for-2026/",
+     "published": "2026-12-26T15:30:00+00:00"
     },
     {
      "source": "TownLift",
@@ -50,10 +50,10 @@
     },
     {
      "source": "Park Record",
-     "title": "The Porcupine Quill: North Summit’s cautionary school tale",
-     "summary": "\"The high school I attended in Atlanta is still standing, and guess what? My mother graduated from that same school in 1942.\" The post The Porcupine Quill: North Summit’s cautionary school tale appeared first on Park…",
-     "link": "https://www.parkrecord.com/2026/12/26/the-porcupine-quill-north-summits-cautionary-school-tale/",
-     "published": "2026-12-26T14:30:00+00:00"
+     "title": "Newest home prices set before rates hit 7%, making winter market different",
+     "summary": "\"The latest numbers for 84060 and 84098 look calm. Here's what they can't show yet, and what buyers and sellers can do about it this winter.\" The post Newest home prices set before rates hit 7%, making winter market…",
+     "link": "https://www.parkrecord.com/2026/12/26/newest-home-prices-set-before-rates-hit-7-making-winter-market-different/",
+     "published": "2026-12-26T15:00:00+00:00"
     },
     {
      "source": "KPCW",
@@ -70,11 +70,11 @@
      "published": "2026-12-25T17:10:05+00:00"
     },
     {
-     "source": "KPCW",
-     "title": "Arts Council offers free workshop to help artists land festival spots",
-     "summary": "Artists hoping to sell their work at summer arts festival can get some help preparing their applications.",
-     "link": "https://www.kpcw.org/park-city/2026-12-25/arts-council-offers-free-workshop-to-help-artists-land-festival-spots",
-     "published": "2026-12-25T19:04:36+00:00"
+     "source": "Park Record",
+     "title": "The Porcupine Quill: North Summit’s cautionary school tale",
+     "summary": "\"The high school I attended in Atlanta is still standing, and guess what? My mother graduated from that same school in 1942.\" The post The Porcupine Quill: North Summit’s cautionary school tale appeared first on Park…",
+     "link": "https://www.parkrecord.com/2026/12/26/the-porcupine-quill-north-summits-cautionary-school-tale/",
+     "published": "2026-12-26T14:30:00+00:00"
     }
    ]
   },
@@ -85,10 +85,17 @@
    "items": [
     {
      "source": "Deseret News",
-     "title": "Salt Lake Temple Celebration is 100 days away",
+     "title": "Why 2026 was a year of being honored for songwriting for Taylor Swift",
      "summary": "",
-     "link": "https://www.deseret.com/faith/2026/12/26/salt-lake-temple-celebration-begins-in-100-days/",
-     "published": "2026-12-26T17:44:18+00:00"
+     "link": "https://www.deseret.com/entertainment/2026/12/26/taylor-swift-earns-songwriting-recognition-in-2026/",
+     "published": "2026-12-26T21:16:21+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Have You Seen This? Singer-songwriter helps kids reach milestones through beats",
+     "summary": "A passionate singer-songwriter is using her talents to create music for kids with hopes to help them reach milestones while enjoying music.",
+     "link": "https://www.ksl.com/article/51650602/have-you-seen-this-singer-songwriter-helps-kids-reach-milestones-through-beats",
+     "published": "2026-12-26T15:29:11+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -98,18 +105,18 @@
      "published": "2026-12-26T13:01:00+00:00"
     },
     {
-     "source": "KSL",
-     "title": "Latter-day Saints in 2026: The stories that shaped the year",
-     "summary": "Latter-day Saints embraced a new era under church President Dallin H. Oaks in a year marked by record growth, change and preparation for a global celebration.",
-     "link": "https://www.deseret.com/faith/2026/12/26/church-of-jesus-christ-lds-stories-in-2026/",
-     "published": "2026-12-26T11:31:53+00:00"
+     "source": "Deseret News",
+     "title": "Salt Lake Temple Celebration is 100 days away",
+     "summary": "",
+     "link": "https://www.deseret.com/faith/2026/12/26/salt-lake-temple-celebration-begins-in-100-days/",
+     "published": "2026-12-26T17:44:18+00:00"
     },
     {
-     "source": "Deseret News",
-     "title": "2026: A near-unmatched year of Latter-day Saint temple progress",
-     "summary": "",
-     "link": "https://www.deseret.com/faith/2026/12/26/latter-day-saint-temple-progress-accelerates-in-2026/",
-     "published": "2026-12-26T16:41:24+00:00"
+     "source": "KSL",
+     "title": "From doorstep to case manager: Cedar City resident helps polygamous community",
+     "summary": "When Melissa Busse moved to Cedar City in 2019, she never expected her front porch to become a safe haven for polygamous neighbors.",
+     "link": "https://www.ksl.com/article/51652902/from-doorstep-to-case-manager-cedar-city-resident-helps-polygamous-community",
+     "published": "2026-12-26T14:54:36+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -119,18 +126,18 @@
      "published": "2026-12-26T13:01:00+00:00"
     },
     {
-     "source": "KSL",
-     "title": "Salt Lake Temple Celebration is 100 days away",
-     "summary": "After seven years of extensive renovations, the Salt Lake Temple is just 100 days away from opening its doors to the public once again.",
-     "link": "https://www.ksl.com/article/51654780/salt-lake-temple-celebration-is-100-days-away",
-     "published": "2026-12-26T11:24:08+00:00"
+     "source": "Deseret News",
+     "title": "2026: A near-unmatched year of Latter-day Saint temple progress",
+     "summary": "",
+     "link": "https://www.deseret.com/faith/2026/12/26/latter-day-saint-temple-progress-accelerates-in-2026/",
+     "published": "2026-12-26T16:41:24+00:00"
     },
     {
-     "source": "Deseret News",
-     "title": "Deseret News archives: Saga of USS Pueblo hostages a bittersweet reunion",
-     "summary": "",
-     "link": "https://www.deseret.com/utah/2024/12/26/deseret-news-archives-uss-pueblo-hostages-bittersweet-reunion/",
-     "published": "2026-12-26T16:19:30+00:00"
+     "source": "KSL",
+     "title": "A look at Utah's home energy rebate program",
+     "summary": "Utah's Office of Energy Development is looking to launch a home energy rebate program thanks in part to a Biden era law as other states are launching theirs.",
+     "link": "https://www.ksl.com/article/51654462/a-look-at-utahs-home-energy-rebate-program",
+     "published": "2026-12-26T14:06:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -140,18 +147,11 @@
      "published": "2026-12-26T13:00:01+00:00"
     },
     {
-     "source": "KSL",
-     "title": "Congress bans prediction market bets on deaths and wars — thanks to these Utah lawmakers",
-     "summary": "Prediction markets that are regulated by the federal government could no longer be permitted to allow bets on deaths, assassinations, wars or other certain events under bipartisan legislation that passed Congress on…",
-     "link": "https://www.ksl.com/article/news/business/congress-bans-prediction-market-bets-on-deaths-and-wars--thanks-to-these-utah-lawmakers/51653690",
-     "published": "2026-12-26T11:19:00+00:00"
-    },
-    {
      "source": "Deseret News",
-     "title": "Opinion: Will the 120th Congress do what it was elected to do?",
+     "title": "Deseret News archives: Saga of USS Pueblo hostages a bittersweet reunion",
      "summary": "",
-     "link": "https://www.deseret.com/opinion/2026/12/26/will-the-120th-congress-do-what-it-was-elected-to-do/",
-     "published": "2026-12-26T16:00:00+00:00"
+     "link": "https://www.deseret.com/utah/2024/12/26/deseret-news-archives-uss-pueblo-hostages-bittersweet-reunion/",
+     "published": "2026-12-26T16:19:30+00:00"
     }
    ]
   },
@@ -161,18 +161,18 @@
    "scope": "United States",
    "items": [
     {
-     "source": "CBS News",
-     "title": "Saturday Sessions: Brandi Carlile plays \"You Without Me\"",
-     "summary": "Eleven-time Grammy Award winner Brandi Carlile has worked with everyone from Soundgarden to Dolly Parton. Her latest album, \"Returning to Myself,\" is up for Best Americana Album among other Grammy nominations. Here's…",
-     "link": "https://www.cbsnews.com/video/saturday-sessions-brandi-carlile-plays-you-without-me/",
-     "published": "2026-12-26T18:59:18+00:00"
+     "source": "PBS NewsHour",
+     "title": "Kwanzaa marks 60 years as Detroit, New York and other cities host public celebrations",
+     "summary": "Kwanzaa was founded 60 years ago this month by Maulana Karenga, an author, activist and professor. Running from the day after Christmas through New Year's Day, Kwanzaa emerged from the Black Freedom Movement of the…",
+     "link": "https://www.pbs.org/newshour/nation/kwanzaa-marks-60-years-as-detroit-new-york-and-other-cities-host-public-celebrations",
+     "published": "2026-12-26T22:35:30+00:00"
     },
     {
-     "source": "PBS NewsHour",
-     "title": "Why your electric bills have gone up so much in recent years",
-     "summary": "Average national retail residential electricity prices rose 10.9% from 2024 to 2026, according to the U.S. Energy Information Administration.",
-     "link": "https://www.pbs.org/newshour/economy/why-your-electric-bills-have-gone-up-so-much-in-recent-years",
-     "published": "2026-12-26T18:22:32+00:00"
+     "source": "CBS News",
+     "title": "Israel says it targeted Hezbollah's chief of staff in strike",
+     "summary": "The Israeli army said Saturday that it targeted the head of the militant group Hezbollah's military wing in an airstrike south of the Lebanese capital Beirut.",
+     "link": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
+     "published": "2026-12-26T22:32:03+00:00"
     },
     {
      "source": "NPR",
@@ -182,18 +182,18 @@
      "published": "2026-12-26T17:13:16+00:00"
     },
     {
+     "source": "PBS NewsHour",
+     "title": "In recent immigration surge, AP data shows dramatic shift of more women and kids",
+     "summary": "Nationwide, women and children accounted for nearly six of every 10 migrants who crossed the border and were released into the U.S. from October 2018 to July 2025, according to federal data obtained and analyzed…",
+     "link": "https://www.pbs.org/newshour/nation/in-recent-immigration-surge-ap-data-shows-dramatic-shift-of-more-women-and-kids",
+     "published": "2026-12-26T22:10:08+00:00"
+    },
+    {
      "source": "CBS News",
      "title": "This week on \"Sunday Morning\" (Dec. 27)",
      "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
      "link": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-27-2026/",
-     "published": "2026-12-26T18:07:36+00:00"
-    },
-    {
-     "source": "PBS NewsHour",
-     "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
-     "summary": "This is the second stampede involving the distribution of Christmas food in Nigeria, after 19 people died on Friday during a stampede at a Christmas charity event in the southern city of Calabar.",
-     "link": "https://www.pbs.org/newshour/world/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution",
-     "published": "2026-12-26T17:49:14+00:00"
+     "published": "2026-12-26T21:55:50+00:00"
     },
     {
      "source": "NPR",
@@ -204,17 +204,17 @@
     },
     {
      "source": "CBS News",
-     "title": "Saturday Sessions: Brandi Carlile plays \"Returning to Myself\"",
-     "summary": "Eleven-time Grammy Award winner Brandi Carlile has worked with everyone from Soundgarden to Dolly Parton. Her latest album, \"Returning to Myself,\" is up for Best Americana Album among other Grammy nominations. Here's…",
-     "link": "https://www.cbsnews.com/video/saturday-sessions-brandi-carlile-plays-returning-to-myself/",
-     "published": "2026-12-26T17:45:29+00:00"
+     "title": "EPA sensors may have missed Iowa lead azide plume, scientists say",
+     "summary": "The U.S. Army and EPA say the Iowa detonation was not a \"'lead deposition event.\" Former federal government scientists believe EPA sensors may have missed a possible plume, and are conducting independent testing.",
+     "link": "https://www.cbsnews.com/news/scientists-question-epa-sensor-placement-iowa-lead-azide-detonation/",
+     "published": "2026-12-26T21:39:48+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "Congress' outgoing budget scorekeeper expects U.S. will solve fiscal impasse. It's just unclear when",
-     "summary": "\"We still as a nation come together and solve problems,\" said Phillip Swagel, who will leave the Congressional Budget Office next month after running the agency for more than seven years. \"Maybe we do it a little bit…",
-     "link": "https://www.pbs.org/newshour/economy/congress-outgoing-budget-scorekeeper-expects-u-s-will-solve-fiscal-impasse-its-just-unclear-when",
-     "published": "2026-12-26T17:22:41+00:00"
+     "title": "Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months",
+     "summary": "The Israeli strike comes during growing domestic unrest in Lebanon, where Hezbollah has been engaged in an escalating power struggle with the government.",
+     "link": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months",
+     "published": "2026-12-26T21:09:18+00:00"
     },
     {
      "source": "NPR",
@@ -224,11 +224,11 @@
      "published": "2026-12-26T13:00:00+00:00"
     },
     {
-     "source": "CBS News",
-     "title": "Brandi Carlile shares inspiration behind Grammy-nominated album, \"Returning to Myself\"",
-     "summary": "Eleven-time Grammy Award winner Brandi Carlile has worked with everyone from Soundgarden to Dolly Parton. Her latest album, \"Returning to Myself,\" is up for Best Americana Album among other nominations. She shares the…",
-     "link": "https://www.cbsnews.com/video/brandi-carlile-shares-inspiration-behind-grammy-nominated-album-returning-to-myself/",
-     "published": "2026-12-26T17:42:00+00:00"
+     "source": "PBS NewsHour",
+     "title": "European security body breaks leadership stalemate that threatened its monitoring role in Ukraine",
+     "summary": "The governing council of the Organization for Security and Cooperation in Europe unanimously agreed on the countries to chair the security body for the next four years, diplomats said Saturday.",
+     "link": "https://www.pbs.org/newshour/world/european-security-body-breaks-leadership-stalemate-that-threatened-its-monitoring-role-in-ukraine",
+     "published": "2026-12-26T20:25:00+00:00"
     }
    ]
   }
