@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:43:22.252607+00:00",
+ "updated": "2026-12-27T01:58:58.416354+00:00",
  "sections": [
   {
    "key": "local",
@@ -7,18 +7,18 @@
    "scope": "Park City · Summit · Wasatch",
    "items": [
     {
-     "source": "Park Record",
-     "title": "Park City High School math teacher dies; friends set up Go Fund Me account",
-     "summary": "John Perry, a Park City High School math teacher, died at the age of 42 on Tuesday, a friend, Fritz Edelstein, reported. “Three days ago, his wife, Melissa, woke up to find John had passed away during the night,”…",
-     "link": "https://www.parkrecord.com/2026/12/26/park-city-high-school-math-teacher-dies-friends-set-up-go-fund-me-account/",
-     "published": "2026-12-26T20:29:45+00:00"
-    },
-    {
      "source": "KPCW",
      "title": "Summit County, Park City require all dogs to be leashed",
      "summary": "E-collars help pups run free outside of dog parks and other designated off-leash areas.",
      "link": "https://www.kpcw.org/summit-county/2026-12-26/summit-county-park-city-require-all-dogs-to-be-leashed",
      "published": "2026-12-26T17:44:00+00:00"
+    },
+    {
+     "source": "Park Record",
+     "title": "More Dogs on Main: That’s it for 2026",
+     "summary": "\"That about does it for 2026. It was an interesting year.\" The post More Dogs on Main: That’s it for 2026 appeared first on Park Record .",
+     "link": "https://www.parkrecord.com/2026/12/26/more-dogs-on-main-thats-it-for-2026/",
+     "published": "2026-12-26T15:30:00+00:00"
     },
     {
      "source": "TownLift",
@@ -29,10 +29,10 @@
     },
     {
      "source": "Park Record",
-     "title": "More Dogs on Main: That’s it for 2026",
-     "summary": "\"That about does it for 2026. It was an interesting year.\" The post More Dogs on Main: That’s it for 2026 appeared first on Park Record .",
-     "link": "https://www.parkrecord.com/2026/12/26/more-dogs-on-main-thats-it-for-2026/",
-     "published": "2026-12-26T15:30:00+00:00"
+     "title": "Newest home prices set before rates hit 7%, making winter market different",
+     "summary": "\"The latest numbers for 84060 and 84098 look calm. Here's what they can't show yet, and what buyers and sellers can do about it this winter.\" The post Newest home prices set before rates hit 7%, making winter market…",
+     "link": "https://www.parkrecord.com/2026/12/26/newest-home-prices-set-before-rates-hit-7-making-winter-market-different/",
+     "published": "2026-12-26T15:00:00+00:00"
     },
     {
      "source": "TownLift",
@@ -50,10 +50,10 @@
     },
     {
      "source": "Park Record",
-     "title": "Newest home prices set before rates hit 7%, making winter market different",
-     "summary": "\"The latest numbers for 84060 and 84098 look calm. Here's what they can't show yet, and what buyers and sellers can do about it this winter.\" The post Newest home prices set before rates hit 7%, making winter market…",
-     "link": "https://www.parkrecord.com/2026/12/26/newest-home-prices-set-before-rates-hit-7-making-winter-market-different/",
-     "published": "2026-12-26T15:00:00+00:00"
+     "title": "The Porcupine Quill: North Summit’s cautionary school tale",
+     "summary": "\"The high school I attended in Atlanta is still standing, and guess what? My mother graduated from that same school in 1942.\" The post The Porcupine Quill: North Summit’s cautionary school tale appeared first on Park…",
+     "link": "https://www.parkrecord.com/2026/12/26/the-porcupine-quill-north-summits-cautionary-school-tale/",
+     "published": "2026-12-26T14:30:00+00:00"
     },
     {
      "source": "KPCW",
@@ -70,11 +70,11 @@
      "published": "2026-12-25T17:10:05+00:00"
     },
     {
-     "source": "Park Record",
-     "title": "The Porcupine Quill: North Summit’s cautionary school tale",
-     "summary": "\"The high school I attended in Atlanta is still standing, and guess what? My mother graduated from that same school in 1942.\" The post The Porcupine Quill: North Summit’s cautionary school tale appeared first on Park…",
-     "link": "https://www.parkrecord.com/2026/12/26/the-porcupine-quill-north-summits-cautionary-school-tale/",
-     "published": "2026-12-26T14:30:00+00:00"
+     "source": "KPCW",
+     "title": "Arts Council offers free workshop to help artists land festival spots",
+     "summary": "Artists hoping to sell their work at summer arts festival can get some help preparing their applications.",
+     "link": "https://www.kpcw.org/park-city/2026-12-25/arts-council-offers-free-workshop-to-help-artists-land-festival-spots",
+     "published": "2026-12-25T19:04:36+00:00"
     }
    ]
   },
@@ -85,6 +85,27 @@
    "items": [
     {
      "source": "Deseret News",
+     "title": "10 best bites in Utah under $20",
+     "summary": "",
+     "link": "https://www.deseret.com/lifestyle/2026/12/26/the-best-bites-of-2026-in-utah-under-20-dollars/",
+     "published": "2026-12-27T00:36:35+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Hunt for Christmas trees on Cedar Mountain leads to search and rescue efforts",
+     "summary": "A group of people became stuck on Cedar Mountain as they prepared for Christmas celebrations, leading the Iron County Search and Rescue team to mount a snowy rescue.",
+     "link": "https://www.ksl.com/article/51654817/hunt-for-christmas-trees-on-cedar-mountain-leads-to-search-and-rescue-efforts",
+     "published": "2026-12-26T18:44:00+00:00"
+    },
+    {
+     "source": "Salt Lake Tribune",
+     "title": "Opinion: I saw the financial crisis coming. Here’s what I make of this moment.",
+     "summary": "",
+     "link": "https://www.sltrib.com/opinion/commentary/2026/12/25/opinion-i-saw-financial-crisis/",
+     "published": "2026-12-26T13:01:00+00:00"
+    },
+    {
+     "source": "Deseret News",
      "title": "Why 2026 was a year of being honored for songwriting for Taylor Swift",
      "summary": "",
      "link": "https://www.deseret.com/entertainment/2026/12/26/taylor-swift-earns-songwriting-recognition-in-2026/",
@@ -92,16 +113,16 @@
     },
     {
      "source": "KSL",
-     "title": "Have You Seen This? Singer-songwriter helps kids reach milestones through beats",
-     "summary": "A passionate singer-songwriter is using her talents to create music for kids with hopes to help them reach milestones while enjoying music.",
-     "link": "https://www.ksl.com/article/51650602/have-you-seen-this-singer-songwriter-helps-kids-reach-milestones-through-beats",
-     "published": "2026-12-26T15:29:11+00:00"
+     "title": "During 2018-2025 immigration, AP data shows a shift toward more women and kids",
+     "summary": "Federal data analyzed by the Associated Press show more women and children crossed the border into U.S. cities between 2018 and 2025. It's a dramatic shift from just years past, when migrants were predominantly men.",
+     "link": "https://www.ksl.com/article/51654692/during-2018-2025-immigration-ap-data-shows-a-shift-toward-more-women-and-kids",
+     "published": "2026-12-26T18:02:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
-     "title": "Opinion: I saw the financial crisis coming. Here’s what I make of this moment.",
+     "title": "Letter: Nothing exceeds like excess: Here’s why Trump needs two presidential libraries.",
      "summary": "",
-     "link": "https://www.sltrib.com/opinion/commentary/2026/12/25/opinion-i-saw-financial-crisis/",
+     "link": "https://www.sltrib.com/opinion/letters/2026/12/26/letter-nothing-exceeds-like-excess/",
      "published": "2026-12-26T13:01:00+00:00"
     },
     {
@@ -113,31 +134,10 @@
     },
     {
      "source": "KSL",
-     "title": "From doorstep to case manager: Cedar City resident helps polygamous community",
-     "summary": "When Melissa Busse moved to Cedar City in 2019, she never expected her front porch to become a safe haven for polygamous neighbors.",
-     "link": "https://www.ksl.com/article/51652902/from-doorstep-to-case-manager-cedar-city-resident-helps-polygamous-community",
-     "published": "2026-12-26T14:54:36+00:00"
-    },
-    {
-     "source": "Salt Lake Tribune",
-     "title": "Letter: Nothing exceeds like excess: Here’s why Trump needs two presidential libraries.",
-     "summary": "",
-     "link": "https://www.sltrib.com/opinion/letters/2026/12/26/letter-nothing-exceeds-like-excess/",
-     "published": "2026-12-26T13:01:00+00:00"
-    },
-    {
-     "source": "Deseret News",
-     "title": "2026: A near-unmatched year of Latter-day Saint temple progress",
-     "summary": "",
-     "link": "https://www.deseret.com/faith/2026/12/26/latter-day-saint-temple-progress-accelerates-in-2026/",
-     "published": "2026-12-26T16:41:24+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "A look at Utah's home energy rebate program",
-     "summary": "Utah's Office of Energy Development is looking to launch a home energy rebate program thanks in part to a Biden era law as other states are launching theirs.",
-     "link": "https://www.ksl.com/article/51654462/a-look-at-utahs-home-energy-rebate-program",
-     "published": "2026-12-26T14:06:00+00:00"
+     "title": "Utah boy with prosthetic meets Paralympian 'Dancing with the Stars' champion",
+     "summary": "Paralympian Ezra Frech inspired the world on \"Dancing with the Stars,\" and two young boys from Utah got to watch the historic event up close after meeting their hero.",
+     "link": "https://www.ksl.com/article/51653623/utah-boy-with-prosthetic-meets-paralympian-dancing-with-the-stars-champion",
+     "published": "2026-12-26T17:33:50+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -147,11 +147,11 @@
      "published": "2026-12-26T13:00:01+00:00"
     },
     {
-     "source": "Deseret News",
-     "title": "Deseret News archives: Saga of USS Pueblo hostages a bittersweet reunion",
-     "summary": "",
-     "link": "https://www.deseret.com/utah/2024/12/26/deseret-news-archives-uss-pueblo-hostages-bittersweet-reunion/",
-     "published": "2026-12-26T16:19:30+00:00"
+     "source": "KSL",
+     "title": "Man convicted for torturing cat gets probation despite petition seeking maximum penalty",
+     "summary": "A man who admitted to torturing a cat was ordered spend time in probation, doing community service after accepting a plea deal.",
+     "link": "https://www.ksl.com/article/51653699/man-convicted-for-torturing-cat-gets-probation-despite-petition-seeking-maximum-penalty",
+     "published": "2026-12-26T16:47:54+00:00"
     }
    ]
   },
@@ -161,6 +161,20 @@
    "scope": "United States",
    "items": [
     {
+     "source": "CBS News",
+     "title": "Tensions between U.S., Cuba continue to rise",
+     "summary": "As President Trump weighs possible military action against Cuba, a U.S. Navy warship was spotted off Cuba's coast this week, stoking fears in the region. Olivia Rinaldi has the latest.",
+     "link": "https://www.cbsnews.com/video/tensions-between-us-cuba-continue-to-rise/",
+     "published": "2026-12-27T01:49:03+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+     "summary": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
+     "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+     "published": "2026-12-26T23:30:51+00:00"
+    },
+    {
      "source": "PBS NewsHour",
      "title": "Kwanzaa marks 60 years as Detroit, New York and other cities host public celebrations",
      "summary": "Kwanzaa was founded 60 years ago this month by Maulana Karenga, an author, activist and professor. Running from the day after Christmas through New Year's Day, Kwanzaa emerged from the Black Freedom Movement of the…",
@@ -169,17 +183,10 @@
     },
     {
      "source": "CBS News",
-     "title": "Israel says it targeted Hezbollah's chief of staff in strike",
-     "summary": "The Israeli army said Saturday that it targeted the head of the militant group Hezbollah's military wing in an airstrike south of the Lebanese capital Beirut.",
-     "link": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
-     "published": "2026-12-26T22:32:03+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-     "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
-     "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-     "published": "2026-12-26T17:13:16+00:00"
+     "title": "U.S. lawmakers warn Trump against military action in Cuba",
+     "summary": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so without approval from Congress could be unconstitutional.",
+     "link": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+     "published": "2026-12-27T01:31:00+00:00"
     },
     {
      "source": "PBS NewsHour",
@@ -189,25 +196,18 @@
      "published": "2026-12-26T22:10:08+00:00"
     },
     {
-     "source": "CBS News",
-     "title": "This week on \"Sunday Morning\" (Dec. 27)",
-     "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-     "link": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-27-2026/",
-     "published": "2026-12-26T21:55:50+00:00"
-    },
-    {
      "source": "NPR",
-     "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
-     "summary": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
-     "link": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
-     "published": "2026-12-26T15:10:21+00:00"
+     "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+     "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
+     "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+     "published": "2026-12-26T17:13:16+00:00"
     },
     {
      "source": "CBS News",
-     "title": "EPA sensors may have missed Iowa lead azide plume, scientists say",
-     "summary": "The U.S. Army and EPA say the Iowa detonation was not a \"'lead deposition event.\" Former federal government scientists believe EPA sensors may have missed a possible plume, and are conducting independent testing.",
-     "link": "https://www.cbsnews.com/news/scientists-question-epa-sensor-placement-iowa-lead-azide-detonation/",
-     "published": "2026-12-26T21:39:48+00:00"
+     "title": "Israel says it targeted Hezbollah's chief of staff in strike",
+     "summary": "The Israeli army said Saturday that it targeted the head of the militant group Hezbollah's military wing in an airstrike south of the Lebanese capital Beirut.",
+     "link": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
+     "published": "2026-12-26T22:32:03+00:00"
     },
     {
      "source": "PBS NewsHour",
@@ -218,17 +218,17 @@
     },
     {
      "source": "NPR",
-     "title": "Perspective: Another year, another chat with the man in the big red suit",
-     "summary": "Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. What did Scott do wrong this year, and what's his Christmas wish?",
-     "link": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
-     "published": "2026-12-26T13:00:00+00:00"
+     "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
+     "summary": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
+     "link": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
+     "published": "2026-12-26T15:10:21+00:00"
     },
     {
-     "source": "PBS NewsHour",
-     "title": "European security body breaks leadership stalemate that threatened its monitoring role in Ukraine",
-     "summary": "The governing council of the Organization for Security and Cooperation in Europe unanimously agreed on the countries to chair the security body for the next four years, diplomats said Saturday.",
-     "link": "https://www.pbs.org/newshour/world/european-security-body-breaks-leadership-stalemate-that-threatened-its-monitoring-role-in-ukraine",
-     "published": "2026-12-26T20:25:00+00:00"
+     "source": "CBS News",
+     "title": "This week on \"Sunday Morning\" (Dec. 27)",
+     "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
+     "link": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-27-2026/",
+     "published": "2026-12-26T21:55:50+00:00"
     }
    ]
   }
