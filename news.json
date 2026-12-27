@@ -1,11 +1,25 @@
 {
- "updated": "2026-12-27T15:43:24.415988+00:00",
+ "updated": "2026-12-27T20:10:28.421336+00:00",
  "sections": [
   {
    "key": "local",
    "title": "LOCAL",
    "scope": "Park City · Summit · Wasatch",
    "items": [
+    {
+     "source": "Park Record",
+     "title": "Journalism Matters: Park City in 100 years; can we imagine?",
+     "summary": "The Egyptian’s time capsule got me thinking. The theater capped 2026, its 100th year, packing memories together and burying them to be dug up 100 years from now. The place opened on Christmas Day 1926 and has occupied…",
+     "link": "https://www.parkrecord.com/2026/12/27/journalism-matters-park-city-in-100-years-can-we-imagine/",
+     "published": "2026-12-27T18:29:52+00:00"
+    },
+    {
+     "source": "TownLift",
+     "title": "National parks will waive entrance fees on 5 days in 2027",
+     "summary": "SALT LAKE CITY — The National Park Service will waive entrance fees for U.S. residents on five days in 2027, including Presidents Day, Veterans Day, and the agency’s anniversary. The",
+     "link": "https://townlift.com/2026/12/national-parks-will-waive-entrance-fees-on-5-days-in-2027/",
+     "published": "2026-12-27T18:08:39+00:00"
+    },
     {
      "source": "KPCW",
      "title": "Summit County, Park City require all dogs to be leashed",
@@ -28,6 +42,13 @@
      "published": "2026-12-26T15:03:41+00:00"
     },
     {
+     "source": "KPCW",
+     "title": "Park City volunteers help track climate trends for National Weather Service",
+     "summary": "A handful of Park City residents are part of a nationwide network of volunteer weather observers.",
+     "link": "https://www.kpcw.org/park-city/2026-12-25/park-city-volunteers-help-track-climate-trends-for-national-weather-service",
+     "published": "2026-12-25T20:11:50+00:00"
+    },
+    {
      "source": "Park Record",
      "title": "Newest home prices set before rates hit 7%, making winter market different",
      "summary": "\"The latest numbers for 84060 and 84098 look calm. Here's what they can't show yet, and what buyers and sellers can do about it this winter.\" The post Newest home prices set before rates hit 7%, making winter market…",
@@ -43,10 +64,10 @@
     },
     {
      "source": "KPCW",
-     "title": "Park City volunteers help track climate trends for National Weather Service",
-     "summary": "A handful of Park City residents are part of a nationwide network of volunteer weather observers.",
-     "link": "https://www.kpcw.org/park-city/2026-12-25/park-city-volunteers-help-track-climate-trends-for-national-weather-service",
-     "published": "2026-12-25T20:11:50+00:00"
+     "title": "How Wasatch Back cities light their streets each holiday season",
+     "summary": "Every holiday season, Wasatch Back cities illuminate their streets with festive lights, wreaths and ribbons. Here's what it takes to make towns shine each winter.",
+     "link": "https://www.kpcw.org/park-city/2026-12-25/how-wasatch-back-cities-light-their-streets-each-holiday-season",
+     "published": "2026-12-25T19:19:58+00:00"
     },
     {
      "source": "Park Record",
@@ -54,27 +75,6 @@
      "summary": "\"The high school I attended in Atlanta is still standing, and guess what? My mother graduated from that same school in 1942.\" The post The Porcupine Quill: North Summit’s cautionary school tale appeared first on Park…",
      "link": "https://www.parkrecord.com/2026/12/26/the-porcupine-quill-north-summits-cautionary-school-tale/",
      "published": "2026-12-26T14:30:00+00:00"
-    },
-    {
-     "source": "KPCW",
-     "title": "How Wasatch Back cities light their streets each holiday season",
-     "summary": "Every holiday season, Wasatch Back cities illuminate their streets with festive lights, wreaths and ribbons. Here's what it takes to make towns shine each winter.",
-     "link": "https://www.kpcw.org/park-city/2026-12-25/how-wasatch-back-cities-light-their-streets-each-holiday-season",
-     "published": "2026-12-25T19:19:58+00:00"
-    },
-    {
-     "source": "TownLift",
-     "title": "Horse-drawn wagons deliver food and Christmas cheer in Francis",
-     "summary": "An inaugural holiday food drive brings together High Star Ranch residents, city staff and local equestrians to support the Kamas food pantry.",
-     "link": "https://townlift.com/2026/12/horse-drawn-wagons-deliver-food-and-christmas-cheer-in-francis/",
-     "published": "2026-12-25T17:10:05+00:00"
-    },
-    {
-     "source": "KPCW",
-     "title": "Arts Council offers free workshop to help artists land festival spots",
-     "summary": "Artists hoping to sell their work at summer arts festival can get some help preparing their applications.",
-     "link": "https://www.kpcw.org/park-city/2026-12-25/arts-council-offers-free-workshop-to-help-artists-land-festival-spots",
-     "published": "2026-12-25T19:04:36+00:00"
     }
    ]
   },
@@ -91,6 +91,48 @@
      "published": "2026-12-27T20:07:00+00:00"
     },
     {
+     "source": "Deseret News",
+     "title": "Deseret News archives: Dian Fossey gave her all to save the gorillas",
+     "summary": "",
+     "link": "https://www.deseret.com/utah/2024/12/27/deseret-news-archives-dian-fossey-gave-her-all-to-save-the-gorillas/",
+     "published": "2026-12-27T19:36:52+00:00"
+    },
+    {
+     "source": "Salt Lake Tribune",
+     "title": "Man, 18, killed in Midvale; suspect in custody, police say",
+     "summary": "Unified Police say a man, 18, was killed in Midvale early Sunday morning.",
+     "link": "https://www.sltrib.com/news/2026/12/27/18-year-old-man-killed-midvale/",
+     "published": "2026-12-27T16:35:33+00:00"
+    },
+    {
+     "source": "Deseret News",
+     "title": "Where Giving Machine donations go — and how they’re managed",
+     "summary": "",
+     "link": "https://www.deseret.com/faith/2026/12/27/how-giving-machine-donations-are-used-and-managed/",
+     "published": "2026-12-27T19:00:00+00:00"
+    },
+    {
+     "source": "Salt Lake Tribune",
+     "title": "This week from Bagley: The year ahead; GOP incumbents and Utah elections",
+     "summary": "This week's cartoons from The Salt Lake Tribune's Pat Bagley.",
+     "link": "https://www.sltrib.com/opinion/bagley/2026/12/27/this-week-bagley-year-ahead-gop/",
+     "published": "2026-12-27T16:34:00+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Family seeks answers after Oregon police officer fatally shoots American Fork woman",
+     "summary": "After a 26-year-old woman traveling to see her family in Utah for Christmas was shot and killed by a police officer in rural Oregon, her relatives say details about the shooting are sparse.",
+     "link": "https://www.ksl.com/article/news/utah/police-and-courts/family-seeks-answers-after-oregon-police-officer-fatally-shoots-american-fork-woman/51654891",
+     "published": "2026-12-27T12:32:00+00:00"
+    },
+    {
+     "source": "Deseret News",
+     "title": "From doorstep to case manager: Utah woman helps polygamous community",
+     "summary": "When Melissa Busse moved to Cedar City in 2019, she never expected her front porch to become a safe haven for polygamous neighbors.",
+     "link": "https://www.deseret.com/utah/2026/12/27/cedar-city-resident-helps-polygamous-community/",
+     "published": "2026-12-27T18:38:07+00:00"
+    },
+    {
      "source": "Salt Lake Tribune",
      "title": "The editorial board and readers agree: Lt. Gov. Deidre Henderson is Utahn of the Year",
      "summary": "“This year, when Lt. Gov. Deidre Henderson caught the attention of the media, it was for something of which the state of Utah can be proud,” The Salt Lake Tribune editorial board writes. “We all owe her a debt of…",
@@ -98,32 +140,11 @@
      "published": "2026-12-27T13:05:00+00:00"
     },
     {
-     "source": "Deseret News",
-     "title": "Top faith stories that shaped American religious life in 2026",
-     "summary": "",
-     "link": "https://www.deseret.com/faith/2026/12/27/top-faith-religion-stories-from-2026/",
-     "published": "2026-12-27T11:00:00+00:00"
-    },
-    {
-     "source": "Salt Lake Tribune",
-     "title": "Letter: Blue wave or not, Utah’s maps are still rigged",
-     "summary": "",
-     "link": "https://www.sltrib.com/opinion/letters/2026/12/27/letter-blue-wave-or-not-utahs-maps/",
-     "published": "2026-12-27T13:01:00+00:00"
-    },
-    {
-     "source": "Deseret News",
-     "title": "Opinion: What happens when the internet becomes unusable?",
-     "summary": "",
-     "link": "https://www.deseret.com/opinion/2026/12/27/the-internet-is-becoming-unusable-hackers-ai/",
-     "published": "2026-12-27T11:00:00+00:00"
-    },
-    {
      "source": "KSL",
-     "title": "Probation for 2nd man accused of selling cocaine to teenagers in Park City",
-     "summary": "Two Park City men were recently ordered to spend three years on court-supervised probation after they were accused of selling cocaine to teenagers.",
-     "link": "https://www.ksl.com/article/51654189/probation-for-2nd-man-accused-of-selling-cocaine-to-teenagers-in-park-city",
-     "published": "2026-12-27T07:04:57+00:00"
+     "title": "Construction begins on first housing project tied to Salt Lake City's newest district",
+     "summary": "Rocky Mountain Power's old campus on Salt Lake City's west side will soon become more residential.",
+     "link": "https://www.ksl.com/article/51653683/construction-begins-on-first-housing-project-tied-to-salt-lake-citys-newest-district",
+     "published": "2026-12-27T12:04:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -131,27 +152,6 @@
      "summary": "",
      "link": "https://www.sltrib.com/opinion/letters/2026/12/27/letter-rebuttal-lds-apostle/",
      "published": "2026-12-27T13:01:00+00:00"
-    },
-    {
-     "source": "Deseret News",
-     "title": "Reports of religion’s demise are greatly exaggerated",
-     "summary": "",
-     "link": "https://www.deseret.com/faith/2026/12/27/the-state-of-religion-in-2026/",
-     "published": "2026-12-27T11:00:00+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "Uintah Middle School to close; officials cite declining enrollment, rising costs",
-     "summary": "Uintah Middle School will close its doors for good at the conclusion of the school year after the Uintah School District's board voted 4-1 Tuesday to close the school.",
-     "link": "https://www.ksl.com/article/51654270/uintah-middle-school-to-close-officials-cite-declining-enrollment-rising-costs",
-     "published": "2026-12-26T22:21:09+00:00"
-    },
-    {
-     "source": "Salt Lake Tribune",
-     "title": "Utah’s largest city without a hotel books a million-dollar tax break and public land deal to get one",
-     "summary": "The hotel will be part of the suburb's burgeoning city center.",
-     "link": "https://www.sltrib.com/news/2026/12/27/new-millcreek-common-hyatt-studios/",
-     "published": "2026-12-27T13:00:00+00:00"
     }
    ]
   },
@@ -161,11 +161,39 @@
    "scope": "United States",
    "items": [
     {
+     "source": "PBS NewsHour",
+     "title": "Trump targets Somali remittances in new national security move",
+     "summary": "Trump's announcement comes a week after his administration moved to deport more than 4,000 Somali refugees, an action temporarily halted by a judge.",
+     "link": "https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move",
+     "published": "2026-12-27T20:01:16+00:00"
+    },
+    {
      "source": "CBS News",
-     "title": "\"Hail and Farewell\": A tribute to those we lost in 2026",
-     "summary": "\"Sunday Morning\" looks back at some of the newsworthy men and women who passed away this year – storytellers, musicians, activists and innovators who'd touched us with their creativity and humanity.",
-     "link": "https://www.cbsnews.com/news/hail-and-farewell-a-tribute-to-those-we-lost-in-2026/",
-     "published": "2026-12-27T15:39:59+00:00"
+     "title": "Potential nor'easter could cause another holiday travel headache",
+     "summary": "The West Coast is also looking at more rain and snow at the beginning of the week.",
+     "link": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
+     "published": "2026-12-27T19:58:12+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+     "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+     "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+     "published": "2026-12-27T19:07:38+00:00"
+    },
+    {
+     "source": "CBS News",
+     "title": "Full transcript of \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
+     "summary": "On this \"Face the Nation with Margaret Brennan\" broadcast, CBS News political correspondents join Margaret Brennan.",
+     "link": "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-27-2026/",
+     "published": "2026-12-27T19:46:44+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "Eisenkot vows a 'firm hand' after violent anti-government protests, and other Middle East news",
+     "summary": "Here is the latest news from the Middle East on Sunday.",
+     "link": "https://www.pbs.org/newshour/world/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-middle-east-news",
+     "published": "2026-12-27T19:29:30+00:00"
     },
     {
      "source": "NPR",
@@ -176,17 +204,17 @@
     },
     {
      "source": "PBS NewsHour",
-     "title": "Kwanzaa marks 60 years as Detroit, New York and other cities host public celebrations",
-     "summary": "Kwanzaa was founded 60 years ago this month by Maulana Karenga, an author, activist and professor. Running from the day after Christmas through New Year's Day, Kwanzaa emerged from the Black Freedom Movement of the…",
-     "link": "https://www.pbs.org/newshour/nation/kwanzaa-marks-60-years-as-detroit-new-york-and-other-cities-host-public-celebrations",
-     "published": "2026-12-26T22:35:30+00:00"
+     "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+     "summary": "The outbreak is caused by the rare Bundibugyo virus, for which there is no approved vaccine or specific treatment, but trials are underway.",
+     "link": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+     "published": "2026-12-27T19:08:05+00:00"
     },
     {
      "source": "CBS News",
-     "title": "This week on \"Sunday Morning\" (Dec. 27)",
-     "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-     "link": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-27-2026/",
-     "published": "2026-12-27T15:32:57+00:00"
+     "title": "CBS News correspondents share the biggest stories of 2026 and what's ahead for 2027",
+     "summary": "Nancy Cordes, Weijia Jiang, Caitlin Huey-Burns, Nikole Killion and Jan Crawford join \"Face the Nation with Margaret Brennan\" to discuss the biggest stories of 2026 and what's ahead in 2027. Editor's note: This segment…",
+     "link": "https://www.cbsnews.com/video/cbs-news-correspondents-share-the-biggest-stories-of-2026-and-whats-ahead-for-2027/",
+     "published": "2026-12-27T18:24:01+00:00"
     },
     {
      "source": "NPR",
@@ -196,39 +224,11 @@
      "published": "2026-12-27T12:00:00+00:00"
     },
     {
-     "source": "PBS NewsHour",
-     "title": "In recent immigration surge, AP data shows dramatic shift of more women and kids",
-     "summary": "Nationwide, women and children accounted for nearly six of every 10 migrants who crossed the border and were released into the U.S. from October 2018 to July 2025, according to federal data obtained and analyzed…",
-     "link": "https://www.pbs.org/newshour/nation/in-recent-immigration-surge-ap-data-shows-dramatic-shift-of-more-women-and-kids",
-     "published": "2026-12-26T22:10:08+00:00"
-    },
-    {
      "source": "CBS News",
-     "title": "Nature: Sunrise on the Texas Gulf Coast",
-     "summary": "We leave you this last Sunday morning of 2026 with sunrise at Aransas Bay on the Texas Gulf Coast. Videographer: Scot Miller.",
-     "link": "https://www.cbsnews.com/video/nature-sunrise-on-the-texas-gulf-coast/",
-     "published": "2026-12-27T15:30:28+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
-     "summary": "Over the course of a week, we'll send you the essentials of gaining muscle and strength, based on the latest research and interviews with some of the leading experts in the world. Sign up here.",
-     "link": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
-     "published": "2026-12-27T10:01:00+00:00"
-    },
-    {
-     "source": "PBS NewsHour",
-     "title": "Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months",
-     "summary": "The Israeli strike comes during growing domestic unrest in Lebanon, where Hezbollah has been engaged in an escalating power struggle with the government.",
-     "link": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months",
-     "published": "2026-12-26T21:09:18+00:00"
-    },
-    {
-     "source": "CBS News",
-     "title": "CBS News annual correspondents panel",
-     "summary": "As is annual tradition, Margaret Brennan sat down with CBS News Washington Correspondents to look ahead at what we can expect at the White House, on the hill, and in the courts. Joining Margaret are CBS News Chief White…",
-     "link": "https://www.cbsnews.com/video/cbs-news-annual-correspondents-panel-122126/",
-     "published": "2026-12-27T15:30:24+00:00"
+     "title": "CBS News national security experts on the current state of the AI threat",
+     "summary": "CBS News national security contributors Chris Krebs and Samantha Vinograd join our top national security correspondents, Nicole Sganga and Olivia Gazis, to discuss tech and AI as we look ahead to 2027. Editor's note…",
+     "link": "https://www.cbsnews.com/video/cbs-news-national-security-experts-on-the-current-state-of-the-ai-threat/",
+     "published": "2026-12-27T18:23:11+00:00"
     }
    ]
   }
