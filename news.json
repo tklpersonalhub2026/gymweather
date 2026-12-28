@@ -1,11 +1,25 @@
 {
- "updated": "2026-12-28T05:59:14.910488+00:00",
+ "updated": "2026-12-28T16:18:08.909445+00:00",
  "sections": [
   {
    "key": "local",
    "title": "LOCAL",
    "scope": "Park City · Summit · Wasatch",
    "items": [
+    {
+     "source": "KPCW",
+     "title": "Save Our Canyons raises concerns over fuel pipeline that could cross Summit County",
+     "summary": "The conservation nonprofit wants HF Sinclair to expand its existing Pioneer Pipeline through Weber Canyon rather than build a new line that could cross protected watershed areas.",
+     "link": "https://www.kpcw.org/local-news/2026-12-24/save-our-canyons-raises-concerns-over-fuel-pipeline-that-could-cross-summit-county",
+     "published": "2026-12-28T21:15:00+00:00"
+    },
+    {
+     "source": "TownLift",
+     "title": "Kimball Arts Festival and Utah Arts Festival issue call for artists",
+     "summary": "PARK CITY, Utah – The Park City Kimball Arts Festival is calling for artists for their 2027 event, which will run Aug. 6–8. The deadline to apply is Feb. 7,",
+     "link": "https://townlift.com/2026/12/kimball-arts-festival-and-utah-arts-festival-issue-call-for-artists/",
+     "published": "2026-12-28T16:02:40+00:00"
+    },
     {
      "source": "Park Record",
      "title": "Journalism Matters: Park City in 100 years; can we imagine?",
@@ -42,13 +56,6 @@
      "published": "2026-12-26T15:03:41+00:00"
     },
     {
-     "source": "KPCW",
-     "title": "Park City volunteers help track climate trends for National Weather Service",
-     "summary": "A handful of Park City residents are part of a nationwide network of volunteer weather observers.",
-     "link": "https://www.kpcw.org/park-city/2026-12-25/park-city-volunteers-help-track-climate-trends-for-national-weather-service",
-     "published": "2026-12-25T20:11:50+00:00"
-    },
-    {
      "source": "Park Record",
      "title": "Newest home prices set before rates hit 7%, making winter market different",
      "summary": "\"The latest numbers for 84060 and 84098 look calm. Here's what they can't show yet, and what buyers and sellers can do about it this winter.\" The post Newest home prices set before rates hit 7%, making winter market…",
@@ -56,18 +63,11 @@
      "published": "2026-12-26T15:00:00+00:00"
     },
     {
-     "source": "TownLift",
-     "title": "Trailblazers: Steve Graff and a life built in the mountains",
-     "summary": "From ski patrol and building mountain bike trails to helping shape Deer Valley’s future, Graff has spent more than three decades cultivating a life rooted in the mountains and the Park City community.",
-     "link": "https://townlift.com/2026/12/trailblazers-steve-graff-and-a-life-built-in-the-mountains/",
-     "published": "2026-12-25T21:24:14+00:00"
-    },
-    {
      "source": "KPCW",
-     "title": "How Wasatch Back cities light their streets each holiday season",
-     "summary": "Every holiday season, Wasatch Back cities illuminate their streets with festive lights, wreaths and ribbons. Here's what it takes to make towns shine each winter.",
-     "link": "https://www.kpcw.org/park-city/2026-12-25/how-wasatch-back-cities-light-their-streets-each-holiday-season",
-     "published": "2026-12-25T19:19:58+00:00"
+     "title": "Park City volunteers help track climate trends for National Weather Service",
+     "summary": "A handful of Park City residents are part of a nationwide network of volunteer weather observers.",
+     "link": "https://www.kpcw.org/park-city/2026-12-25/park-city-volunteers-help-track-climate-trends-for-national-weather-service",
+     "published": "2026-12-25T20:11:50+00:00"
     },
     {
      "source": "Park Record",
@@ -85,73 +85,73 @@
    "items": [
     {
      "source": "Deseret News",
-     "title": "I followed researchers past Lake Powell’s shores. This is what I saw",
+     "title": "Here’s what to know about the U.S. military strikes on Cuba",
      "summary": "",
-     "link": "https://www.deseret.com/environment/2026/12/27/a-trip-into-glen-canyon-from-lake-powell/",
-     "published": "2026-12-28T01:00:00+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "Bingham Healthcare gets $17.1M for major medical transformation",
-     "summary": "Bingham Healthcare is preparing for a major transformation after receiving more than $17 million in federal funding to improve healthcare services in Blackfoot and surrounding communities.",
-     "link": "https://www.ksl.com/article/51654753/bingham-healthcare-gets-171m-for-major-medical-transformation",
-     "published": "2026-12-27T20:52:00+00:00"
+     "link": "https://www.deseret.com/u-s-world/2026/12/28/us-strikes-in-cuba/",
+     "published": "2026-12-28T15:34:56+00:00"
     },
     {
      "source": "Salt Lake Tribune",
-     "title": "Man, 18, killed in Midvale; suspect in custody, police say",
-     "summary": "Unified Police say a man, 18, was killed in Midvale early Sunday morning.",
-     "link": "https://www.sltrib.com/news/2026/12/27/18-year-old-man-killed-midvale/",
-     "published": "2026-12-27T16:35:33+00:00"
+     "title": "Voices: I’m an esthetician. Utah’s reduced training requirements should worry you.",
+     "summary": "“I’m an esthetician,” Holly Asay writes in an op-ed. “Utah’s reduced training requirements should worry you.”",
+     "link": "https://www.sltrib.com/opinion/commentary/2026/12/28/voices-reduced-training/",
+     "published": "2026-12-28T13:05:00+00:00"
     },
     {
      "source": "KSL",
-     "title": "South Ogden woman sentenced to 120 days of jail for abusing 'vulnerable' roommate",
-     "summary": "A South Ogden woman has been sentenced to 120 days in jail for abusing her roommate, who suffers from an unspecified mental condition.",
-     "link": "https://www.ksl.com/article/51652892/south-ogden-woman-sentenced-to-120-days-of-jail-for-abusing-vulnerable-roommate",
-     "published": "2026-12-27T20:05:00+00:00"
+     "title": "US launches airstrikes on Cuba, a major escalation after threatening the island for months",
+     "summary": "The U.S. attacked a Cuban naval shipyard in a dramatic escalation by President Donald Trump, who said Monday he was using the airstrikes to target the island's drone and missile program.",
+     "link": "https://www.ksl.com/article/51654964/us-launches-airstrikes-on-cuba-a-major-escalation-after-threatening-the-island-for-months",
+     "published": "2026-12-28T06:27:43+00:00"
+    },
+    {
+     "source": "Salt Lake Tribune",
+     "title": "Letter: The politicians who stood up to Trump when it mattered most deserve to be honored",
+     "summary": "",
+     "link": "https://www.sltrib.com/opinion/letters/2026/12/27/letter-politicians-who-stood-up/",
+     "published": "2026-12-28T13:01:00+00:00"
     },
     {
      "source": "Deseret News",
-     "title": "Deseret News archives: Dian Fossey gave her all to save the gorillas",
+     "title": "The year’s top AI stories — assembled by a human",
      "summary": "",
-     "link": "https://www.deseret.com/utah/2024/12/27/deseret-news-archives-dian-fossey-gave-her-all-to-save-the-gorillas/",
-     "published": "2026-12-27T19:36:52+00:00"
-    },
-    {
-     "source": "Salt Lake Tribune",
-     "title": "This week from Bagley: The year ahead; GOP incumbents and Utah elections",
-     "summary": "This week's cartoons from The Salt Lake Tribune's Pat Bagley.",
-     "link": "https://www.sltrib.com/opinion/bagley/2026/12/27/this-week-bagley-year-ahead-gop/",
-     "published": "2026-12-27T16:34:00+00:00"
+     "link": "https://www.deseret.com/business/2026/12/28/ai-artificial-intelligence-jensen-huang-nvidia-openai-anthropic-investment-stock-market-extinction-event/",
+     "published": "2026-12-28T11:00:00+00:00"
     },
     {
      "source": "KSL",
-     "title": "Powerful nor'easter poised to strike 14-state region to start year's final week",
-     "summary": "A ferocious East Coast storm was poised to disrupt travelers returning from a holiday weekend Monday or commuting in the year's final week.",
-     "link": "https://www.ksl.com/article/51654888/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week",
-     "published": "2026-12-27T19:35:00+00:00"
+     "title": "To help farmers and the Great Salt Lake, Utah researchers explore potential for a new cash crop",
+     "summary": "Saffron is far from economically viable, but a team at BYU is working to change that.",
+     "link": "https://www.ksl.com/article/51654922/to-help-farmers-and-the-great-salt-lake-utah-researchers-explore-potential-for-a-new-cash-crop",
+     "published": "2026-12-28T06:20:18+00:00"
+    },
+    {
+     "source": "Salt Lake Tribune",
+     "title": "Here’s what’s happening in southern Utah this week, Dec. 28-Jan. 3",
+     "summary": "Here's a roundup of what's happening in southern Utah this week, from Dec. 28-Jan. 3.",
+     "link": "https://www.sltrib.com/news/2026/12/28/heres-whats-happening-southern/",
+     "published": "2026-12-28T13:00:01+00:00"
     },
     {
      "source": "Deseret News",
-     "title": "Where Giving Machine donations go — and how they’re managed",
+     "title": "Survey shows college students are afraid to speak up",
      "summary": "",
-     "link": "https://www.deseret.com/faith/2026/12/27/how-giving-machine-donations-are-used-and-managed/",
-     "published": "2026-12-27T19:00:00+00:00"
-    },
-    {
-     "source": "Salt Lake Tribune",
-     "title": "The editorial board and readers agree: Lt. Gov. Deidre Henderson is Utahn of the Year",
-     "summary": "“This year, when Lt. Gov. Deidre Henderson caught the attention of the media, it was for something of which the state of Utah can be proud,” The Salt Lake Tribune editorial board writes. “We all owe her a debt of…",
-     "link": "https://www.sltrib.com/opinion/editorial/2026/12/25/lt-gov-deidre-henderson-is-2026/",
-     "published": "2026-12-27T13:05:00+00:00"
+     "link": "https://www.deseret.com/politics/2026/12/28/free-speech-college-campus-needs-humility/",
+     "published": "2026-12-28T11:00:00+00:00"
     },
     {
      "source": "KSL",
-     "title": "Fight allegedly over speeding car ends with fatal stabbing",
-     "summary": "One man was fatally stabbed and another arrested for investigation of murder early Sunday in Midvale.",
-     "link": "https://www.ksl.com/article/51654874/man-dies-after-police-found-him-bleeding-in-the-street-early-sunday-morning",
-     "published": "2026-12-27T19:16:48+00:00"
+     "title": "Are foreign adversaries flaming the fire of data center hate? Gov. Cox weighs in",
+     "summary": "President Donald Trump and millionaire investor Kevin O'Leary have famously connected data center protesters to the Chinese Communist Party — O'Leary called voices opposed to the Stratos data center \"proxies for the…",
+     "link": "https://www.ksl.com/article//are-foreign-adversaries-flaming-the-fire-of-data-center-hate-gov-cox-weighs-in/51652986",
+     "published": "2026-12-27T21:44:00+00:00"
+    },
+    {
+     "source": "Salt Lake Tribune",
+     "title": "Here are the Colorado River stories to watch in 2027",
+     "summary": "It was a suspenseful year for the Colorado River, marked by dire drought and devastating floods. Here's a list of water stories The Tribune will be keeping a close eye on in 2027.",
+     "link": "https://www.sltrib.com/news/environment/2026/12/29/colorado-river-lake-powell-stories/",
+     "published": "2026-12-28T13:00:00+00:00"
     }
    ]
   },
@@ -161,74 +161,74 @@
    "scope": "United States",
    "items": [
     {
-     "source": "CBS News",
-     "title": "6 people injured in shooting at San Joaquin County Sikh temple, officials say",
-     "summary": "Six people were hospitalized Sunday after a shooting at Gurdwara Sri Guru Hargobind Sahib ji, a Sikh temple on Manthey Road, according to the San Joaquin County Sheriff's Office.",
-     "link": "https://www.cbsnews.com/news/san-joaquin-county-sikh-temple-shooting/",
-     "published": "2026-12-28T05:17:09+00:00"
+     "source": "PBS NewsHour",
+     "title": "Powerful storms bring heavy rain, snow to the East and West coasts",
+     "summary": "Hundreds of flights also were canceled or delayed in airports across the region.",
+     "link": "https://www.pbs.org/newshour/nation/powerful-storms-bring-heavy-rain-snow-to-the-east-and-west-coasts",
+     "published": "2026-12-28T16:08:17+00:00"
     },
     {
-     "source": "PBS NewsHour",
-     "title": "Trump says he won't sign AI chips export control bill but it will become law without him",
-     "summary": "The measure had passed Congress unanimously, spurred by bipartisan anger over the Nvidia scandal and the Trump administration's handling of the chipmaker's technology making its way into China.",
-     "link": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
-     "published": "2026-12-27T22:11:32+00:00"
+     "source": "CBS News",
+     "title": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
+     "summary": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
+     "link": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+     "published": "2026-12-28T16:02:27+00:00"
     },
     {
      "source": "NPR",
-     "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-     "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and…",
-     "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
-     "published": "2026-12-27T21:12:10+00:00"
-    },
-    {
-     "source": "CBS News",
-     "title": "Potential nor'easter could cause another holiday travel headache",
-     "summary": "The West Coast is also looking at more rain and snow at the beginning of the week.",
-     "link": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
-     "published": "2026-12-28T03:01:26+00:00"
+     "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+     "summary": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
+     "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+     "published": "2026-12-28T15:00:24+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "At least 6 killed as boat capsizes off Ecuador's coast amid floods linked to El Niño",
-     "summary": "The El Niño weather pattern has unleashed heavy rains in Ecuador and Peru in December that have led to landslides and floods in several cities.",
-     "link": "https://www.pbs.org/newshour/world/at-least-6-killed-as-boat-capsizes-off-ecuadors-coast-amid-floods-linked-to-el-nino",
-     "published": "2026-12-27T21:07:27+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-     "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
-     "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-     "published": "2026-12-27T19:07:38+00:00"
+     "title": "Here's why experts say the U.S. attack on Cuba violates international law",
+     "summary": "Critics argue the attack lacks legal justification, as international law permits force only with U.N. approval or in self-defense.",
+     "link": "https://www.pbs.org/newshour/world/heres-why-experts-say-the-u-s-attack-on-cuba-violates-international-law",
+     "published": "2026-12-28T15:51:17+00:00"
     },
     {
      "source": "CBS News",
-     "title": "Why 100 teams carry on Catalonia's human tower tradition",
-     "summary": "Building the human towers of Catalonia, Spain, takes strength, courage, engineering, patience, all body types, and a willingness to tolerate bare feet and packed-in bodies. It also takes respect and affection for…",
-     "link": "https://www.cbsnews.com/news/human-towers-catalonia-spain-60-minutes/",
-     "published": "2026-12-28T00:30:20+00:00"
+     "title": "Trump says \"Cuba will be free\" and U.S. \"may go all the way\" after limited strike on island",
+     "summary": "When asked by CBS News' Ed O'Keefe why the U.S. took a limited approach in striking Cuba on Monday, President Trump said, \"We may go all the way,\" adding, \"we don't have to, but we are prepared to go. Cuba will be free.\"",
+     "link": "https://www.cbsnews.com/video/trump-says-cuba-will-be-free-and-us-may-go-all-the-way-after-limited-strike-on-island/",
+     "published": "2026-12-28T15:45:43+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+     "summary": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
+     "link": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+     "published": "2026-12-28T12:24:34+00:00"
+    },
+    {
+     "source": "CBS News",
+     "title": "Photos show scenes in Havana after U.S. strikes on Cuba",
+     "summary": "The U.S. attacked a Cuban naval shipyard​, President Trump announced Monday, saying the airstrikes targeted the island's drone and missile program.",
+     "link": "https://www.cbsnews.com/news/us-strikes-cuba-havana-photos/",
+     "published": "2026-12-28T15:44:28+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "Trump targets Somali remittances in new national security move",
-     "summary": "Trump's announcement comes a week after his administration moved to deport more than 4,000 Somali refugees, an action temporarily halted by a judge.",
-     "link": "https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move",
-     "published": "2026-12-27T20:01:16+00:00"
+     "title": "Revelers flood Miami's Little Havana neighborhood to celebrate U.S. strikes on Cuba",
+     "summary": "Many of those celebrating effusively in the Miami streets expressed hope that this U.S. military intervention might mark the beginning of regime change on the island.",
+     "link": "https://www.pbs.org/newshour/nation/revelers-flood-miamis-little-havana-neighborhood-to-celebrate-u-s-strikes-on-cuba",
+     "published": "2026-12-28T15:15:45+00:00"
     },
     {
      "source": "NPR",
-     "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
-     "summary": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
-     "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-     "published": "2026-12-27T14:56:47+00:00"
+     "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+     "summary": "Singapore brings criminal charges against Megaspeed, a Singapore-based data center company at the center of the Nvidia scandal.",
+     "link": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
+     "published": "2026-12-28T11:48:20+00:00"
     },
     {
      "source": "CBS News",
-     "title": "60 Minutes Transcript: Catalonia, Spain's human towers tradition",
-     "summary": "In Spain's Catalonia region, men and women of all ages gather to build \"castells,\" or human towers. The centuries-old tradition sees teams of hundreds join together to climb up toward the sky.",
-     "link": "https://www.cbsnews.com/news/centuries-old-tradition-of-building-human-towers-catalonia-spain-60-minutes-transcript/",
-     "published": "2026-12-28T00:30:18+00:00"
+     "title": "Hegseth says Trump is \"a man of action\" after U.S. strikes on Cuba",
+     "summary": "Defense Secretary Pete Hegseth says President Trump is \"a man of action,\" saying it was \"common sense\" that the U.S. would target Cuba's drone program.",
+     "link": "https://www.cbsnews.com/video/hegseth-says-trump-is-a-man-of-action-after-us-strikes-on-cuba/",
+     "published": "2026-12-28T15:33:45+00:00"
     }
    ]
   }
