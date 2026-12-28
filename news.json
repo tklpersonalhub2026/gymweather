@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:10:28.421336+00:00",
+ "updated": "2026-12-28T00:00:00.745520+00:00",
  "sections": [
   {
    "key": "local",
@@ -120,10 +120,10 @@
     },
     {
      "source": "KSL",
-     "title": "Family seeks answers after Oregon police officer fatally shoots American Fork woman",
-     "summary": "After a 26-year-old woman traveling to see her family in Utah for Christmas was shot and killed by a police officer in rural Oregon, her relatives say details about the shooting are sparse.",
-     "link": "https://www.ksl.com/article/news/utah/police-and-courts/family-seeks-answers-after-oregon-police-officer-fatally-shoots-american-fork-woman/51654891",
-     "published": "2026-12-27T12:32:00+00:00"
+     "title": "'Reading First' program shows long-term benefits in Texas, study finds",
+     "summary": "In the early 2000s, the Bush administration started the No Child Left Behind program which included Reading First. After Bush became unpopular, congress stopped funding the program and Utah was the first state to pull…",
+     "link": "https://www.ksl.com/article/51653244/reading-first-program-shows-long-term-benefits-in-texas-study-finds",
+     "published": "2026-12-27T16:05:00+00:00"
     },
     {
      "source": "Deseret News",
@@ -131,6 +131,13 @@
      "summary": "When Melissa Busse moved to Cedar City in 2019, she never expected her front porch to become a safe haven for polygamous neighbors.",
      "link": "https://www.deseret.com/utah/2026/12/27/cedar-city-resident-helps-polygamous-community/",
      "published": "2026-12-27T18:38:07+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Pelvic floor problems, once shrouded in secrecy, affect millions of women. Help is available",
+     "summary": "Sherrie Palm wants to end the culture of shame and secrecy around a common condition affecting millions of women worldwide.",
+     "link": "https://www.ksl.com/article/51654693/pelvic-floor-problems-once-shrouded-in-secrecy-affect-millions-of-women-help-is-available",
+     "published": "2026-12-27T15:13:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -141,17 +148,10 @@
     },
     {
      "source": "KSL",
-     "title": "Construction begins on first housing project tied to Salt Lake City's newest district",
-     "summary": "Rocky Mountain Power's old campus on Salt Lake City's west side will soon become more residential.",
-     "link": "https://www.ksl.com/article/51653683/construction-begins-on-first-housing-project-tied-to-salt-lake-citys-newest-district",
-     "published": "2026-12-27T12:04:00+00:00"
-    },
-    {
-     "source": "Salt Lake Tribune",
-     "title": "Letter: The rebuttal to LDS apostle Bednar’s ‘nutjobs’ comment is self-evident",
-     "summary": "",
-     "link": "https://www.sltrib.com/opinion/letters/2026/12/27/letter-rebuttal-lds-apostle/",
-     "published": "2026-12-27T13:01:00+00:00"
+     "title": "Fight allegedly over speeding car ends with fatal stabbing",
+     "summary": "One man was fatally stabbed and another arrested for investigation of murder early Sunday in Midvale.",
+     "link": "https://www.ksl.com/article/51654874/man-dies-after-police-found-him-bleeding-in-the-street-early-sunday-morning",
+     "published": "2026-12-27T14:09:38+00:00"
     }
    ]
   },
@@ -161,18 +161,39 @@
    "scope": "United States",
    "items": [
     {
+     "source": "CBS News",
+     "title": "Spacewalkers free jammed coolant line, proceed with pump swap out",
+     "summary": "Spacewalkers successfully disconnected a jammed coolant line to clear the way for replacement of a failed pump.",
+     "link": "https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement/",
+     "published": "2026-12-27T23:25:25+00:00"
+    },
+    {
      "source": "PBS NewsHour",
-     "title": "Trump targets Somali remittances in new national security move",
-     "summary": "Trump's announcement comes a week after his administration moved to deport more than 4,000 Somali refugees, an action temporarily halted by a judge.",
-     "link": "https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move",
-     "published": "2026-12-27T20:01:16+00:00"
+     "title": "Trump says he won't sign AI chips export control bill but it will become law without him",
+     "summary": "The measure had passed Congress unanimously, spurred by bipartisan anger over the Nvidia scandal and the Trump administration's handling of the chipmaker's technology making its way into China.",
+     "link": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
+     "published": "2026-12-27T22:11:32+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+     "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and…",
+     "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+     "published": "2026-12-27T21:12:10+00:00"
     },
     {
      "source": "CBS News",
      "title": "Potential nor'easter could cause another holiday travel headache",
      "summary": "The West Coast is also looking at more rain and snow at the beginning of the week.",
      "link": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
-     "published": "2026-12-27T19:58:12+00:00"
+     "published": "2026-12-27T22:59:34+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "At least 6 killed as boat capsizes off Ecuador's coast amid floods linked to El Niño",
+     "summary": "The El Niño weather pattern has unleashed heavy rains in Ecuador and Peru in December that have led to landslides and floods in several cities.",
+     "link": "https://www.pbs.org/newshour/world/at-least-6-killed-as-boat-capsizes-off-ecuadors-coast-amid-floods-linked-to-el-nino",
+     "published": "2026-12-27T21:07:27+00:00"
     },
     {
      "source": "NPR",
@@ -183,17 +204,17 @@
     },
     {
      "source": "CBS News",
-     "title": "Full transcript of \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
-     "summary": "On this \"Face the Nation with Margaret Brennan\" broadcast, CBS News political correspondents join Margaret Brennan.",
-     "link": "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-27-2026/",
-     "published": "2026-12-27T19:46:44+00:00"
+     "title": "Trump says he won't sign chip export bill, but will allow it to move forward",
+     "summary": "The bill, known as the Export Controls Modernization Act, aims to stem the flow of advanced chips to China and other countries, while improving oversight of the chips.",
+     "link": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/",
+     "published": "2026-12-27T22:43:01+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "Eisenkot vows a 'firm hand' after violent anti-government protests, and other Middle East news",
-     "summary": "Here is the latest news from the Middle East on Sunday.",
-     "link": "https://www.pbs.org/newshour/world/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-middle-east-news",
-     "published": "2026-12-27T19:29:30+00:00"
+     "title": "Trump targets Somali remittances in new national security move",
+     "summary": "Trump's announcement comes a week after his administration moved to deport more than 4,000 Somali refugees, an action temporarily halted by a judge.",
+     "link": "https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move",
+     "published": "2026-12-27T20:01:16+00:00"
     },
     {
      "source": "NPR",
@@ -203,32 +224,11 @@
      "published": "2026-12-27T14:56:47+00:00"
     },
     {
-     "source": "PBS NewsHour",
-     "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-     "summary": "The outbreak is caused by the rare Bundibugyo virus, for which there is no approved vaccine or specific treatment, but trials are underway.",
-     "link": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-     "published": "2026-12-27T19:08:05+00:00"
-    },
-    {
      "source": "CBS News",
-     "title": "CBS News correspondents share the biggest stories of 2026 and what's ahead for 2027",
-     "summary": "Nancy Cordes, Weijia Jiang, Caitlin Huey-Burns, Nikole Killion and Jan Crawford join \"Face the Nation with Margaret Brennan\" to discuss the biggest stories of 2026 and what's ahead in 2027. Editor's note: This segment…",
-     "link": "https://www.cbsnews.com/video/cbs-news-correspondents-share-the-biggest-stories-of-2026-and-whats-ahead-for-2027/",
-     "published": "2026-12-27T18:24:01+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
-     "summary": "Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others. Healthcare systems aren't prepared to treat these complex, aging patients.",
-     "link": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
-     "published": "2026-12-27T12:00:00+00:00"
-    },
-    {
-     "source": "CBS News",
-     "title": "CBS News national security experts on the current state of the AI threat",
-     "summary": "CBS News national security contributors Chris Krebs and Samantha Vinograd join our top national security correspondents, Nicole Sganga and Olivia Gazis, to discuss tech and AI as we look ahead to 2027. Editor's note…",
-     "link": "https://www.cbsnews.com/video/cbs-news-national-security-experts-on-the-current-state-of-the-ai-threat/",
-     "published": "2026-12-27T18:23:11+00:00"
+     "title": "At least 21 dead in stampede ahead of French rapper's concert",
+     "summary": "A stampede in Cameroon's capital late Saturday ahead of a concert by French rapper Tiakola left at least 21 people dead, authorities said Sunday.",
+     "link": "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert/",
+     "published": "2026-12-27T20:43:18+00:00"
     }
    ]
   }
