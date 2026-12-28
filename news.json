@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:00:00.745520+00:00",
+ "updated": "2026-12-28T05:59:14.910488+00:00",
  "sections": [
   {
    "key": "local",
@@ -84,11 +84,32 @@
    "scope": "Utah",
    "items": [
     {
+     "source": "Deseret News",
+     "title": "I followed researchers past Lake Powell’s shores. This is what I saw",
+     "summary": "",
+     "link": "https://www.deseret.com/environment/2026/12/27/a-trip-into-glen-canyon-from-lake-powell/",
+     "published": "2026-12-28T01:00:00+00:00"
+    },
+    {
      "source": "KSL",
-     "title": "University of Utah President Taylor Randall to be hailed as a 'Giant in Our City'",
-     "summary": "The Salt Lake Chamber of Commerce will recognize Taylor Randall with its \"Giant in Our City\" honor, making him the first U. president to receive the accolade.",
-     "link": "https://www.ksl.com/article/news/business/university-of-utah-president-taylor-randall-to-be-hailed-as-a-giant-in-our-city/51653714",
-     "published": "2026-12-27T20:07:00+00:00"
+     "title": "Bingham Healthcare gets $17.1M for major medical transformation",
+     "summary": "Bingham Healthcare is preparing for a major transformation after receiving more than $17 million in federal funding to improve healthcare services in Blackfoot and surrounding communities.",
+     "link": "https://www.ksl.com/article/51654753/bingham-healthcare-gets-171m-for-major-medical-transformation",
+     "published": "2026-12-27T20:52:00+00:00"
+    },
+    {
+     "source": "Salt Lake Tribune",
+     "title": "Man, 18, killed in Midvale; suspect in custody, police say",
+     "summary": "Unified Police say a man, 18, was killed in Midvale early Sunday morning.",
+     "link": "https://www.sltrib.com/news/2026/12/27/18-year-old-man-killed-midvale/",
+     "published": "2026-12-27T16:35:33+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "South Ogden woman sentenced to 120 days of jail for abusing 'vulnerable' roommate",
+     "summary": "A South Ogden woman has been sentenced to 120 days in jail for abusing her roommate, who suffers from an unspecified mental condition.",
+     "link": "https://www.ksl.com/article/51652892/south-ogden-woman-sentenced-to-120-days-of-jail-for-abusing-vulnerable-roommate",
+     "published": "2026-12-27T20:05:00+00:00"
     },
     {
      "source": "Deseret News",
@@ -99,20 +120,6 @@
     },
     {
      "source": "Salt Lake Tribune",
-     "title": "Man, 18, killed in Midvale; suspect in custody, police say",
-     "summary": "Unified Police say a man, 18, was killed in Midvale early Sunday morning.",
-     "link": "https://www.sltrib.com/news/2026/12/27/18-year-old-man-killed-midvale/",
-     "published": "2026-12-27T16:35:33+00:00"
-    },
-    {
-     "source": "Deseret News",
-     "title": "Where Giving Machine donations go — and how they’re managed",
-     "summary": "",
-     "link": "https://www.deseret.com/faith/2026/12/27/how-giving-machine-donations-are-used-and-managed/",
-     "published": "2026-12-27T19:00:00+00:00"
-    },
-    {
-     "source": "Salt Lake Tribune",
      "title": "This week from Bagley: The year ahead; GOP incumbents and Utah elections",
      "summary": "This week's cartoons from The Salt Lake Tribune's Pat Bagley.",
      "link": "https://www.sltrib.com/opinion/bagley/2026/12/27/this-week-bagley-year-ahead-gop/",
@@ -120,24 +127,17 @@
     },
     {
      "source": "KSL",
-     "title": "'Reading First' program shows long-term benefits in Texas, study finds",
-     "summary": "In the early 2000s, the Bush administration started the No Child Left Behind program which included Reading First. After Bush became unpopular, congress stopped funding the program and Utah was the first state to pull…",
-     "link": "https://www.ksl.com/article/51653244/reading-first-program-shows-long-term-benefits-in-texas-study-finds",
-     "published": "2026-12-27T16:05:00+00:00"
+     "title": "Powerful nor'easter poised to strike 14-state region to start year's final week",
+     "summary": "A ferocious East Coast storm was poised to disrupt travelers returning from a holiday weekend Monday or commuting in the year's final week.",
+     "link": "https://www.ksl.com/article/51654888/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week",
+     "published": "2026-12-27T19:35:00+00:00"
     },
     {
      "source": "Deseret News",
-     "title": "From doorstep to case manager: Utah woman helps polygamous community",
-     "summary": "When Melissa Busse moved to Cedar City in 2019, she never expected her front porch to become a safe haven for polygamous neighbors.",
-     "link": "https://www.deseret.com/utah/2026/12/27/cedar-city-resident-helps-polygamous-community/",
-     "published": "2026-12-27T18:38:07+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "Pelvic floor problems, once shrouded in secrecy, affect millions of women. Help is available",
-     "summary": "Sherrie Palm wants to end the culture of shame and secrecy around a common condition affecting millions of women worldwide.",
-     "link": "https://www.ksl.com/article/51654693/pelvic-floor-problems-once-shrouded-in-secrecy-affect-millions-of-women-help-is-available",
-     "published": "2026-12-27T15:13:00+00:00"
+     "title": "Where Giving Machine donations go — and how they’re managed",
+     "summary": "",
+     "link": "https://www.deseret.com/faith/2026/12/27/how-giving-machine-donations-are-used-and-managed/",
+     "published": "2026-12-27T19:00:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -151,7 +151,7 @@
      "title": "Fight allegedly over speeding car ends with fatal stabbing",
      "summary": "One man was fatally stabbed and another arrested for investigation of murder early Sunday in Midvale.",
      "link": "https://www.ksl.com/article/51654874/man-dies-after-police-found-him-bleeding-in-the-street-early-sunday-morning",
-     "published": "2026-12-27T14:09:38+00:00"
+     "published": "2026-12-27T19:16:48+00:00"
     }
    ]
   },
@@ -162,10 +162,10 @@
    "items": [
     {
      "source": "CBS News",
-     "title": "Spacewalkers free jammed coolant line, proceed with pump swap out",
-     "summary": "Spacewalkers successfully disconnected a jammed coolant line to clear the way for replacement of a failed pump.",
-     "link": "https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement/",
-     "published": "2026-12-27T23:25:25+00:00"
+     "title": "6 people injured in shooting at San Joaquin County Sikh temple, officials say",
+     "summary": "Six people were hospitalized Sunday after a shooting at Gurdwara Sri Guru Hargobind Sahib ji, a Sikh temple on Manthey Road, according to the San Joaquin County Sheriff's Office.",
+     "link": "https://www.cbsnews.com/news/san-joaquin-county-sikh-temple-shooting/",
+     "published": "2026-12-28T05:17:09+00:00"
     },
     {
      "source": "PBS NewsHour",
@@ -186,7 +186,7 @@
      "title": "Potential nor'easter could cause another holiday travel headache",
      "summary": "The West Coast is also looking at more rain and snow at the beginning of the week.",
      "link": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
-     "published": "2026-12-27T22:59:34+00:00"
+     "published": "2026-12-28T03:01:26+00:00"
     },
     {
      "source": "PBS NewsHour",
@@ -204,10 +204,10 @@
     },
     {
      "source": "CBS News",
-     "title": "Trump says he won't sign chip export bill, but will allow it to move forward",
-     "summary": "The bill, known as the Export Controls Modernization Act, aims to stem the flow of advanced chips to China and other countries, while improving oversight of the chips.",
-     "link": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/",
-     "published": "2026-12-27T22:43:01+00:00"
+     "title": "Why 100 teams carry on Catalonia's human tower tradition",
+     "summary": "Building the human towers of Catalonia, Spain, takes strength, courage, engineering, patience, all body types, and a willingness to tolerate bare feet and packed-in bodies. It also takes respect and affection for…",
+     "link": "https://www.cbsnews.com/news/human-towers-catalonia-spain-60-minutes/",
+     "published": "2026-12-28T00:30:20+00:00"
     },
     {
      "source": "PBS NewsHour",
@@ -225,10 +225,10 @@
     },
     {
      "source": "CBS News",
-     "title": "At least 21 dead in stampede ahead of French rapper's concert",
-     "summary": "A stampede in Cameroon's capital late Saturday ahead of a concert by French rapper Tiakola left at least 21 people dead, authorities said Sunday.",
-     "link": "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert/",
-     "published": "2026-12-27T20:43:18+00:00"
+     "title": "60 Minutes Transcript: Catalonia, Spain's human towers tradition",
+     "summary": "In Spain's Catalonia region, men and women of all ages gather to build \"castells,\" or human towers. The centuries-old tradition sees teams of hundreds join together to climb up toward the sky.",
+     "link": "https://www.cbsnews.com/news/centuries-old-tradition-of-building-human-towers-catalonia-spain-60-minutes-transcript/",
+     "published": "2026-12-28T00:30:18+00:00"
     }
    ]
   }
