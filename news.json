@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:39:59.026773+00:00",
+ "updated": "2026-12-29T07:44:02.096927+00:00",
  "sections": [
   {
    "key": "local",
@@ -7,18 +7,18 @@
    "scope": "Park City · Summit · Wasatch",
    "items": [
     {
+     "source": "KPCW",
+     "title": "Here’s what to expect during Park City’s new winter festival",
+     "summary": "A new Park City festival will connect two ski competitions on back-to-back January weekends. These are the festivities in between the star events.",
+     "link": "https://www.kpcw.org/park-city/2026-12-28/heres-what-to-expect-during-park-citys-new-winter-festival",
+     "published": "2026-12-29T00:46:09+00:00"
+    },
+    {
      "source": "Park Record",
      "title": "Sheriff’s Report: Deputies unable to find suspect in attempted Coalville burglary",
      "summary": "The Summit County Sheriff’s Office investigated an attempted home burglary in Coalville the day after Christmas, but deputies couldn’t find a suspect, according to a shift report. The post Sheriff’s Report: Deputies…",
      "link": "https://www.parkrecord.com/2026/12/28/sheriffs-report-deputies-unable-to-find-suspect-in-attempted-coalville-burglary/",
      "published": "2026-12-29T00:39:52+00:00"
-    },
-    {
-     "source": "KPCW",
-     "title": "Ballerina Farm recalls tomato relish, apple sauce after bacteria scare",
-     "summary": "Ballerina Farm is recalling two products possibly contaminated with life-threatening bacteria. The goods were sold at both Kamas and Midway stores.",
-     "link": "https://www.kpcw.org/wasatch-county/2026-12-28/ballerina-farm-recalls-tomato-relish-apple-sauce-after-bacteria-scare",
-     "published": "2026-12-28T21:27:51+00:00"
     },
     {
      "source": "TownLift",
@@ -29,10 +29,10 @@
     },
     {
      "source": "KPCW",
-     "title": "Save Our Canyons raises concerns over fuel pipeline that could cross Summit County",
-     "summary": "The conservation nonprofit wants HF Sinclair to expand its existing Pioneer Pipeline through Weber Canyon rather than build a new line that could cross protected watershed areas.",
-     "link": "https://www.kpcw.org/local-news/2026-12-24/save-our-canyons-raises-concerns-over-fuel-pipeline-that-could-cross-summit-county",
-     "published": "2026-12-28T21:15:00+00:00"
+     "title": "Park City Performing Arts looks to reshape Eccles Center programming after Sundance",
+     "summary": "Facing a $250,000 budget reduction, the nonprofit is scaling back its winter performances and seeking community feedback through Jan. 15.",
+     "link": "https://www.kpcw.org/local-news/2026-12-28/park-city-performing-arts-looks-to-reshape-eccles-center-programming-after-sundance",
+     "published": "2026-12-29T00:36:51+00:00"
     },
     {
      "source": "Park Record",
@@ -50,10 +50,10 @@
     },
     {
      "source": "KPCW",
-     "title": "Summit County recycles Christmas trees to save landfill space",
-     "summary": "Summit County residents can recycle their Christmas trees at sites throughout the county after the holidays.",
-     "link": "https://www.kpcw.org/summit-county/2026-12-28/summit-county-recycles-christmas-trees-to-save-landfill-space",
-     "published": "2026-12-28T20:36:00+00:00"
+     "title": "Ballerina Farm recalls tomato relish, apple sauce after bacteria scare",
+     "summary": "Ballerina Farm is recalling two products possibly contaminated with life-threatening bacteria. The goods were sold at both Kamas and Midway stores.",
+     "link": "https://www.kpcw.org/wasatch-county/2026-12-28/ballerina-farm-recalls-tomato-relish-apple-sauce-after-bacteria-scare",
+     "published": "2026-12-28T21:27:51+00:00"
     },
     {
      "source": "Park Record",
@@ -71,10 +71,10 @@
     },
     {
      "source": "KPCW",
-     "title": "UDOT adds bus routes to aid traffic congestion in Cottonwood canyons",
-     "summary": "Those skiing in the Cottonwoods over the holidays may get stuck in a red snake of brake lights on their way home.",
-     "link": "https://www.kpcw.org/state-regional/2026-12-28/udot-adds-bus-routes-to-aid-traffic-congestion-in-cottonwood-canyons",
-     "published": "2026-12-28T18:44:00+00:00"
+     "title": "Save Our Canyons raises concerns over fuel pipeline that could cross Summit County",
+     "summary": "The conservation nonprofit wants HF Sinclair to expand its existing Pioneer Pipeline through Weber Canyon rather than build a new line that could cross protected watershed areas.",
+     "link": "https://www.kpcw.org/local-news/2026-12-24/save-our-canyons-raises-concerns-over-fuel-pipeline-that-could-cross-summit-county",
+     "published": "2026-12-28T21:15:00+00:00"
     }
    ]
   },
@@ -99,10 +99,10 @@
     },
     {
      "source": "KSL",
-     "title": "Putin admits Russian missile crossed into Finland last week, says it was an 'unintentional' incident",
-     "summary": "Russia's President Vladimir Putin on Monday confirmed that a Russian cruise missile crossed into Finland last week in what he called an \"unintentional\" incident.",
-     "link": "https://www.ksl.com/article/51655055/putin-admits-russian-missile-crossed-into-finland-last-week-says-it-was-an-unintentional-incident",
-     "published": "2026-12-28T17:24:00+00:00"
+     "title": "US stocks slip following US strikes on Cuba, pullback in Big Tech stocks",
+     "summary": "Wall Street gave back some of its recent gains as several Big Tech stocks fell and shares in travel-related companies declined following U.S. strikes on Cuba's drone and missile program.",
+     "link": "https://www.ksl.com/article/51654947/us-stocks-slip-following-us-strikes-on-cuba-pullback-in-big-tech-stocks",
+     "published": "2026-12-28T19:29:00+00:00"
     },
     {
      "source": "Deseret News",
@@ -112,18 +112,18 @@
      "published": "2026-12-28T22:24:16+00:00"
     },
     {
+     "source": "KSL",
+     "title": "Utah dads find community through 'Dad Tribes'",
+     "summary": "Looking to overcome the isolation that can come with early fatherhood, Utah resident Matthew Broadhead joined Dad Tribes and now leads a northern Utah chapter of more than 300 members across six counties.",
+     "link": "https://www.ksl.com/article/51655104/utah-dads-find-community-through-dad-tribes",
+     "published": "2026-12-28T19:09:00+00:00"
+    },
+    {
      "source": "Salt Lake Tribune",
      "title": "In wake of U.S. attack, we examine the LDS Church’s presence in Cuba",
      "summary": "In the wake of the U.S. military attack on Cuba, we break down the LDS Church's foothold in the Caribbean island nation.",
      "link": "https://www.sltrib.com/religion/2026/12/28/what-is-lds-churchs-presence-cuba/",
      "published": "2026-12-28T18:54:35+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "US strikes Cuba in a major escalation, leading to a diplomatic rupture",
-     "summary": "The United States has launched airstrikes on Cuba, leading to the most dramatic rupture in relations between the two countries in decades.",
-     "link": "https://www.ksl.com/article/51654964/us-launches-airstrikes-on-cuba-a-major-escalation-after-threatening-the-island-for-months",
-     "published": "2026-12-28T17:22:22+00:00"
     },
     {
      "source": "Deseret News",
@@ -134,10 +134,10 @@
     },
     {
      "source": "KSL",
-     "title": "'We see real hope': Cubans in Utah back US military strikes, hope for regime change",
-     "summary": "Members of Utah's Cuban population say they back the U.S. military strikes on the nation and hope it's a step toward regime change in the communist nation.",
-     "link": "https://www.ksl.com/article/51655081/we-see-real-hope-cubans-in-utah-back-us-military-strikes-hope-for-regime-change",
-     "published": "2026-12-28T17:05:00+00:00"
+     "title": "Woman shot, killed by police in Oregon was unarmed, officials say",
+     "summary": "Law enforcement officials have released new information about what led to a woman being shot and killed by a police officer in Oregon earlier this month.",
+     "link": "https://www.ksl.com/article/51655145/woman-shot-killed-by-police-in-oregon-was-unarmed-officials-say",
+     "published": "2026-12-28T18:41:38+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -162,10 +162,17 @@
    "items": [
     {
      "source": "CBS News",
-     "title": "U.S. launches strikes against Cuba, Trump announces",
-     "summary": "U.S. officials told CBS News the military operation hit four warehouse units and targeted Cuban drones.",
-     "link": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
-     "published": "2026-12-29T00:27:23+00:00"
+     "title": "Russia targeting U.K. banks could impact Americans, experts warn",
+     "summary": "Ukraine says Russia will target London as a global financial hub. Experts tell CBS News it already is, and it could impact \"ordinary American citizens.\"",
+     "link": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/",
+     "published": "2026-12-29T07:25:23+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+     "summary": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire…",
+     "link": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+     "published": "2026-12-29T06:57:28+00:00"
     },
     {
      "source": "PBS NewsHour",
@@ -175,18 +182,18 @@
      "published": "2026-12-28T23:55:12+00:00"
     },
     {
-     "source": "NPR",
-     "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
-     "summary": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to…",
-     "link": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
-     "published": "2026-12-28T23:12:47+00:00"
+     "source": "CBS News",
+     "title": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
+     "summary": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
+     "link": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+     "published": "2026-12-29T07:24:30+00:00"
     },
     {
-     "source": "CBS News",
-     "title": "Photos show scenes in Havana after U.S. strikes on Cuba",
-     "summary": "The U.S. attacked a Cuban naval shipyard​, President Trump announced Monday, saying the airstrikes targeted the island's drone and missile program.",
-     "link": "https://www.cbsnews.com/news/us-strikes-cuba-havana-photos/",
-     "published": "2026-12-29T00:26:25+00:00"
+     "source": "NPR",
+     "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+     "summary": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader.",
+     "link": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
+     "published": "2026-12-29T06:29:50+00:00"
     },
     {
      "source": "PBS NewsHour",
@@ -197,17 +204,17 @@
     },
     {
      "source": "NPR",
-     "title": "Cuba vows defiance after U.S. military strikes",
-     "summary": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.",
-     "link": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
-     "published": "2026-12-28T21:59:07+00:00"
+     "title": "Several dead as powerful storm hits East Coast with rain and snow",
+     "summary": "At least three people were killed Monday in a powerful storm that barreled through the East Coast, knocking down trees and power lines. Meanwhile, the next potent storm system was forecast to arrive Tuesday in Northern…",
+     "link": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast",
+     "published": "2026-12-29T06:16:19+00:00"
     },
     {
      "source": "CBS News",
-     "title": "Vance was not heavily involved in Cuba operation, sources say",
-     "summary": "Vice President JD Vance wasn't heavily involved in planning or execution the U.S. military strikes in Cuba, sources told CBS News.",
-     "link": "https://www.cbsnews.com/news/vance-cuba-military-strikes-trump/",
-     "published": "2026-12-29T00:25:54+00:00"
+     "title": "South Florida reactions to U.S. military strike in Cuba",
+     "summary": "The U.S. military carried out airstrikes against Cuba starting at 2 a.m. on Monday, Dec. 28, 2026, following weeks of anticipated action by the Trump administration.",
+     "link": "https://www.cbsnews.com/live-updates/cuba-military-strike-updates-south-florida-reactions/",
+     "published": "2026-12-29T04:17:48+00:00"
     },
     {
      "source": "PBS NewsHour",
@@ -217,18 +224,11 @@
      "published": "2026-12-28T23:45:12+00:00"
     },
     {
-     "source": "NPR",
-     "title": "Military analyst calls U.S. strikes on Cuba 'reckless'",
-     "summary": "NPR's Elissa Nadworny talks with Jennifer Kavanagh, senior fellow & director of military analysis at Defense Priorities, about the U.S. strikes on Cuba.",
-     "link": "https://www.npr.org/2026/12/28/nx-s1-6094042/military-analyst-calls-u-s-strikes-on-cuba-reckless",
-     "published": "2026-12-28T21:56:21+00:00"
-    },
-    {
      "source": "CBS News",
-     "title": "Cuba warns U.S. it \"will respond forcefully\" to further attacks",
-     "summary": "Cuba's prime minister said Monday the country \"will respond forcefully\" to any further strikes after U.S. attack",
-     "link": "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/",
-     "published": "2026-12-29T00:25:11+00:00"
+     "title": "Democrats call Cuba strikes \"reckless\" as most Republicans approve",
+     "summary": "President Trump's decision to order predawn airstrikes on Cuba early Monday drew outrage from Democrats and pushback from a handful of Republicans — though GOP leaders backed the operation.",
+     "link": "https://www.cbsnews.com/news/cuba-strikes-trump-havana-congress-reactions-war-powers/",
+     "published": "2026-12-29T03:40:00+00:00"
     }
    ]
   }
