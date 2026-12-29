@@ -1,11 +1,25 @@
 {
- "updated": "2026-12-29T07:44:02.096927+00:00",
+ "updated": "2026-12-29T15:59:12.978028+00:00",
  "sections": [
   {
    "key": "local",
    "title": "LOCAL",
    "scope": "Park City · Summit · Wasatch",
    "items": [
+    {
+     "source": "Park Record",
+     "title": "Canyons Village parking garage delays early December opening, no confirmed date",
+     "summary": "When it was first announced in 2024, Park City Mountain said in a statement the garage would reduce traffic and congestion, incentivize public transit use and improve guest experience by allowing visitors to “start…",
+     "link": "https://www.parkrecord.com/2026/12/29/canyons-village-parking-garage-delays-early-december-opening-no-confirmed-date/",
+     "published": "2026-12-29T15:30:00+00:00"
+    },
+    {
+     "source": "TownLift",
+     "title": "On the Market, Week of Dec. 29",
+     "summary": "Check out this week’s featured real estate listings from Summit Sotheby’s",
+     "link": "https://townlift.com/2026/12/on-the-market-dec-29/",
+     "published": "2026-12-29T11:00:10+00:00"
+    },
     {
      "source": "KPCW",
      "title": "Here’s what to expect during Park City’s new winter festival",
@@ -21,6 +35,13 @@
      "published": "2026-12-29T00:39:52+00:00"
     },
     {
+     "source": "KPCW",
+     "title": "Park City Performing Arts looks to reshape Eccles Center programming after Sundance",
+     "summary": "Facing a $250,000 budget reduction, the nonprofit is scaling back its winter performances and seeking community feedback through Jan. 15.",
+     "link": "https://www.kpcw.org/local-news/2026-12-28/park-city-performing-arts-looks-to-reshape-eccles-center-programming-after-sundance",
+     "published": "2026-12-29T00:36:51+00:00"
+    },
+    {
      "source": "TownLift",
      "title": "Where to park for resort skiing while the new Canyons Village garage awaits opening day",
      "summary": "PARK CITY, Utah — Skiers heading to Park City Mountain and Deer Valley for the New Year’s holiday will find different parking options at the two resorts, including free carpool",
@@ -29,10 +50,10 @@
     },
     {
      "source": "KPCW",
-     "title": "Park City Performing Arts looks to reshape Eccles Center programming after Sundance",
-     "summary": "Facing a $250,000 budget reduction, the nonprofit is scaling back its winter performances and seeking community feedback through Jan. 15.",
-     "link": "https://www.kpcw.org/local-news/2026-12-28/park-city-performing-arts-looks-to-reshape-eccles-center-programming-after-sundance",
-     "published": "2026-12-29T00:36:51+00:00"
+     "title": "Ballerina Farm recalls tomato relish, apple sauce after bacteria scare",
+     "summary": "Ballerina Farm is recalling two products possibly contaminated with life-threatening bacteria. The goods were sold at both Kamas and Midway stores.",
+     "link": "https://www.kpcw.org/wasatch-county/2026-12-28/ballerina-farm-recalls-tomato-relish-apple-sauce-after-bacteria-scare",
+     "published": "2026-12-28T21:27:51+00:00"
     },
     {
      "source": "Park Record",
@@ -50,27 +71,6 @@
     },
     {
      "source": "KPCW",
-     "title": "Ballerina Farm recalls tomato relish, apple sauce after bacteria scare",
-     "summary": "Ballerina Farm is recalling two products possibly contaminated with life-threatening bacteria. The goods were sold at both Kamas and Midway stores.",
-     "link": "https://www.kpcw.org/wasatch-county/2026-12-28/ballerina-farm-recalls-tomato-relish-apple-sauce-after-bacteria-scare",
-     "published": "2026-12-28T21:27:51+00:00"
-    },
-    {
-     "source": "Park Record",
-     "title": "Park City Library makes some noise with its Family Noon Year’s Eve Party",
-     "summary": "Park City Library continues early New Year's tradition. The post Park City Library makes some noise with its Family Noon Year’s Eve Party appeared first on Park Record .",
-     "link": "https://www.parkrecord.com/2026/12/28/park-city-library-makes-some-noise-with-its-family-noon-years-eve-party/",
-     "published": "2026-12-28T20:00:00+00:00"
-    },
-    {
-     "source": "TownLift",
-     "title": "High Valley Transit extends New Year’s Eve service to help revelers get home safely",
-     "summary": "Late-night bus and Microtransit service will run until 2 a.m., with connections available to Salt Lake City.",
-     "link": "https://townlift.com/2026/12/high-valley-transit-extends-new-years-eve-service-to-help-revelers-get-home-safely/",
-     "published": "2026-12-28T17:10:26+00:00"
-    },
-    {
-     "source": "KPCW",
      "title": "Save Our Canyons raises concerns over fuel pipeline that could cross Summit County",
      "summary": "The conservation nonprofit wants HF Sinclair to expand its existing Pioneer Pipeline through Weber Canyon rather than build a new line that could cross protected watershed areas.",
      "link": "https://www.kpcw.org/local-news/2026-12-24/save-our-canyons-raises-concerns-over-fuel-pipeline-that-could-cross-summit-county",
@@ -84,74 +84,74 @@
    "scope": "Utah",
    "items": [
     {
-     "source": "Deseret News",
-     "title": "This just reportedly became the highest-grossing single concert in history",
-     "summary": "",
-     "link": "https://www.deseret.com/entertainment/2026/12/28/alan-jackson-farewell-show-makes-concert-history/",
-     "published": "2026-12-28T22:51:27+00:00"
+     "source": "Salt Lake Tribune",
+     "title": "Here are the moments of Utah life that Salt Lake Tribune photographers captured in 2026",
+     "summary": "The Tribune’s visual journalists talk about the big and small events they witnessed and shared with our audience.",
+     "link": "https://www.sltrib.com/news/2026/12/29/photos-year-salt-lake-tribune/",
+     "published": "2026-12-29T15:53:32+00:00"
     },
     {
-     "source": "Salt Lake Tribune",
-     "title": "Utah’s congressional delegation wants answers on Trump’s Cuba attacks",
-     "summary": "Utah's congressional delegation on Monday questioned why Congress wasn't involved in President Donald Trump's decision to conduct military strikes on Cuba. Incoming Rep. Ben McAdams calls the action \"unconstitutional…",
-     "link": "https://www.sltrib.com/news/politics/2026/12/28/utahs-congressional-delegation/",
-     "published": "2026-12-28T20:02:57+00:00"
+     "source": "Deseret News",
+     "title": "Deseret News archives: Woody Hayes punch ended a Hall of Fame career",
+     "summary": "",
+     "link": "https://www.deseret.com/utah/2024/12/29/deseret-news-archives-woody-hayes-punch-ended-a-hall-of-fame-career/",
+     "published": "2026-12-29T15:22:42+00:00"
     },
     {
      "source": "KSL",
-     "title": "US stocks slip following US strikes on Cuba, pullback in Big Tech stocks",
-     "summary": "Wall Street gave back some of its recent gains as several Big Tech stocks fell and shares in travel-related companies declined following U.S. strikes on Cuba's drone and missile program.",
-     "link": "https://www.ksl.com/article/51654947/us-stocks-slip-following-us-strikes-on-cuba-pullback-in-big-tech-stocks",
-     "published": "2026-12-28T19:29:00+00:00"
-    },
-    {
-     "source": "Deseret News",
-     "title": "Red Cross 2026 review shows thousands helped during floods, wildfires, other disasters",
-     "summary": "",
-     "link": "https://www.deseret.com/u-s-world/2026/12/28/american-red-cross-disaster-relief-2026-fires-flooding-storms-/",
-     "published": "2026-12-28T22:24:16+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "Utah dads find community through 'Dad Tribes'",
-     "summary": "Looking to overcome the isolation that can come with early fatherhood, Utah resident Matthew Broadhead joined Dad Tribes and now leads a northern Utah chapter of more than 300 members across six counties.",
-     "link": "https://www.ksl.com/article/51655104/utah-dads-find-community-through-dad-tribes",
-     "published": "2026-12-28T19:09:00+00:00"
+     "title": "Habemus canem: Vatican confirms chow chow puppy is part of Pope Leo's household",
+     "summary": "The Vatican confirmed Tuesday that a fluffy, white chow chow puppy named Max was given to Pope Leo XIV as a gift from a donor before his November trip to South America.",
+     "link": "https://www.ksl.com/article/51655190/habemus-canem-vatican-confirms-chow-chow-puppy-is-part-of-pope-leos-household",
+     "published": "2026-12-29T08:36:05+00:00"
     },
     {
      "source": "Salt Lake Tribune",
-     "title": "In wake of U.S. attack, we examine the LDS Church’s presence in Cuba",
-     "summary": "In the wake of the U.S. military attack on Cuba, we break down the LDS Church's foothold in the Caribbean island nation.",
-     "link": "https://www.sltrib.com/religion/2026/12/28/what-is-lds-churchs-presence-cuba/",
-     "published": "2026-12-28T18:54:35+00:00"
+     "title": "Woman who was fatally shot by police in Oregon was unarmed, officials say",
+     "summary": "The shooting of Katherine Timmerman in Burns, Ore., had been shrouded in mystery for much of the month.",
+     "link": "https://www.sltrib.com/news/nation-world/2026/12/29/katherine-timmerman-who-was/",
+     "published": "2026-12-29T13:28:22+00:00"
     },
     {
      "source": "Deseret News",
-     "title": "What to know about new fast-Sunday lessons in Primary in 2027",
+     "title": "The economy grew in 2026. Why did so many families fall behind?",
      "summary": "",
-     "link": "https://www.deseret.com/faith/2026/12/28/church-news-what-to-know-about-fast-sunday-lessons-beginning-january-2027/",
-     "published": "2026-12-28T21:57:40+00:00"
+     "link": "https://www.deseret.com/business/2026/12/29/donald-trump-us-economy-affordability-crisis-housing-inflation-gas-prices-jobs-groceries-iran-war/",
+     "published": "2026-12-29T11:00:00+00:00"
     },
     {
      "source": "KSL",
-     "title": "Woman shot, killed by police in Oregon was unarmed, officials say",
-     "summary": "Law enforcement officials have released new information about what led to a woman being shot and killed by a police officer in Oregon earlier this month.",
-     "link": "https://www.ksl.com/article/51655145/woman-shot-killed-by-police-in-oregon-was-unarmed-officials-say",
-     "published": "2026-12-28T18:41:38+00:00"
+     "title": "A look at what 2026 meant for Utah's environment",
+     "summary": "This year put Utah's environment in the hot seat — literally — in several ways, and there are several issues that will likely stay in the public eye heading into 2027.",
+     "link": "https://www.ksl.com/article/news/utah/a-look-at-what-2026-meant-for-utahs-environment/51653734",
+     "published": "2026-12-29T08:06:21+00:00"
     },
     {
      "source": "Salt Lake Tribune",
-     "title": "Bagley Cartoon: Jump Start",
-     "summary": "Check out Pat Bagley's latest cartoon: Jump Start",
-     "link": "https://www.sltrib.com/opinion/bagley/2026/12/28/bagley-cartoon-jump-start/",
-     "published": "2026-12-28T17:03:43+00:00"
+     "title": "Voices: Washington keeps putting off its debt problem. Utahns will inherit the bill.",
+     "summary": "When it comes to Washington's debt problem, “we can still kick the can down the road, but the road is shorter than the best case suggests, and what remains of it is bumpy,” one Utah professor writes in an op-ed.",
+     "link": "https://www.sltrib.com/opinion/commentary/2026/12/29/voices-if-washington-keeps-putting/",
+     "published": "2026-12-29T13:05:00+00:00"
     },
     {
      "source": "Deseret News",
-     "title": "Silver linings: Ring in the new year with more than your television",
+     "title": "Gen Z are living through a revolution, and they know it",
      "summary": "",
-     "link": "https://www.deseret.com/lifestyle/2026/12/28/celebrating-new-years-together/",
-     "published": "2026-12-28T21:50:17+00:00"
+     "link": "https://www.deseret.com/business/2026/12/29/gen-z-students-discuss-ai-implications/",
+     "published": "2026-12-29T11:00:00+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Trump, officials give variety of reasons to justify Cuban airstrikes, from drones to Monroe Doctrine",
+     "summary": "President Donald Trump is trying to justify the U.S. attack on Cuba by claiming that the island nation was building drones, missiles and even torpedoes, but gave no evidence of those claims.",
+     "link": "https://www.ksl.com/article/51655206/trump-officials-give-variety-of-reasons-to-justify-cuban-airstrikes-from-drones-to-monroe-doctrine",
+     "published": "2026-12-29T07:32:09+00:00"
+    },
+    {
+     "source": "Salt Lake Tribune",
+     "title": "Letter: Trump’s illegal attacks on Cuba present Republican lawmakers with consequential choices",
+     "summary": "",
+     "link": "https://www.sltrib.com/opinion/letters/2026/12/29/letter-trumps-illegal-attacks-cuba/",
+     "published": "2026-12-29T13:01:00+00:00"
     }
    ]
   },
@@ -162,17 +162,17 @@
    "items": [
     {
      "source": "CBS News",
-     "title": "Russia targeting U.K. banks could impact Americans, experts warn",
-     "summary": "Ukraine says Russia will target London as a global financial hub. Experts tell CBS News it already is, and it could impact \"ordinary American citizens.\"",
-     "link": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/",
-     "published": "2026-12-29T07:25:23+00:00"
+     "title": "U.N. Security Council holds emergency meeting today after Cuba strikes",
+     "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
+     "link": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+     "published": "2026-12-29T15:57:42+00:00"
     },
     {
      "source": "NPR",
-     "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
-     "summary": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire…",
-     "link": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
-     "published": "2026-12-29T06:57:28+00:00"
+     "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
+     "summary": "Scholars and Mississippi natives Eddie Glaude Jr. and Kiese Laymon weigh in on the election of Scott Colom, the state's first Black U.S. senator in nearly 150 years. Originally broadcast Nov. 2026.",
+     "link": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
+     "published": "2026-12-29T15:52:49+00:00"
     },
     {
      "source": "PBS NewsHour",
@@ -183,17 +183,17 @@
     },
     {
      "source": "CBS News",
-     "title": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
-     "summary": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
-     "link": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
-     "published": "2026-12-29T07:24:30+00:00"
+     "title": "Lawmakers pressure Trump to prove claim that Cuba posed \"direct threat\" to U.S.",
+     "summary": "President Trump is facing intense bipartisan and international criticism after he ordered strikes on Cuba early Monday. CBS News' Ed O'Keefe, Imtiaz Tyab, and Cristian Benavides report, plus contributor Marc Caputo has…",
+     "link": "https://www.cbsnews.com/video/lawmakers-pressure-trump-to-prove-claim-that-cuba-posed-direct-threat-to-us/",
+     "published": "2026-12-29T15:32:00+00:00"
     },
     {
      "source": "NPR",
-     "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
-     "summary": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader.",
-     "link": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
-     "published": "2026-12-29T06:29:50+00:00"
+     "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
+     "summary": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
+     "link": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
+     "published": "2026-12-29T12:28:58+00:00"
     },
     {
      "source": "PBS NewsHour",
@@ -203,18 +203,18 @@
      "published": "2026-12-28T23:50:27+00:00"
     },
     {
-     "source": "NPR",
-     "title": "Several dead as powerful storm hits East Coast with rain and snow",
-     "summary": "At least three people were killed Monday in a powerful storm that barreled through the East Coast, knocking down trees and power lines. Meanwhile, the next potent storm system was forecast to arrive Tuesday in Northern…",
-     "link": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast",
-     "published": "2026-12-29T06:16:19+00:00"
+     "source": "CBS News",
+     "title": "Family of detained Cuban exile says regime has already retaliated since strikes",
+     "summary": "The family of Amijail Sanchez Gonzalez, a Cuban exile detained on the island, told Cristian Benavides they haven't heard from Gonzalez since the U.S. strikes on Cuba early Monday morning.",
+     "link": "https://www.cbsnews.com/video/family-of-detained-cuban-exile-says-regime-has-already-retaliated-since-strikes/",
+     "published": "2026-12-29T15:30:42+00:00"
     },
     {
-     "source": "CBS News",
-     "title": "South Florida reactions to U.S. military strike in Cuba",
-     "summary": "The U.S. military carried out airstrikes against Cuba starting at 2 a.m. on Monday, Dec. 28, 2026, following weeks of anticipated action by the Trump administration.",
-     "link": "https://www.cbsnews.com/live-updates/cuba-military-strike-updates-south-florida-reactions/",
-     "published": "2026-12-29T04:17:48+00:00"
+     "source": "NPR",
+     "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+     "summary": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
+     "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+     "published": "2026-12-29T11:20:54+00:00"
     },
     {
      "source": "PBS NewsHour",
@@ -225,10 +225,10 @@
     },
     {
      "source": "CBS News",
-     "title": "Democrats call Cuba strikes \"reckless\" as most Republicans approve",
-     "summary": "President Trump's decision to order predawn airstrikes on Cuba early Monday drew outrage from Democrats and pushback from a handful of Republicans — though GOP leaders backed the operation.",
-     "link": "https://www.cbsnews.com/news/cuba-strikes-trump-havana-congress-reactions-war-powers/",
-     "published": "2026-12-29T03:40:00+00:00"
+     "title": "Exclusive discounts from CBS Mornings Deals",
+     "summary": "On this edition of CBS Deals, we show you items that could help improve your everyday lifestyle. Visit cbsdeals.com to take advantage of these exclusive deals today. CBS earns commissions on purchases made through…",
+     "link": "https://www.cbsnews.com/video/cbs-mornings-deals-122926/",
+     "published": "2026-12-29T15:22:45+00:00"
     }
    ]
   }
