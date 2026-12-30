@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:46:55.728651+00:00",
+ "updated": "2026-12-30T09:57:11.048559+00:00",
  "sections": [
   {
    "key": "local",
@@ -91,18 +91,18 @@
      "published": "2026-12-30T01:00:00+00:00"
     },
     {
+     "source": "KSL",
+     "title": "Salt Lake Temple open house may have 'significant' economic benefits, U. report says",
+     "summary": "Next year's Salt Lake Temple open house should also have strong economic impacts for downtown Salt Lake City and the state as a whole, according to a new analysis.",
+     "link": "https://www.ksl.com/article/51655312/salt-lake-temple-open-house-may-have-significant-economic-benefits-u-report-says",
+     "published": "2026-12-29T23:08:28+00:00"
+    },
+    {
      "source": "Salt Lake Tribune",
      "title": "Ballerina Farm recalls two products after bacteria scare",
      "summary": "Ballerina Farm is recalling two products possibly contaminated with life-threatening bacteria. The goods were sold at both Kamas and Midway stores.",
      "link": "https://www.sltrib.com/news/2026/12/29/ballerina-farm-recalls-tomato/",
      "published": "2026-12-29T23:05:50+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "Brush fire threatens homes and forces evacuations on Hawaii's Big Island",
-     "summary": "A brush fire that grew to more than 1,000 acres on Hawaii's Big Island has threatened dozens of homes, leading to mandatory evacuation orders.",
-     "link": "https://www.ksl.com/article/51655231/brush-fire-threatening-homes-and-forcing-evacuations-on-hawaiis-big-island",
-     "published": "2026-12-29T19:28:00+00:00"
     },
     {
      "source": "Deseret News",
@@ -112,18 +112,18 @@
      "published": "2026-12-30T00:47:42+00:00"
     },
     {
+     "source": "KSL",
+     "title": "Man arrested after allegedly leading police on short chase, hitting patrol car",
+     "summary": "A man who allegedly made a threatening gesture toward a shopper in Utah County was arrested Tuesday after police say he hit a patrol car while trying to flee.",
+     "link": "https://www.ksl.com/article/51655402/man-arrested-after-allegedly-leading-police-on-short-chase-hitting-patrol-car",
+     "published": "2026-12-29T22:24:00+00:00"
+    },
+    {
      "source": "Salt Lake Tribune",
      "title": "‘Mormon Stories’ podcast loses a round in federal court. LDS Church’s lawsuit will proceed.",
      "summary": "A federal judge has allowed the LDS Church’s trademark lawsuit against “Mormon Stories” host John Dehlin to move forward. Here’s what he decided — and what remains unanswered.",
      "link": "https://www.sltrib.com/religion/2026/12/29/lds-churchs-trademark-lawsuit/",
      "published": "2026-12-29T20:14:11+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "Here's how Utah helped lead domestic push for critical mineral production, processing in 2026",
-     "summary": "With buy-in across the state's political, business and higher education sectors, Utah helped lead the national push to bolster domestic critical mineral production and processing in 2026.",
-     "link": "https://www.ksl.com/article/51655309/heres-how-utah-helped-lead-domestic-push-for-critical-mineral-production-processing-in-2026",
-     "published": "2026-12-29T19:04:00+00:00"
     },
     {
      "source": "Deseret News",
@@ -133,18 +133,18 @@
      "published": "2026-12-30T00:46:21+00:00"
     },
     {
+     "source": "KSL",
+     "title": "Get Gephardt: Debt relief robocalls bombard Utahns as financial pressures mount",
+     "summary": "Nearly three in 10 unwanted calls reported by Utahns to the Federal Trade Commission involve offers to reduce their debt. Accepting some of those offers could leave consumers even deeper in debt.",
+     "link": "https://www.ksl.com/article/51655276/get-gephardt-debt-relief-robocalls-bombard-utahns-as-financial-pressures-mount",
+     "published": "2026-12-29T21:46:00+00:00"
+    },
+    {
      "source": "Salt Lake Tribune",
      "title": "Bagley Cartoon: Your Congressional Representatives",
      "summary": "Check out Pat Bagley's latest cartoon: Your Congressional Representatives",
      "link": "https://www.sltrib.com/opinion/bagley/2026/12/29/bagley-cartoon-your-congressional/",
      "published": "2026-12-29T19:49:15+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "Grocery store donation brings more than 32,000 pounds of food to Tooele Switchpoint pantry",
-     "summary": "A donation from a relocated Soelbergs Market is helping Switchpoint provide more food and everyday extras to families across Tooele County.",
-     "link": "https://www.ksl.com/article/51655270/grocery-store-donation-brings-more-than-32000-pounds-of-food-to-tooele-switchpoint-pantry",
-     "published": "2026-12-29T18:01:00+00:00"
     },
     {
      "source": "Deseret News",
@@ -161,11 +161,18 @@
    "scope": "United States",
    "items": [
     {
+     "source": "NPR",
+     "title": "Morning news brief",
+     "summary": "Experts cast doubt on President Trump's justification for attack on Cuba, U.N. Security Council members condemn U.S. strike on Cuba, a look at how the elimination of TPS has upended lives.",
+     "link": "https://www.npr.org/2026/12/30/nx-s1-6090531/morning-news-brief",
+     "published": "2026-12-30T09:43:23+00:00"
+    },
+    {
      "source": "CBS News",
-     "title": "Trump: U.S. is having \"extremely good talks\" with Cuba",
-     "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
-     "link": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-     "published": "2026-12-30T02:28:46+00:00"
+     "title": "Officials say storm could force decision on whether to postpone Rose Parade",
+     "summary": "An incoming winter storm could potentially force the postponement of the New Year's Day Rose Parade in Pasadena for the first time in the event's 138-year history.",
+     "link": "https://www.cbsnews.com/news/rose-parade-date-change-potential-2027-pasadena-los-angeles-winter-storm/",
+     "published": "2026-12-30T05:24:00+00:00"
     },
     {
      "source": "PBS NewsHour",
@@ -176,10 +183,24 @@
     },
     {
      "source": "NPR",
-     "title": "UN Condemns U.S. Strikes while Miami cheers",
-     "summary": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
-     "link": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
-     "published": "2026-12-29T22:11:00+00:00"
+     "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
+     "summary": "A series of monster storms forecast to bring several days of soaking rains and extraordinary amounts of snow bore down on California while the East Coast continued to dig out from a nor'easter.",
+     "link": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
+     "published": "2026-12-30T06:06:05+00:00"
+    },
+    {
+     "source": "CBS News",
+     "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
+     "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
+     "link": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+     "published": "2026-12-30T02:58:00+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "Experts assess fallout and stakes of U.S. strikes on Cuba",
+     "summary": "For more perspective on the U.S. strikes in Cuba and the reaction at the United Nations, William Brangham spoke with Frank Mora and Michael Bustamante. Mora served as deputy assistant secretary of defense for the…",
+     "link": "https://www.pbs.org/newshour/show/experts-assess-fallout-and-stakes-of-u-s-strikes-on-cuba",
+     "published": "2026-12-29T23:50:48+00:00"
     },
     {
      "source": "CBS News",
@@ -190,27 +211,6 @@
     },
     {
      "source": "PBS NewsHour",
-     "title": "Experts assess fallout and stakes of U.S. strikes on Cuba",
-     "summary": "For more perspective on the U.S. strikes in Cuba and the reaction at the United Nations, William Brangham spoke with Frank Mora and Michael Bustamante. Mora served as deputy assistant secretary of defense for the…",
-     "link": "https://www.pbs.org/newshour/show/experts-assess-fallout-and-stakes-of-u-s-strikes-on-cuba",
-     "published": "2026-12-29T23:50:48+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
-     "summary": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions.",
-     "link": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
-     "published": "2026-12-29T22:08:49+00:00"
-    },
-    {
-     "source": "CBS News",
-     "title": "New details emerge after woman killed by Oregon police officer",
-     "summary": "Katie Timmerman, who was shot and killed by a police officer outside a grocery store in rural Oregon, was unarmed, according to state investigators.",
-     "link": "https://www.cbsnews.com/news/katie-timmernan-shot-killed-oregon-police-officer-unarmed-investigators-say/",
-     "published": "2026-12-30T00:46:20+00:00"
-    },
-    {
-     "source": "PBS NewsHour",
      "title": "North Korean leader condemns U.S. over Cuba strike and vows to expand nuclear arsenal",
      "summary": "North Korean leader Kim Jong Un vowed to further expand his nuclear forces and \"permanently cement\" the country as a nuclear weapons state.",
      "link": "https://www.pbs.org/newshour/world/north-korean-leader-condemns-u-s-over-cuba-strike-and-vows-to-expand-nuclear-arsenal",
@@ -218,17 +218,17 @@
     },
     {
      "source": "NPR",
-     "title": "Texas Landowners push back against the Trump administration's border wall plans",
-     "summary": "The Trump administration wants to build border wall through these landowners' property in south Texas.",
-     "link": "https://www.npr.org/2026/12/29/nx-s1-6073039/border-wall-rio-grande-texas-trump",
-     "published": "2026-12-29T21:46:38+00:00"
+     "title": "UN Condemns U.S. Strikes while Miami cheers",
+     "summary": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
+     "link": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+     "published": "2026-12-29T22:11:00+00:00"
     },
     {
      "source": "CBS News",
-     "title": "It's the Golden Age of streaming for animal lovers",
-     "summary": "On Zoo Atlanta's Panda Cam, new arrivals Ping Ping and Fu Shuang are a must-see stream for panda-holics. Mark Strassmann has the story.",
-     "link": "https://www.cbsnews.com/video/its-golden-age-of-streaming-animal-lovers/",
-     "published": "2026-12-30T00:41:33+00:00"
+     "title": "New details emerge after woman killed by Oregon police officer",
+     "summary": "Katie Timmerman, who was shot and killed by a police officer outside a grocery store in rural Oregon, was unarmed, according to state investigators.",
+     "link": "https://www.cbsnews.com/news/katie-timmernan-shot-killed-oregon-police-officer-unarmed-investigators-say/",
+     "published": "2026-12-30T00:46:20+00:00"
     }
    ]
   }
