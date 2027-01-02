@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:07:03.194435+00:00",
+ "updated": "2027-01-02T02:39:50.359460+00:00",
  "sections": [
   {
    "key": "local",
@@ -85,17 +85,17 @@
    "items": [
     {
      "source": "Deseret News",
-     "title": "The school choice tax credit Arizona rejected, but California approved",
+     "title": "US and Israel launch joint campaign against Iran",
      "summary": "",
-     "link": "https://www.deseret.com/education/2027/01/01/education-freedom-tax-credit/",
-     "published": "2027-01-01T20:24:30+00:00"
+     "link": "https://www.deseret.com/u-s-world/2027/01/01/u-s-israel-resumes-strikes-on-iran/",
+     "published": "2027-01-02T02:35:24+00:00"
     },
     {
      "source": "KSL",
-     "title": "Intel agencies brief Congress, but provide no evidence Cuba was planning imminent drone attack",
-     "summary": "Intelligence agencies on Friday told Congress that Cuba was developing drones with urgency to protect against potential military action, but provided no evidence of an imminent attack.",
-     "link": "https://www.ksl.com/article/51655976/intel-agencies-brief-congress-but-provide-no-evidence-cuba-was-planning-imminent-drone-attack",
-     "published": "2027-01-01T15:04:00+00:00"
+     "title": "5 taken to hospital after JetBlue plane slides off Florida runway after landing gear failure",
+     "summary": "A JetBlue plane with 141 people aboard slid down a Florida airport runway on its nose Friday after its front landing gear failed to deploy, authorities said. Five passengers were treated for injuries, but the plane…",
+     "link": "https://www.ksl.com/article/51656040/jetblue-plane-slides-off-runway-passengers-use-slides-after-a-nose-gear-failure",
+     "published": "2027-01-01T19:03:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -106,38 +106,17 @@
     },
     {
      "source": "Deseret News",
-     "title": "Deseret News archives: Boy, those Y2K worries didn’t pan out, after all",
-     "summary": "",
-     "link": "https://www.deseret.com/utah/2025/01/01/deseret-news-archives-boy-those-y2k-worries-didnt-pan-out-after-all/",
-     "published": "2027-01-01T18:05:59+00:00"
+     "title": "Proposed Utah bill aims to allow religious organizations easier access to federal security grant",
+     "summary": "Nonprofits currently must cover their own security costs before federal reimbursement, but a proposed bill would change how they access funding.",
+     "link": "https://www.deseret.com/utah/2027/01/01/proposed-utah-bill-for-religious-organizations-security/",
+     "published": "2027-01-02T01:49:43+00:00"
     },
     {
      "source": "KSL",
-     "title": "Proposed bill aims to allow religious organizations easier access to federal security grant",
-     "summary": "Non-profit organizations across the country must currently front their own security costs before being reimbursed by the federal government. A proposed bill would change the way funding is accessed.",
-     "link": "https://www.ksl.com/article/51655332/proposed-bill-aims-to-allow-religious-organizations-easier-access-to-federal-security-grant",
-     "published": "2027-01-01T14:31:00+00:00"
-    },
-    {
-     "source": "Salt Lake Tribune",
-     "title": "Tiny Oregon town reels under the spotlight after police shot a woman on her way to Utah",
-     "summary": "The killing of Katherine Timmerman, a former valedictorian on her way to Utah for Christmas, has led to death threats and angry invective aimed at the town where she died.",
-     "link": "https://www.sltrib.com/news/nation-world/2027/01/01/tiny-oregon-town-reels-under/",
-     "published": "2027-01-01T13:00:01+00:00"
-    },
-    {
-     "source": "Deseret News",
-     "title": "As 2027 begins, President Oaks promises protection and strength",
-     "summary": "",
-     "link": "https://www.deseret.com/faith/2027/01/01/church-of-jesus-christ-president-issues-invite-to-salt-lake-temple-open-house/",
-     "published": "2027-01-01T17:52:59+00:00"
-    },
-    {
-     "source": "KSL",
-     "title": "Utah man finds first Corvette model",
-     "summary": "A Utah man is celebrating after more than twenty years of searching for a lost car model.",
-     "link": "https://www.ksl.com/article/51655678/utah-man-finds-first-corvette-model",
-     "published": "2027-01-01T13:52:44+00:00"
+     "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
+     "summary": "Mike Waltz wasn't President Donald Trump's official spokesperson yet, but there he was at the microphone, cameras rolling, fiercely defending the administration.",
+     "link": "https://www.ksl.com/article/news/us/mike-waltz-becomes-white-house-press-secretary-as-trump-weighs-escalation-in-cuba-iran/51655994",
+     "published": "2027-01-01T18:15:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -148,10 +127,31 @@
     },
     {
      "source": "Deseret News",
-     "title": "Opinion: How paid state employee maternity leave saved my Christmas",
+     "title": "The school choice tax credit Arizona rejected, but California approved",
      "summary": "",
-     "link": "https://www.deseret.com/opinion/2027/01/01/state-maternity-leave-saved-my-christmas/",
-     "published": "2027-01-01T16:00:00+00:00"
+     "link": "https://www.deseret.com/education/2027/01/01/education-freedom-tax-credit/",
+     "published": "2027-01-01T20:24:30+00:00"
+    },
+    {
+     "source": "KSL",
+     "title": "Woman hopes someone will find missing quilt for late Marine veteran",
+     "summary": "Nina Hess said the quilt was one of two she specially crafted out of the man's clothing and shipped to his widow and daughter in Illinois two months ago.",
+     "link": "https://www.ksl.com/article/51655686/woman-hopes-someone-will-find-missing-quilt-for-late-marine-veteran",
+     "published": "2027-01-01T17:32:00+00:00"
+    },
+    {
+     "source": "Salt Lake Tribune",
+     "title": "Tiny Oregon town reels under the spotlight after police shot a woman on her way to Utah",
+     "summary": "The killing of Katherine Timmerman, a former valedictorian on her way to Utah for Christmas, has led to death threats and angry invective aimed at the town where she died.",
+     "link": "https://www.sltrib.com/news/nation-world/2027/01/01/tiny-oregon-town-reels-under/",
+     "published": "2027-01-01T13:00:01+00:00"
+    },
+    {
+     "source": "Deseret News",
+     "title": "Deseret News archives: Boy, those Y2K worries didn’t pan out, after all",
+     "summary": "",
+     "link": "https://www.deseret.com/utah/2025/01/01/deseret-news-archives-boy-those-y2k-worries-didnt-pan-out-after-all/",
+     "published": "2027-01-01T18:05:59+00:00"
     }
    ]
   },
@@ -162,17 +162,38 @@
    "items": [
     {
      "source": "CBS News",
-     "title": "China vows to retaliate after U.S. bans Chinese cars until 2042",
-     "summary": "China blasted a U.S. law passed this week that bars domestic sales of Chinese vehicles, heightening tensions between the world's two largest economies.",
-     "link": "https://www.cbsnews.com/news/connected-vehicle-security-act-china-car-ban/",
-     "published": "2027-01-01T22:01:18+00:00"
+     "title": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
+     "summary": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
+     "link": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+     "published": "2027-01-02T02:35:02+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "Britain enacts groundbreaking law to create a smoke-free generation",
-     "summary": "A landmark law bans the sale of tobacco to anyone born after Dec. 31, 2008. That means that anyone who is under 18 on New Year's Day will face a lifetime ban on buying cigarettes — even after they turn 18.",
-     "link": "https://www.pbs.org/newshour/world/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation",
-     "published": "2027-01-01T21:42:50+00:00"
+     "title": "WATCH LIVE: Trump speaks after new U.S.-Israel strikes on Iran",
+     "summary": "The strikes marked a return to major operations after a months-long lull in the 10-month-old conflict.",
+     "link": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-after-new-u-s-israel-strikes-on-iran",
+     "published": "2027-01-02T02:25:34+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "The U.S. and Israel have launched new strikes against Iran",
+     "summary": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+     "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+     "published": "2027-01-01T23:48:46+00:00"
+    },
+    {
+     "source": "CBS News",
+     "title": "Man charged in NYC truck explosion that injured 8, sources say",
+     "summary": "The explosion destroyed the box truck and damaged several nearby buildings, photos from the scene show.",
+     "link": "https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/",
+     "published": "2027-01-02T01:57:33+00:00"
+    },
+    {
+     "source": "PBS NewsHour",
+     "title": "Live updates: U.S., Israel launch new strikes against Iran",
+     "summary": "President Donald Trump said Friday that the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict. Here's the latest.",
+     "link": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
+     "published": "2027-01-02T00:00:21+00:00"
     },
     {
      "source": "NPR",
@@ -183,17 +204,17 @@
     },
     {
      "source": "CBS News",
-     "title": "Here are CBS News' top 10 most viewed social videos of 2026",
-     "summary": "Jared O'Chacher looks back at CBS News' most viral social videos of 2026, from Heidi Klum's Halloween costume to the Dallas police officer who called out an oblivious dog walker.",
-     "link": "https://www.cbsnews.com/video/cbs-news-top-10-social-videos-of-2026/",
-     "published": "2027-01-01T21:54:57+00:00"
+     "title": "Checking in on the doctor who adopted a little heart patient, then found homes for his siblings",
+     "summary": "Anesthesiologist Amy Beethe and her husband adopted a little boy who showed up alone for a major heart procedure. Nine months later, the boy and his five siblings are all in loving homes. Steve Hartman has an update on…",
+     "link": "https://www.cbsnews.com/video/checking-in-on-the-doctor-who-adopted-a-little-heart-patient-then-found-homes-for-his-siblings/",
+     "published": "2027-01-02T01:55:37+00:00"
     },
     {
      "source": "PBS NewsHour",
-     "title": "Newsom opts California into federal school choice program dividing Democrats",
-     "summary": "The Federal Scholarship Tax Credit is set to launch New Year's Day, establishing a taxpayer-funded incentive for families to choose private school or homeschooling in participating states.",
-     "link": "https://www.pbs.org/newshour/nation/newsom-opts-california-into-federal-school-choice-program-dividing-democrats",
-     "published": "2027-01-01T21:33:12+00:00"
+     "title": "New U.S. and Israeli strikes on Iran put regional allies on edge",
+     "summary": "President Trump said the U.S. launched a new \"missile, aerial and drone attack\" in Iran on Friday. An Iranian news agency reports there were three explosions heard in Mashhad, Iran. Other reports indicated there were…",
+     "link": "https://www.pbs.org/newshour/show/new-u-s-and-israeli-strikes-on-iran-put-regional-allies-on-edge",
+     "published": "2027-01-01T23:56:36+00:00"
     },
     {
      "source": "NPR",
@@ -204,31 +225,10 @@
     },
     {
      "source": "CBS News",
-     "title": "A look back at the biggest news of 2026 from Maduro's capture to Mangione's sentencing",
-     "summary": "From the U.S.' capture of former Venezuelan leader Nicolás Maduro in January to Luigi Mangione's federal sentencing in December, CBS News' Reed Cowan looks back at the biggest news stories of 2026.",
-     "link": "https://www.cbsnews.com/video/a-look-back-at-the-biggest-news-of-2026/",
-     "published": "2027-01-01T21:38:26+00:00"
-    },
-    {
-     "source": "PBS NewsHour",
-     "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
-     "summary": "About 1,500 projects nationwide are left undone, including work to fix roads, trails and water systems at such iconic parks as Yellowstone, Yosemite and the Grand Canyon.",
-     "link": "https://www.pbs.org/newshour/nation/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests",
-     "published": "2027-01-01T20:38:24+00:00"
-    },
-    {
-     "source": "NPR",
-     "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
-     "summary": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
-     "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
-     "published": "2027-01-01T12:23:19+00:00"
-    },
-    {
-     "source": "CBS News",
-     "title": "8 injured in NYC truck explosion; mayor says blast appears accidental",
-     "summary": "The explosion destroyed the box truck and damaged several nearby buildings, photos from the scene show.",
-     "link": "https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/",
-     "published": "2027-01-01T21:29:09+00:00"
+     "title": "8 injured after truck explodes in New York City",
+     "summary": "Eight people were injured after a truck exploded in Lower Manhattan on Friday, the New York City Fire Department said. Meg Oliver reports.",
+     "link": "https://www.cbsnews.com/video/8-injured-after-truck-explodes-in-new-york-city/",
+     "published": "2027-01-02T01:52:00+00:00"
     }
    ]
   }
