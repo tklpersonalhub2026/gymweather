@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:39:50.359460+00:00",
+ "updated": "2027-01-02T09:38:45.205781+00:00",
  "sections": [
   {
    "key": "local",
@@ -85,17 +85,17 @@
    "items": [
     {
      "source": "Deseret News",
-     "title": "US and Israel launch joint campaign against Iran",
+     "title": "Iran war reignited with new strikes from U.S. and Israel",
      "summary": "",
      "link": "https://www.deseret.com/u-s-world/2027/01/01/u-s-israel-resumes-strikes-on-iran/",
      "published": "2027-01-02T02:35:24+00:00"
     },
     {
      "source": "KSL",
-     "title": "5 taken to hospital after JetBlue plane slides off Florida runway after landing gear failure",
-     "summary": "A JetBlue plane with 141 people aboard slid down a Florida airport runway on its nose Friday after its front landing gear failed to deploy, authorities said. Five passengers were treated for injuries, but the plane…",
-     "link": "https://www.ksl.com/article/51656040/jetblue-plane-slides-off-runway-passengers-use-slides-after-a-nose-gear-failure",
-     "published": "2027-01-01T19:03:00+00:00"
+     "title": "Cuban military increases Havana presence days after Trump ordered strikes",
+     "summary": "The Cuban military increased its presence in the streets of Havana on Thursday, days after U.S. President Donald Trump ordered strikes on the island.",
+     "link": "https://www.ksl.com/article/51655868/cuban-military-increases-havana-presence-days-after-trump-ordered-strikes",
+     "published": "2027-01-01T21:41:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -113,10 +113,10 @@
     },
     {
      "source": "KSL",
-     "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
-     "summary": "Mike Waltz wasn't President Donald Trump's official spokesperson yet, but there he was at the microphone, cameras rolling, fiercely defending the administration.",
-     "link": "https://www.ksl.com/article/news/us/mike-waltz-becomes-white-house-press-secretary-as-trump-weighs-escalation-in-cuba-iran/51655994",
-     "published": "2027-01-01T18:15:00+00:00"
+     "title": "McAdams blasts 'unconstitutional' war as Iran strikes resume",
+     "summary": "Newly elected Utah Democrat Ben McAdams accused the president of waging an \"unconstitutional war in Iran\" despite widespread public opposition.",
+     "link": "https://www.ksl.com/article//mcadams-blasts-unconstitutional-war-as-iran-strikes-resume/51656089",
+     "published": "2027-01-01T20:35:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -134,10 +134,10 @@
     },
     {
      "source": "KSL",
-     "title": "Woman hopes someone will find missing quilt for late Marine veteran",
-     "summary": "Nina Hess said the quilt was one of two she specially crafted out of the man's clothing and shipped to his widow and daughter in Illinois two months ago.",
-     "link": "https://www.ksl.com/article/51655686/woman-hopes-someone-will-find-missing-quilt-for-late-marine-veteran",
-     "published": "2027-01-01T17:32:00+00:00"
+     "title": "US and Israel launch joint campaign against Iran as unpopular war intensifies anew",
+     "summary": "The U.S. and Israel launched new joint strikes against Iran on Saturday, marking an apparent return to major operations after a months-long lull in the 10-month-old conflict.",
+     "link": "https://www.ksl.com/article/news/world/president-trump-says-us-and-israel-have-launched-joint-campaign-against-iran/51656038",
+     "published": "2027-01-01T20:13:00+00:00"
     },
     {
      "source": "Salt Lake Tribune",
@@ -147,11 +147,11 @@
      "published": "2027-01-01T13:00:01+00:00"
     },
     {
-     "source": "Deseret News",
-     "title": "Deseret News archives: Boy, those Y2K worries didn’t pan out, after all",
-     "summary": "",
-     "link": "https://www.deseret.com/utah/2025/01/01/deseret-news-archives-boy-those-y2k-worries-didnt-pan-out-after-all/",
-     "published": "2027-01-01T18:05:59+00:00"
+     "source": "KSL",
+     "title": "Frames of 2026: Unforgettable moments through our lenses",
+     "summary": "Deseret News photojournalists look back on 2026 through images capturing Utah's major news events, community celebrations and memorable moments throughout the year.",
+     "link": "https://www.ksl.com/article//frames-of-2026-unforgettable-moments-through-our-lenses/51656024",
+     "published": "2027-01-01T19:46:00+00:00"
     }
    ]
   },
@@ -165,7 +165,14 @@
      "title": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
      "summary": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
      "link": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
-     "published": "2027-01-02T02:35:02+00:00"
+     "published": "2027-01-02T09:16:23+00:00"
+    },
+    {
+     "source": "NPR",
+     "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+     "summary": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
+     "link": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+     "published": "2027-01-02T03:38:24+00:00"
     },
     {
      "source": "PBS NewsHour",
@@ -175,18 +182,11 @@
      "published": "2027-01-02T02:25:34+00:00"
     },
     {
-     "source": "NPR",
-     "title": "The U.S. and Israel have launched new strikes against Iran",
-     "summary": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
-     "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
-     "published": "2027-01-01T23:48:46+00:00"
-    },
-    {
      "source": "CBS News",
-     "title": "Man charged in NYC truck explosion that injured 8, sources say",
-     "summary": "The explosion destroyed the box truck and damaged several nearby buildings, photos from the scene show.",
-     "link": "https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/",
-     "published": "2027-01-02T01:57:33+00:00"
+     "title": "U.S. releases report on Iran's \"efforts to target US officials\"",
+     "summary": "The Trump administration released an intelligence analysis that alleged Iran is \"expanding its efforts to target US officials, military sites, and US and allied interests globally.\" It doesn't allege any specific future…",
+     "link": "https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/",
+     "published": "2027-01-02T05:52:24+00:00"
     },
     {
      "source": "PBS NewsHour",
@@ -197,17 +197,17 @@
     },
     {
      "source": "NPR",
-     "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
-     "summary": "Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches.",
-     "link": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
-     "published": "2027-01-01T17:24:12+00:00"
+     "title": "The U.S. and Israel have launched new strikes against Iran",
+     "summary": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+     "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+     "published": "2027-01-01T23:48:46+00:00"
     },
     {
      "source": "CBS News",
-     "title": "Checking in on the doctor who adopted a little heart patient, then found homes for his siblings",
-     "summary": "Anesthesiologist Amy Beethe and her husband adopted a little boy who showed up alone for a major heart procedure. Nine months later, the boy and his five siblings are all in loving homes. Steve Hartman has an update on…",
-     "link": "https://www.cbsnews.com/video/checking-in-on-the-doctor-who-adopted-a-little-heart-patient-then-found-homes-for-his-siblings/",
-     "published": "2027-01-02T01:55:37+00:00"
+     "title": "JetBlue plane makes emergency landing at FLL after hydraulic issue",
+     "summary": "Fort Lauderdale-Hollywood International Airport is closed until further notice, officials say.",
+     "link": "https://www.cbsnews.com/news/fort-lauderdale-airport-jetblue-flight-emergency-landing-jan-1-2027/",
+     "published": "2027-01-02T05:03:39+00:00"
     },
     {
      "source": "PBS NewsHour",
@@ -218,17 +218,17 @@
     },
     {
      "source": "NPR",
-     "title": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
-     "summary": "A year ago, the Kennedy Center was still hosting some performances. As the year closes out, the main building sits dark with no renovation date on the horizon.",
-     "link": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
-     "published": "2027-01-01T14:44:40+00:00"
+     "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+     "summary": "Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches.",
+     "link": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+     "published": "2027-01-01T17:24:12+00:00"
     },
     {
      "source": "CBS News",
-     "title": "8 injured after truck explodes in New York City",
-     "summary": "Eight people were injured after a truck exploded in Lower Manhattan on Friday, the New York City Fire Department said. Meg Oliver reports.",
-     "link": "https://www.cbsnews.com/video/8-injured-after-truck-explodes-in-new-york-city/",
-     "published": "2027-01-02T01:52:00+00:00"
+     "title": "Massive storm ramps up in Southern California",
+     "summary": "Los Angeles, Santa Barbara and Ventura County were under a Tornado Watch until noon Friday, according to the National Weather Service.",
+     "link": "https://www.cbsnews.com/news/massive-storm-ramps-up-in-southern-california-jan-1/",
+     "published": "2027-01-02T04:01:35+00:00"
     }
    ]
   }
